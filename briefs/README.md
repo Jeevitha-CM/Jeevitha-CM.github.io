@@ -60,3 +60,24 @@ are unaffected.
 - Label every item: peer-reviewed, preprint (not peer reviewed), dataset/code,
   or company release. Preprints are labelled wherever they appear.
 - Illustrations are conceptual and say so in the caption.
+
+## Email subscriptions
+
+Readers can sign up for the brief by email. The list lives in Kit (kit.com,
+free plan). Nothing private is ever sent to it: only the public brief.
+
+- `subscribe.js` draws the sign-up box above the footer on every page here.
+  It shows nothing until `KIT_FORM_ID` at the top of that file is set to the
+  Kit form's ID. Keep the `<script src="subscribe.js" defer></script>` line
+  when copying yesterday's page as today's template; `build_index.py` adds it
+  to the archive page.
+- `.github/workflows/email-daily-brief.yml` runs when `briefs.json` changes on
+  `main`. It runs `.github/scripts/send_brief.py`, which emails the newest
+  brief (headlines, "why it matters" lines and a link to the full page) as a
+  Kit broadcast. It only sends a brief dated today in India time and never
+  sends the same date twice. Without the `KIT_API_KEY` repository secret it
+  does nothing.
+- Optional repository variable `KIT_TAG_ID`: send only to subscribers with that
+  tag instead of the whole list.
+- To test without sending: Actions > "Email the daily brief to subscribers" >
+  Run workflow, with "dry run" ticked.
