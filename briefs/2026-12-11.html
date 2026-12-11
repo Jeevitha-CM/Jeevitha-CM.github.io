@@ -45,6 +45,8 @@ section.band{border-bottom:1px solid var(--rule)}
 .dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
 .kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
 .meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
 .lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
 .pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
 .why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
@@ -136,8 +138,8 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s1">
 <div class="wrap">
  <div class="dept"><b>01</b><h2>A reasoning model that helps doctors name a rare disease</h2></div>
- <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature Medicine · 9 December 2026</p>
- <p>Many people with a rare disease wait years for a diagnosis. RaDaR (Rare Disease Navigator), from a team at Tsinghua University, Peking Union Medical College Hospital and international partners, is an open-source reasoning model with 32 billion parameters, trained on about 49,000 real free-text case reports and 105,000 synthetic cases.</p>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41591-026-04765-0">Nature Medicine, 9 December 2026 · doi:10.1038/s41591-026-04765-0</a></p>
+ <p>Many people with a rare disease wait years for a diagnosis. <a href="https://doi.org/10.1038/s41591-026-04765-0">RaDaR (Rare Disease Navigator)</a>, from a team at Tsinghua University, Peking Union Medical College Hospital and international partners, is an open-source reasoning model with 32 billion parameters, trained on about 49,000 real free-text case reports and 105,000 synthetic cases.</p>
  <p>What sets it apart is the evidence. In a randomised physician-assistance trial, doctors working with RaDaR were 21.4 percentage points more accurate at rare-disease diagnosis than doctors using internet search alone. Looking back over past patients, RaDaR placed the eventual diagnosis in its top five suggestions before any clinician had recorded that suspicion in 61.1% of cases, on average 1.9 months earlier.</p>
  <p class="why"><b>Why it matters.</b> Most medical AI is published on benchmarks. This one was tested on clinicians doing their job, and the model is open.</p>
 </div>
@@ -146,8 +148,8 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s2">
 <div class="wrap">
  <div class="dept"><b>02</b><h2>Replaying protein evolution, then designing with it</h2></div>
- <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature · reported 2 December 2026</p>
- <p>Proteins did not arrive fully formed. PEINT (Protein Evolution IN Time), from Yun Song's group at UC Berkeley, is a deep-learning model that simulates how whole protein sequences change over evolutionary time. Earlier models largely assumed each position in a sequence evolves independently; PEINT accounts for residues influencing one another, and it works on raw sequences without a prior alignment step.</p>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41586-026-11370-1">Nature · doi:10.1038/s41586-026-11370-1</a> · <a href="https://innovativegenomics.org/news/ai-model-peint-protein-evolution/">announced 2 December 2026</a></p>
+ <p>Proteins did not arrive fully formed. <a href="https://doi.org/10.1038/s41586-026-11370-1">PEINT (Protein Evolution IN Time)</a>, from Yun Song's group at UC Berkeley, is a deep-learning model that simulates how whole protein sequences change over evolutionary time. Earlier models largely assumed each position in a sequence evolves independently; PEINT accounts for residues influencing one another, and it works on raw sequences without a prior alignment step.</p>
  <p>It was then tested in cells rather than only on benchmarks. The team knocked out a carbonic anhydrase gene in <em>E. coli</em> and introduced 20 PEINT-designed variants. Six of the 20 restored growth.</p>
  <p class="why"><b>Why it matters.</b> Evolution becomes something you can run forward, not only read backwards, which turns a historical model into a design tool.</p>
 </div>
@@ -156,8 +158,8 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s3">
 <div class="wrap">
  <div class="dept"><b>03</b><h2>Designing RNA and nucleoprotein complexes from scratch</h2></div>
- <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature Methods · reported 7 December 2026</p>
- <p>De novo design has mostly meant proteins. Two papers from the Institute for Protein Design in Seattle extend it to nucleic acids: RFDpoly, a generative diffusion framework that designs structures for RNA, DNA and protein–nucleic acid complexes, and NA-MPNN, a graph neural network that writes sequences to fold into those structures.</p>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature Methods, 7 December 2026 · <a href="https://www.nature.com/articles/s41592-026-03340-2">RFDpoly</a> · <a href="https://www.nature.com/articles/s41592-026-03313-5">NA-MPNN</a></p>
+ <p>De novo design has mostly meant proteins. Two papers from the Institute for Protein Design in Seattle extend it to nucleic acids: <a href="https://www.nature.com/articles/s41592-026-03340-2">RFDpoly</a>, a generative diffusion framework that designs structures for RNA, DNA and protein–nucleic acid complexes, and <a href="https://www.nature.com/articles/s41592-026-03313-5">NA-MPNN</a>, a graph neural network that writes sequences to fold into those structures.</p>
  <p>Several designed RNA structures were validated experimentally, and designed protein–nucleic acid complexes were checked by electron microscopy.</p>
  <p class="why"><b>Why it matters.</b> RNA is already a therapeutic modality. Designing its shape to order, rather than screening for it, changes what is buildable.</p>
 </div>
@@ -166,9 +168,9 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s4">
 <div class="wrap">
  <div class="dept"><b>04</b><h2>A "virtual cell" model, and a hard look at it</h2></div>
- <p class="meta"><span class="lab nw">Company release</span><span class="lab pp">Preprint audit</span> 1 and 9 December 2026</p>
- <p>In early December, Google DeepMind released CellGemma, an open model built on Gemma 4 (Apache 2.0, weights on Hugging Face) that predicts how cells shift gene expression in response to drugs, cytokines and CRISPR edits. Reported results beat a mean-shift baseline across 32 held-out splits, and academic partners used it to pick small molecules that raised a target on thyroid cancer cells ahead of CAR T-cell treatment.</p>
- <p>What happened next is just as interesting. A bioRxiv preprint dated 9 December audits the model and argues that most of its reported advantage over simpler baselines comes from how the comparison was set up rather than from the architecture, that the great majority of its knowledge-graph input rests on text mining rather than physical interaction evidence, and that its training cell lines are overwhelmingly of European ancestry. That audit is a preprint, it is one group's analysis, and it has not been peer reviewed.</p>
+ <p class="meta"><span class="lab nw">Company release</span><a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/">reported 1 December 2026</a> · <span class="lab pp">Preprint audit</span><a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1">bioRxiv 2026.12.06.771718, 9 December 2026</a></p>
+ <p>In early December, <a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/">Google DeepMind released CellGemma</a>, an open model built on Gemma 4 (Apache 2.0, weights on Hugging Face) that predicts how cells shift gene expression in response to drugs, cytokines and CRISPR edits. Reported results beat a mean-shift baseline across 32 held-out splits, and academic partners used it to pick small molecules that raised a target on thyroid cancer cells ahead of CAR T-cell treatment.</p>
+ <p>What happened next is just as interesting. A <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1">bioRxiv preprint dated 9 December</a> audits the model and argues that most of its reported advantage over simpler baselines comes from how the comparison was set up rather than from the architecture, that the great majority of its knowledge-graph input rests on text mining rather than physical interaction evidence, and that its training cell lines are overwhelmingly of European ancestry. That audit is a preprint, it is one group's analysis, and it has not been peer reviewed.</p>
  <p class="why"><b>Why it matters.</b> Foundation models in biology now get audited within days of release. That scrutiny is the healthy part, not the setback.</p>
 </div>
 </section>
@@ -176,8 +178,8 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s5">
 <div class="wrap">
  <div class="dept"><b>05</b><h2>Agents that actually run the analysis</h2></div>
- <p class="meta"><span class="lab pp">Preprint</span> bioRxiv · 9 December 2026</p>
- <p>Mass-spectrometry analysis is slow, bespoke work. OpenMS Skills, from Hannes Röst's lab at the University of Toronto, gives AI agents 158 reusable skills on top of the OpenMS toolkit. Across 151 OpenMS tools, having tool-specific skills cut total wall-clock time by 45.6% and token use by 53.8%, at a 100% tool-level running success rate.</p>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772098v1">bioRxiv 2026.12.07.772098, 9 December 2026</a></p>
+ <p>Mass-spectrometry analysis is slow, bespoke work. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772098v1">OpenMS Skills</a>, from Hannes Röst's lab at the University of Toronto, gives AI agents 158 reusable skills on top of the OpenMS toolkit. Across 151 OpenMS tools, having tool-specific skills cut total wall-clock time by 45.6% and token use by 53.8%, at a 100% tool-level running success rate.</p>
  <p>An agent also developed its own new method for targeted peptide identification, which recovered 97.4% of manually annotated peptides at a 5% empirical false discovery rate.</p>
  <p class="why"><b>Why it matters.</b> The bottleneck in omics is rarely the instrument. It is the analyst's time, and that is what this targets.</p>
 </div>
@@ -186,8 +188,8 @@ footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
 <section class="band" id="s6">
 <div class="wrap">
  <div class="dept"><b>06</b><h2>Making structure prediction cheap enough to iterate</h2></div>
- <p class="meta"><span class="lab pp">Preprint</span> bioRxiv · 7 December 2026</p>
- <p>AlphaFold3-style models are accurate and expensive, which limits how much a lab can test. FoldJet, from Minkyung Baek's group at Seoul National University, is a library of tuned CUDA kernels plus pipeline optimisations covering 11 such models. On an NVIDIA H100 it reports median inference speed-ups of 3.9× to 6.6× over compiled PyTorch, and AlphaFold3 training 3.1× faster.</p>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1">bioRxiv 2026.12.04.771412, 7 December 2026</a></p>
+ <p>AlphaFold3-style models are accurate and expensive, which limits how much a lab can test. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1">FoldJet</a>, from Minkyung Baek's group at Seoul National University, is a library of tuned CUDA kernels plus pipeline optimisations covering 11 such models. On an NVIDIA H100 it reports median inference speed-ups of 3.9× to 6.6× over compiled PyTorch, and AlphaFold3 training 3.1× faster.</p>
  <p class="why"><b>Why it matters.</b> Speed is unglamorous, and it decides how many hypotheses a group can afford to test within a fixed GPU budget.</p>
 </div>
 </section>

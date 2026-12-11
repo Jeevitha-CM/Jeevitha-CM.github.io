@@ -64,4 +64,8 @@ are unaffected.
 - Label every item: peer-reviewed, preprint (not peer reviewed), dataset/code,
   or company release. Preprints are labelled wherever they appear.
 - Illustrations are conceptual and say so in the caption.
+- Sources go **inline, next to the claim**, not only in the table at the end:
+  each department's meta line carries a clickable journal or preprint-server
+  name with the date and DOI, and the first mention of each paper, model or
+  tool in the body links to it. The sources table at the end stays as well.
 - Every brief carries the byline “By Jeevitha C M” in the cover band.
