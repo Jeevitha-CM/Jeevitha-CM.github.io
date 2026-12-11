@@ -1,0 +1,21 @@
+Six things that happened in AI × biology in the first ten days of December 2026:
+
+1. RaDaR, an open 32B reasoning model for rare-disease diagnosis, raised physicians' diagnostic accuracy by 21.4 percentage points in a randomised trial (Nature Medicine).
+
+2. PEINT models how protein sequences evolve over time. Six of its 20 designed variants rescued an E. coli knockout (Nature).
+
+3. RFDpoly and NA-MPNN extend de novo design from proteins to RNA, DNA and nucleoprotein complexes (Nature Methods).
+
+4. Google DeepMind released CellGemma, an open virtual-cell model. A preprint audit already challenges how much of its gain is architectural.
+
+5. OpenMS Skills gave AI agents 158 skills for mass-spec analysis, cutting analysis time by 45.6% (preprint).
+
+6. FoldJet made AlphaFold3-style inference 3.9×–6.6× faster on an H100 (preprint).
+
+The pattern: design over prediction, real experimental validation, and public scrutiny arriving within days.
+
+Which of these do you think still matters in a year?
+
+Full brief, with every source linked: https://jeevitha-cm.github.io/briefs/2026-12-11.html
+
+#Bioinformatics #AI #Genomics #ProteinDesign #ComputationalBiology

@@ -25,6 +25,7 @@ are unaffected.
 | File | What it is |
 | --- | --- |
 | `YYYY-MM-DD.html` | One day's brief, a self-contained page |
+| `YYYY-MM-DD-linkedin.txt` | That day's ready-to-paste LinkedIn post |
 | `briefs.json` | The manifest the archive page is built from |
 | `index.html` | The archive page, generated — do not edit by hand |
 | `build_index.py` | Regenerates `index.html` from `briefs.json` |
@@ -46,8 +47,11 @@ are unaffected.
    }
    ```
 
-3. Run `python3 briefs/build_index.py`.
-4. Commit all three changed paths.
+3. Write `briefs/YYYY-MM-DD-linkedin.txt`: the same items in short form,
+   ending with a link to that day's page and a question. Jeevitha posts it by
+   hand.
+4. Run `python3 briefs/build_index.py`.
+5. Commit all four changed paths.
 
 ## House rules for the content
 
@@ -60,3 +64,4 @@ are unaffected.
 - Label every item: peer-reviewed, preprint (not peer reviewed), dataset/code,
   or company release. Preprints are labelled wherever they appear.
 - Illustrations are conceptual and say so in the caption.
+- Every brief carries the byline “By Jeevitha C M” in the cover band.
