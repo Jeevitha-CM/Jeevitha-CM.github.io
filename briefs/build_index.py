@@ -74,6 +74,7 @@ FOOT = """ </div>
 
 <footer>Every figure in these briefs comes from the source linked in that brief. Illustrations are conceptual, not data.</footer>
 
+<script src="subscribe.js" defer></script>
 </body>
 </html>
 """

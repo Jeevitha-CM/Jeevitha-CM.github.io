@@ -1,0 +1,44 @@
+name: Email the daily brief to subscribers
+
+# Runs when a new brief is pushed to main (the daily routine adds it to
+# briefs/briefs.json). Sends the newest brief to the Kit email list.
+# Does nothing until the KIT_API_KEY repository secret exists.
+
+on:
+  push:
+    branches: [main]
+    paths: [briefs/briefs.json]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Send the newest brief even if it is not dated today (still never sends the same brief twice)"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Build the email and print it, but do not send"
+        type: boolean
+        default: false
+
+concurrency:
+  group: email-daily-brief
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send newest brief
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          KIT_TAG_ID: ${{ vars.KIT_TAG_ID }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python3 .github/scripts/send_brief.py
