@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI is learning the grammar of life | December 2026</title>
+<meta name="claude:search" content="A public article on AI in biology, genetics and bioinformatics: six verified developments from early December 2026, including a randomised trial of a rare-disease reasoning model, a protein evolution model, de novo RNA design, an open virtual-cell model and its audit, agentic mass-spectrometry analysis and faster structure prediction. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+</head>
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI × Biology × Genetics</span>
+  <div class="ed">December 2026 · Six developments · 8 min read &nbsp;·&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>AI is learning the grammar of life</h1>
+   <p>Ten years ago, "AI in biology" mostly meant a classifier trained on one dataset. In the first ten days of December 2026 it meant models that design RNA from scratch, replay millions of years of protein evolution, help doctors name a rare disease months earlier, and run laboratory data pipelines on their own.</p>
+   <p>Here are six developments from that window, across genetics, protein science and bioinformatics. Three are peer-reviewed papers in leading journals. Three are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a sequence of letters feeding a model that outputs a folded structure, a predicted response and a diagnosis</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+    </defs>
+    <g font-family="Inter,sans-serif" font-size="17" fill="#f3f1ec" letter-spacing="3">
+     <text x="24" y="54">M K T A Y I A K Q R Q</text>
+     <text x="24" y="80">I S F V K S H F S R Q</text>
+    </g>
+    <rect x="20" y="30" width="250" height="68" fill="none" stroke="#8d8a84" stroke-width="1.5"/>
+    <text x="20" y="120" font-family="Inter,sans-serif" font-size="13" fill="#a9a69f">sequence</text>
+
+    <g stroke="#ff5a8c" stroke-width="2.4" fill="none" stroke-dasharray="5 5" class="pulse">
+     <path d="M150 128V168" marker-end="url(#ah)"/>
+    </g>
+    <rect x="60" y="176" width="440" height="56" rx="6" fill="none" stroke="#f3f1ec" stroke-width="2.4"/>
+    <text x="280" y="211" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="24" fill="#fff">learned model</text>
+
+    <g stroke="#ff5a8c" stroke-width="2.4" fill="none" stroke-dasharray="5 5" class="pulse">
+     <path d="M130 240V276" marker-end="url(#ah)"/>
+     <path d="M280 240V276" marker-end="url(#ah)"/>
+     <path d="M430 240V276" marker-end="url(#ah)"/>
+    </g>
+    <g stroke="#f3f1ec" stroke-width="2.2" fill="none">
+     <path d="M96 326q18 -30 34 0t34 0"/>
+     <circle cx="280" cy="312" r="18"/><path d="M262 330h36"/>
+     <rect x="406" y="294" width="48" height="36"/>
+     <path d="M418 312h24M418 322h16" stroke-width="1.6"/>
+    </g>
+    <g font-family="Inter,sans-serif" font-size="13" fill="#a9a69f" text-anchor="middle">
+     <text x="130" y="352">structure</text>
+     <text x="280" y="352">cell response</text>
+     <text x="430" y="352">diagnosis</text>
+    </g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. One pattern runs through all six developments: a learned model placed between a biological sequence and a decision someone has to make.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Rare-disease diagnosis</a>
+ <a href="#s2">02 Protein evolution</a>
+ <a href="#s3">03 RNA design</a>
+ <a href="#s4">04 Virtual cells</a>
+ <a href="#s5">05 Agentic analysis</a>
+ <a href="#s6">06 Faster folding</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>A reasoning model that helps doctors name a rare disease</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature Medicine · 9 December 2026</p>
+ <p>Many people with a rare disease wait years for a diagnosis. RaDaR (Rare Disease Navigator), from a team at Tsinghua University, Peking Union Medical College Hospital and international partners, is an open-source reasoning model with 32 billion parameters, trained on about 49,000 real free-text case reports and 105,000 synthetic cases.</p>
+ <p>What sets it apart is the evidence. In a randomised physician-assistance trial, doctors working with RaDaR were 21.4 percentage points more accurate at rare-disease diagnosis than doctors using internet search alone. Looking back over past patients, RaDaR placed the eventual diagnosis in its top five suggestions before any clinician had recorded that suspicion in 61.1% of cases, on average 1.9 months earlier.</p>
+ <p class="why"><b>Why it matters.</b> Most medical AI is published on benchmarks. This one was tested on clinicians doing their job, and the model is open.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Replaying protein evolution, then designing with it</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature · reported 2 December 2026</p>
+ <p>Proteins did not arrive fully formed. PEINT (Protein Evolution IN Time), from Yun Song's group at UC Berkeley, is a deep-learning model that simulates how whole protein sequences change over evolutionary time. Earlier models largely assumed each position in a sequence evolves independently; PEINT accounts for residues influencing one another, and it works on raw sequences without a prior alignment step.</p>
+ <p>It was then tested in cells rather than only on benchmarks. The team knocked out a carbonic anhydrase gene in <em>E. coli</em> and introduced 20 PEINT-designed variants. Six of the 20 restored growth.</p>
+ <p class="why"><b>Why it matters.</b> Evolution becomes something you can run forward, not only read backwards, which turns a historical model into a design tool.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Designing RNA and nucleoprotein complexes from scratch</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> Nature Methods · reported 7 December 2026</p>
+ <p>De novo design has mostly meant proteins. Two papers from the Institute for Protein Design in Seattle extend it to nucleic acids: RFDpoly, a generative diffusion framework that designs structures for RNA, DNA and protein–nucleic acid complexes, and NA-MPNN, a graph neural network that writes sequences to fold into those structures.</p>
+ <p>Several designed RNA structures were validated experimentally, and designed protein–nucleic acid complexes were checked by electron microscopy.</p>
+ <p class="why"><b>Why it matters.</b> RNA is already a therapeutic modality. Designing its shape to order, rather than screening for it, changes what is buildable.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>A "virtual cell" model, and a hard look at it</h2></div>
+ <p class="meta"><span class="lab nw">Company release</span><span class="lab pp">Preprint audit</span> 1 and 9 December 2026</p>
+ <p>In early December, Google DeepMind released CellGemma, an open model built on Gemma 4 (Apache 2.0, weights on Hugging Face) that predicts how cells shift gene expression in response to drugs, cytokines and CRISPR edits. Reported results beat a mean-shift baseline across 32 held-out splits, and academic partners used it to pick small molecules that raised a target on thyroid cancer cells ahead of CAR T-cell treatment.</p>
+ <p>What happened next is just as interesting. A bioRxiv preprint dated 9 December audits the model and argues that most of its reported advantage over simpler baselines comes from how the comparison was set up rather than from the architecture, that the great majority of its knowledge-graph input rests on text mining rather than physical interaction evidence, and that its training cell lines are overwhelmingly of European ancestry. That audit is a preprint, it is one group's analysis, and it has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Foundation models in biology now get audited within days of release. That scrutiny is the healthy part, not the setback.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Agents that actually run the analysis</h2></div>
+ <p class="meta"><span class="lab pp">Preprint</span> bioRxiv · 9 December 2026</p>
+ <p>Mass-spectrometry analysis is slow, bespoke work. OpenMS Skills, from Hannes Röst's lab at the University of Toronto, gives AI agents 158 reusable skills on top of the OpenMS toolkit. Across 151 OpenMS tools, having tool-specific skills cut total wall-clock time by 45.6% and token use by 53.8%, at a 100% tool-level running success rate.</p>
+ <p>An agent also developed its own new method for targeted peptide identification, which recovered 97.4% of manually annotated peptides at a 5% empirical false discovery rate.</p>
+ <p class="why"><b>Why it matters.</b> The bottleneck in omics is rarely the instrument. It is the analyst's time, and that is what this targets.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Making structure prediction cheap enough to iterate</h2></div>
+ <p class="meta"><span class="lab pp">Preprint</span> bioRxiv · 7 December 2026</p>
+ <p>AlphaFold3-style models are accurate and expensive, which limits how much a lab can test. FoldJet, from Minkyung Baek's group at Seoul National University, is a library of tuned CUDA kernels plus pipeline optimisations covering 11 such models. On an NVIDIA H100 it reports median inference speed-ups of 3.9× to 6.6× over compiled PyTorch, and AlphaFold3 training 3.1× faster.</p>
+ <p class="why"><b>Why it matters.</b> Speed is unglamorous, and it decides how many hypotheses a group can afford to test within a fixed GPU budget.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect all six.</p>
+ <h3>From prediction to design and action</h3>
+ <p>These models do not only read sequences. They write RNA, propose protein variants, and run analysis pipelines end to end. The output is increasingly something you take into a lab, not a number you report.</p>
+ <h3>The evidence bar is rising</h3>
+ <p>A randomised trial for a diagnostic model. A gene-knockout rescue for a design model. Electron microscopy for designed complexes. Benchmark tables alone no longer carry a claim, and the CellGemma audit shows how fast one gets tested in public.</p>
+ <h3>Representation in training data is a technical problem</h3>
+ <p>A model trained overwhelmingly on European-ancestry cell lines is less useful in the populations that often need it most. The same holds across genomics, where reference variant data still comes from a narrow slice of humanity. This is an accuracy problem before it is an ethics problem.</p>
+ <p>The honest caveat: three of these six results are preprints. They have not been peer reviewed, and some will change or fail to hold. That is how the process works, and it is worth saying rather than passing every new posting along as settled science.</p>
+ <p><strong>If you work in this area, which of these do you think will still matter in a year?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>RaDaR rare-disease reasoning model</td><td><a href="https://doi.org/10.1038/s41591-026-04765-0">Nature Medicine, 10.1038/s41591-026-04765-0</a></td><td>9 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>PEINT protein evolution model</td><td><a href="https://doi.org/10.1038/s41586-026-11370-1">Nature, 10.1038/s41586-026-11370-1</a>; <a href="https://innovativegenomics.org/news/ai-model-peint-protein-evolution/">IGI announcement</a></td><td>2 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>RFDpoly and NA-MPNN nucleic-acid design</td><td><a href="https://www.nature.com/articles/s41592-026-03340-2">Nature Methods (RFDpoly)</a>; <a href="https://www.nature.com/articles/s41592-026-03313-5">Nature Methods (NA-MPNN)</a>; <a href="https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/">IPD announcement</a></td><td>7 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>CellGemma release</td><td><a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/">Secondary report</a></td><td>1 Dec</td><td>Company release, via secondary report</td></tr>
+   <tr><td>04</td><td>Audit of virtual-cell benchmarks</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1">bioRxiv 2026.12.06.771718</a></td><td>9 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>OpenMS Skills</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772098v1">bioRxiv 2026.12.07.772098</a></td><td>9 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>FoldJet</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1">bioRxiv 2026.12.04.771412</a></td><td>7 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things that happened in AI × biology in the first ten days of December 2026:</p>
+  <ol>
+   <li>RaDaR, an open 32B reasoning model for rare-disease diagnosis, raised physicians' diagnostic accuracy by 21.4 points in a randomised trial (<em>Nature Medicine</em>).</li>
+   <li>PEINT models how protein sequences evolve over time; 6 of its 20 designed variants rescued an <em>E. coli</em> knockout (<em>Nature</em>).</li>
+   <li>RFDpoly and NA-MPNN extend de novo design from proteins to RNA, DNA and nucleoprotein complexes (<em>Nature Methods</em>).</li>
+   <li>Google DeepMind released CellGemma, an open virtual-cell model. A preprint audit already challenges how much of its gain is architectural.</li>
+   <li>OpenMS Skills gave AI agents 158 skills for mass-spec analysis, cutting analysis time 45.6% (preprint).</li>
+   <li>FoldJet made AlphaFold3-style inference 3.9×–6.6× faster on an H100 (preprint).</li>
+  </ol>
+  <p>The pattern: design over prediction, real experimental validation, and public scrutiny arriving within days.</p>
+  <p>Which of these do you think still matters in a year?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 11 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+
+</body>
+</html>
