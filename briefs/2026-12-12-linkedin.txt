@@ -1,0 +1,21 @@
+Six things from AI × biology on 10 and 11 December 2026, and a pattern worth noticing:
+
+1. Pharmacogenomics agents: a hand-written rule sheet took agreement with reference recommendations from 63.0% to 97.1%, and running the same rules as code reached 97.2% while making the decision auditable (Cell Genomics).
+
+2. Heimdall takes apart how single-cell foundation models turn a cell into tokens, and shows that choice decides whether the model still works on a new tissue or species (Cell Genomics).
+
+3. CyclicBoltz1 extends AlphaFold3-style prediction to cyclic peptides built with non-natural residues: 2.13 Å mean backbone error, best method in 9 of 17 cases (Bioinformatics).
+
+4. Sparse autoencoders found interpretable features inside antibody language models that then failed completely as steering levers. Knowing is not controlling (Bioinformatics).
+
+5. EpiHydra estimates several epigenetic ageing clocks from one shared model, and holds up better than the originals when measurements are missing (preprint, not peer reviewed).
+
+6. An agentic pipeline reads handwritten herbarium labels with no task-specific training, with cheaper models matching premium ones (preprint, not peer reviewed).
+
+The pattern: today's gains came from the plumbing around the model, not the model.
+
+Where do you think the real bottleneck sits now?
+
+Full brief, with every source linked: https://jeevitha-cm.github.io/briefs/2026-12-12.html
+
+#Bioinformatics #AI #Genomics #ProteinDesign #ComputationalBiology

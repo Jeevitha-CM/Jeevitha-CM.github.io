@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The week biology started checking the plumbing | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 10 and 11 December 2026 — auditable AI advice on drug-gene dosing, how single-cell foundation models tokenize cells, cyclic peptide structure prediction with non-canonical amino acids, sparse autoencoders on antibody language models, a unified multi-clock epigenetic age model, and agentic extraction of herbarium label data. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+</head>
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI × Biology × Genetics &nbsp;·&nbsp; By Jeevitha C M</span>
+  <div class="ed">12 December 2026 · Six developments · 8 min read &nbsp;·&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The week biology started checking the plumbing</h1>
+   <p>The flashy part of AI in biology is the model. The useful part is everything around it: how the data is fed in, whether the answer can be audited, whether two tools agree, whether you can see what the model has learned. In the last two days, several groups published on exactly that unglamorous layer.</p>
+   <p>Here are six developments from 10 and 11 December 2026, across single-cell biology, clinical genetics, protein design and ageing. Four are peer-reviewed papers. Two are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: raw biological data passing through a preparation step, a model, and a checking step before a decision</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+    </defs>
+    <g stroke="#f3f1ec" stroke-width="2.2" fill="none">
+     <circle cx="60" cy="60" r="12"/><circle cx="96" cy="86" r="12"/><circle cx="58" cy="104" r="12"/>
+    </g>
+    <text x="36" y="140" font-family="Inter,sans-serif" font-size="13" fill="#a9a69f">raw measurements</text>
+    <g stroke="#ff5a8c" stroke-width="2.4" fill="none" stroke-dasharray="5 5" class="pulse">
+     <path d="M150 86H206" marker-end="url(#ah)"/>
+     <path d="M330 86H386" marker-end="url(#ah)"/>
+     <path d="M280 134V196" marker-end="url(#ah)"/>
+    </g>
+    <rect x="210" y="56" width="116" height="60" rx="6" fill="none" stroke="#f3f1ec" stroke-width="2.4"/>
+    <text x="268" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#fff">prepare</text>
+    <rect x="390" y="56" width="140" height="60" rx="6" fill="none" stroke="#f3f1ec" stroke-width="2.4"/>
+    <text x="460" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#fff">model</text>
+    <rect x="186" y="204" width="188" height="60" rx="6" fill="none" stroke="#ff5a8c" stroke-width="2.6"/>
+    <text x="280" y="240" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="22" fill="#fff">check</text>
+    <g stroke="#ff5a8c" stroke-width="2.4" fill="none" stroke-dasharray="5 5" class="pulse">
+     <path d="M280 272V308" marker-end="url(#ah)"/>
+    </g>
+    <text x="280" y="340" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" fill="#f3f1ec">a decision someone acts on</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. The common thread in today's papers is the steps on either side of the model: how data is prepared, and how the answer is checked.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Auditable drug-gene advice</a>
+ <a href="#s2">02 How cells are read</a>
+ <a href="#s3">03 Cyclic peptide design</a>
+ <a href="#s4">04 Opening up antibody models</a>
+ <a href="#s5">05 Ageing clocks that agree</a>
+ <a href="#s6">06 Agents in the archive</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>If an AI advises on your medication, can anyone check it?</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.xgen.2026.101449">Cell Genomics, 10 December 2026 · doi:10.1016/j.xgen.2026.101449</a></p>
+ <p>Some people break down a drug quickly, others slowly, and the difference is often written in their genes. Matching dose to genotype is called pharmacogenomics, and it is one of the few places where genetics already changes a prescription today. So it is a good test case for AI agents: the right answer is written down in published guidelines, which means a machine's answer can be marked.</p>
+ <p>A team led by Manuel Corpas, with colleagues in London, Doha, Boston, Lima, Entebbe and Perth, ran that test at scale: five configurations, eight language models, 110 benchmark cases, <a href="https://doi.org/10.1016/j.xgen.2026.101449">13,200 attempted evaluations</a>. Left to read the guidelines on their own, the models agreed with the reference recommendation 63.0% of the time. Given a hand-written "skill", a short, explicit set of rules an expert had authored, agreement rose to 97.1%. Running the same rules as ordinary code reached 97.2%, and made the decision traceable and able to say "I don't know" instead of guessing. No model worked the rules out from the guideline text by itself in one pass.</p>
+ <p>The authors are blunt about the limit, which is the most useful thing in the paper: the benchmark answers and the executable rules come from the same authored source, so the comparison partly rewards its own setup, and none of this amounts to clinical validation.</p>
+ <p class="why"><b>Why it matters.</b> The gain came from writing the rules down, not from a bigger model. For anything that touches a patient, the auditable version is the one that can be deployed.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Before a model sees a cell, something decides what a cell looks like</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.xgen.2026.101458">Cell Genomics, 11 December 2026 · doi:10.1016/j.xgen.2026.101458</a></p>
+ <p>Language models read text as tokens, small chunks of words. "Foundation models" for single-cell data borrow the idea: each cell, which is really a list of thousands of gene measurements, has to be turned into a sequence of tokens first. There is no standard way to do that, and until now the choices have mostly been made by habit.</p>
+ <p><a href="https://doi.org/10.1016/j.xgen.2026.101458">Heimdall</a>, from Jian Ma's group at Carnegie Mellon, pulls that step apart into modules and tests them one at a time on a deliberately plain transformer, so that any difference comes from the tokenizer rather than the model. The finding is that these choices decide whether a model still works on a new tissue, a new species or a different gene panel, and that three axes matter most: how gene identity is represented, how expression levels are encoded, and what order genes come in. There is no single best tokenizer; the right one depends on the task.</p>
+ <p class="why"><b>Why it matters.</b> When a single-cell model fails to transfer to your data, the cause may be in the data preparation, not the architecture. That is a far cheaper thing to fix.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Structure prediction learns the chemistry drug makers actually use</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/bioinformatics/btag910">Bioinformatics, 11 December 2026 · doi:10.1093/bioinformatics/btag910</a></p>
+ <p>Cyclic peptides, short chains of amino acids joined into a ring, sit usefully between small-molecule drugs and antibodies. Real ones are usually built with chemical building blocks that life does not use, which is exactly what makes them stable. It is also what breaks the AlphaFold-style models, which were trained on natural proteins.</p>
+ <p><a href="https://doi.org/10.1093/bioinformatics/btag910">CyclicBoltz1</a>, from Philip Kim's group at the University of Toronto, extends the open AlphaFold3-style model Boltz1 to rings containing those non-standard residues, mainly by changing how the model encodes position so that the end of the chain knows it is next to the start. On a 17-structure benchmark it reached a mean backbone deviation of 2.13 Å and was the best method in 9 of the 17 cases. Paired with the sequence designer ProteinMPNN it also becomes a design pipeline, and molecular dynamics on designs aimed at the cancer target MDM2 suggests they hold their shape. The code is <a href="https://github.com/xxiexuezhi/CyclicBoltz1">openly available</a>.</p>
+ <p class="why"><b>Why it matters.</b> Most published structure models quietly assume natural chemistry. Removing that assumption is what lets them touch real therapeutic programmes.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Looking inside an antibody model, and finding knowing is not steering</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/bioinformatics/btag923">Bioinformatics, 11 December 2026 · doi:10.1093/bioinformatics/btag923</a></p>
+ <p>Protein language models write plausible sequences, and nobody can fully say how. One way in is a sparse autoencoder, a small add-on model that tries to split the big model's internal activity into separate, nameable features. A team at Oxford, with collaborators at Reticular, MIT and Leyden Laboratories, applied that to <a href="https://doi.org/10.1093/bioinformatics/btag923">antibody language models</a>.</p>
+ <p>They found features that do line up with real antibody biology. Then they tried to use them: push on the feature that best predicts a particular antibody gene segment, and see whether the model writes sequences using it. It did not work. Those features steered generation no better than randomly chosen ones. What did work was picking features by the amino acids they actually push into the output, rather than by what they appear to represent. The <a href="https://github.com/oxpig/plm-sae">code</a> and a <a href="https://doi.org/10.5281/zenodo.23769036">Zenodo snapshot</a> are public.</p>
+ <p class="why"><b>Why it matters.</b> A tidy explanation of what a model has learned is not the same as a handle to control it. Interpretability claims need the control test attached.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Fifty ways to measure biological age, and they keep disagreeing</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.771391v1">bioRxiv 2026.12.08.771391, 10 December 2026</a></p>
+ <p>Chemical tags on DNA, called methylation, change with age in a readable pattern, and more than 50 published "epigenetic clocks" turn that pattern into a biological age. Studies increasingly run several clocks at once and trust them where they agree. The catch is that each clock reads its own small set of sites, so a missing measurement can shift one clock and not another, and the clocks then disagree for technical reasons rather than biological ones.</p>
+ <p><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.771391v1">EpiHydra</a>, from Jacques Fellay's group at EPFL, estimates several clocks from one shared model instead. It adapts an existing methylation foundation model and adds a small output head per clock. It reproduces three widely used clocks closely (correlation of 0.94 or better) and degrades more slowly than the originals as more sites go missing. In an independent Swiss HIV Cohort Study dataset it recovered the known drop in epigenetic age acceleration after successful treatment, and did so more clearly than the original clock it imitates. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Ageing-intervention studies are built on these numbers. Making the measurement sturdy matters more than adding a 51st clock.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Two centuries of plant labels, read by an agent</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1">bioRxiv 2026.12.08.772182, 10 December 2026</a></p>
+ <p>The world's herbaria hold hundreds of millions of pressed plants, each with a handwritten label giving the species, the place and the date. Those labels are the long-run record of where species used to grow, and most are not in any database. Turning them into data has defeated conventional machine learning, because the handwriting, the layouts and the languages all vary.</p>
+ <p>A group at the University of Liège describes a <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1">pipeline that pairs text recognition with language models</a> and extracts structured records with no task-specific training, no fixed layout, and no assumption about the collection. They benchmarked several models and providers and report that cheaper models performed comparably to premium ones, and they checked the system on independent collections it had not been built for. The method is not specific to plants. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Much of biology's deep history sits in paper archives that small institutions cannot afford to digitise. This is the kind of AI use that quietly creates new datasets rather than new models.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>The gains are coming from the edges, not the middle</h3>
+ <p>A hand-written rule sheet. A tokenizer. A position encoding. A shared backbone. None of these is a new model, and every one of them moved a result further than a bigger model would have.</p>
+ <h3>Agreement is becoming the thing being measured</h3>
+ <p>Two papers here are essentially about disagreement: between a model's answer and a guideline, and between clocks reading the same sample. When a field moves from demonstrating to deploying, consistency becomes the headline number.</p>
+ <h3>Explaining a model and controlling it are different jobs</h3>
+ <p>The antibody result is the sharpest reminder. Features that clearly correspond to biology were useless as levers. It is worth remembering the next time an interpretability figure looks convincing.</p>
+ <p>The honest caveat: two of these six are preprints. They have not been peer reviewed, and some will change or fail to hold. Three of the four peer-reviewed papers also report limits plainly, which is a good sign about them rather than a mark against them.</p>
+ <p><strong>If you work in this area, where do you think the real bottleneck sits now: the models, or everything around them?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Authored skills in agentic pharmacogenomics</td><td><a href="https://doi.org/10.1016/j.xgen.2026.101449">Cell Genomics, 10.1016/j.xgen.2026.101449</a></td><td>10 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>Heimdall, tokenizer design in single-cell foundation models</td><td><a href="https://doi.org/10.1016/j.xgen.2026.101458">Cell Genomics, 10.1016/j.xgen.2026.101458</a></td><td>11 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>CyclicBoltz1, cyclic peptides with non-canonical amino acids</td><td><a href="https://doi.org/10.1093/bioinformatics/btag910">Bioinformatics, 10.1093/bioinformatics/btag910</a>; <a href="https://github.com/xxiexuezhi/CyclicBoltz1">code</a></td><td>11 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>Sparse autoencoders on antibody language models</td><td><a href="https://doi.org/10.1093/bioinformatics/btag923">Bioinformatics, 10.1093/bioinformatics/btag923</a>; <a href="https://doi.org/10.5281/zenodo.23769036">Zenodo snapshot</a></td><td>11 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>EpiHydra, multi-clock epigenetic age</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.771391v1">bioRxiv 2026.12.08.771391</a></td><td>10 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Agentic extraction from herbarium labels</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1">bioRxiv 2026.12.08.772182</a></td><td>10 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI × biology on 10 and 11 December 2026, and a pattern worth noticing:</p>
+  <ol>
+   <li>Pharmacogenomics agents: hand-written rules took agreement with reference recommendations from 63.0% to 97.1%; running the rules as code reached 97.2% and made it auditable (<em>Cell Genomics</em>).</li>
+   <li>Heimdall takes apart how single-cell foundation models turn a cell into tokens, and shows that choice decides whether the model transfers to a new tissue or species (<em>Cell Genomics</em>).</li>
+   <li>CyclicBoltz1 extends AlphaFold3-style prediction to cyclic peptides with non-natural residues: 2.13 Å mean backbone error, best in 9 of 17 cases (<em>Bioinformatics</em>).</li>
+   <li>Sparse autoencoders found interpretable features in antibody language models that completely failed to steer generation. Knowing is not controlling (<em>Bioinformatics</em>).</li>
+   <li>EpiHydra estimates several epigenetic ageing clocks from one shared model, holding up better when data is missing (preprint).</li>
+   <li>An agentic pipeline reads handwritten herbarium labels with no task-specific training, cheap models matching premium ones (preprint).</li>
+  </ol>
+  <p>The pattern: today's gains came from the plumbing around the model, not the model.</p>
+  <p>Where do you think the real bottleneck sits now?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 12 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
