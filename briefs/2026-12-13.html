@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The week biology refused to average | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 10 to 12 December 2026 — a 3.7 million cell spatial atlas of skin, RNA molecules mapped by their neighbours, CRISPR screens scored one perturbation at a time, protein interactions found from surface shape instead of shared evolution, enzyme engineering guided residue by residue, and DNA barcode embeddings tested as a stand-in for evolutionary distance. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">13 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The week biology refused to average</h1>
+   <p>An average is the cheapest way to handle biological data, and usually the most misleading. A tissue becomes a list of cell types. A gene becomes one number. A protein becomes a single score. Each step throws away where things sit and which neighbours they have &mdash; and that is often exactly the information the biology lives in.</p>
+   <p>The six results below, from 10 to 12 December 2026, all come from refusing one of those averages: looking at a neighbourhood, a residue, a surface patch or a single experiment on its own. Two are peer-reviewed papers. Four are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a large area summarised by one number, beside the same area resolved into distinct local neighbourhoods</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+    </defs>
+    <rect x="34" y="70" width="170" height="170" rx="8" fill="none" stroke="#f3f1ec" stroke-width="2.4"/>
+    <text x="119" y="165" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="34" fill="#a9a69f">one number</text>
+    <text x="119" y="268" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#a9a69f">averaged over everything</text>
+    <g stroke="#ff5a8c" stroke-width="2.4" fill="none" stroke-dasharray="5 5" class="pulse">
+     <path d="M224 155H288" marker-end="url(#ah)"/>
+    </g>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <rect x="312" y="70" width="78" height="78" rx="6"/>
+     <rect x="402" y="70" width="78" height="78" rx="6"/>
+     <rect x="312" y="162" width="78" height="78" rx="6"/>
+     <rect x="402" y="162" width="78" height="78" rx="6"/>
+    </g>
+    <g fill="#ff5a8c">
+     <circle cx="338" cy="100" r="6"/><circle cx="360" cy="122" r="6"/>
+     <circle cx="440" cy="110" r="6"/>
+     <circle cx="332" cy="196" r="6"/><circle cx="356" cy="214" r="6"/><circle cx="372" cy="188" r="6"/>
+    </g>
+    <g fill="#f3f1ec"><circle cx="462" cy="200" r="6"/></g>
+    <text x="396" y="268" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">resolved into neighbourhoods</text>
+    <text x="280" y="320" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" fill="#dedbd4">the signal that survives is the local one</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. The thread running through today's papers is resolution: what reappears when you stop summarising a whole sample with a single value.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 A map of skin, niche by niche</a>
+ <a href="#s2">02 RNA and its neighbours</a>
+ <a href="#s3">03 One screen, many questions</a>
+ <a href="#s4">04 Shape instead of ancestry</a>
+ <a href="#s5">05 Engineering an enzyme residue by residue</a>
+ <a href="#s6">06 How far a DNA barcode embedding goes</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>A map of skin that sees what the microscope missed</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41591-026-04738-3">Nature Medicine, 10 December 2026 &middot; doi:10.1038/s41591-026-04738-3</a></p>
+ <p>For more than a century, diagnosing a skin disease has meant a pathologist looking at a stained slice under a microscope and recognising a pattern. It works. It also only shows what a stain can show, and nothing about which molecules the cells in that pattern are actually using.</p>
+ <p>A team led by Lloyd Steele and Muzlifah Haniffa at the Wellcome Sanger Institute has now built <a href="https://doi.org/10.1038/s41591-026-04738-3">a spatially resolved molecular atlas of roughly 3.7 million human skin cells</a>, covering 26 distinct "niches" in healthy and diseased skin. A niche here means a local neighbourhood: which cell types sit together, what they are making, and which signals they exchange. Several of the 26 line up with features pathologists already name, and the atlas fills in their molecular detail. Others had no name, because they are invisible to a standard stain &mdash; among them an immunologically active role for skin's appendages, which the authors suggest may contribute to "inflammatory memory", plus a niche rich in resident memory T cells in the sebaceous gland and one rich in plasma cells in the sweat gland. The authors also show the atlas can give higher-resolution readings of new samples through transfer learning.</p>
+ <p class="why"><b>Why it matters.</b> Chronic inflammatory skin disease relapses in the same places. A map that names the neighbourhoods, rather than averaging a biopsy into a list of cell types, is where an explanation for that would have to start.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>RNA molecules have neighbours, and the neighbours mean something</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03366-6">Nature Methods, 11 December 2026 &middot; doi:10.1038/s41592-026-03366-6</a></p>
+ <p>Proteins are routinely studied as networks: which protein touches which. RNA almost never is. A messenger RNA is usually treated as a courier &mdash; counted, then forgotten &mdash; even though where it sits in the cell decides whether it is translated, modified or destroyed.</p>
+ <p>Xuerui Yang's group at Tsinghua University used spatial transcriptomics fine enough to place individual RNA molecules inside a cell, and asked a simple statistical question of it: which pairs of RNA species are found close together more often than chance allows. The result, <a href="https://doi.org/10.1038/s41592-026-03366-6">SCRIN</a> (subcellular colocalized RNA interaction network), reconstructs cell-type- and tissue-specific RNA colocalisation networks. The networks turn out to track gene function and biological processes that are normally described at the protein level. They also move: the team reports that colocalisation patterns reorganise during embryonic development and rewire when the cell is physiologically perturbed.</p>
+ <p class="why"><b>Why it matters.</b> This is a layer of regulation that most analyses discard by counting RNA and ignoring position. If it holds up, a lot of existing spatial data already contains it.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>A fairer way to score a thousand experiments at once</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772780v1">bioRxiv 2026.12.09.772780, 11 December 2026</a></p>
+ <p>A single-cell CRISPR screen switches off a different gene in each cell and then reads what changed. The analysis problem is that the changes are wildly uneven: switching off one gene redraws the whole transcriptome, while switching off another nudges three genes and nothing else. Score them all in the same shared set of features and the small, specific effects vanish into the noise of the large ones.</p>
+ <p>A group at ETH Z&uuml;rich, led by Tanmay Tanna with Gunnar R&auml;tsch and Randall Platt, built <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772780v1">pertscan</a>, which tests each perturbation in the handful of genes where that perturbation is most distinguishable, rather than in one common space. Across 13 screens done in cells and in animals, it matched or beat shared-space tests at a 5% false-discovery rate, recovered more experimentally validated effects in a focused screen of the cortex, and found up to 2.2 times as many effects in the larger screens. They pair it with a learned representation that keeps perturbation-specific signal instead of smoothing it away, which helps most for the weak and middling effects. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Screens are expensive and already run. Finding twice as many real effects in data that exists is cheaper than any new experiment.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Finding which proteins touch, without a shared family history</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1">bioRxiv 2026.12.09.771118, 11 December 2026</a></p>
+ <p>Most computational ways of guessing which two proteins interact lean on evolution. If two proteins have worked together for a long time, their sequences change in step, and that correlation is a clue. The method fails exactly where it is most needed: a human protein and a virus protein have no shared history to read.</p>
+ <p>Bruno Correia's group at EPFL takes the other route and looks at the surfaces. Their framework, <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1">MaSIF-mimicry</a>, searches for "interface mimicry" &mdash; unrelated proteins that happen to present the same local pattern of shape and chemistry where they bind. Applied across two predicted human interactomes, they report that structurally unrelated proteins reuse related interfaces extensively. They then used it on cases coevolution cannot reach: interactions between a host and a pathogen, and drug-induced interactions with the protein cereblon. The matched interfaces gave structural starting points that improved co-folding predictions and helped rank experimentally confirmed partners above the rest. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Surface shape is information that sequence comparison throws away. Recovering it opens the interactions between species, where almost all infection biology sits.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Improving an enzyme when you can only afford a hundred experiments</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1">bioRxiv 2026.12.11.773280, 12 December 2026</a></p>
+ <p>Improving an enzyme in the lab means choosing which of millions of possible amino acid changes to actually build and test. Machine learning helps, but models trained on a few dozen measurements tend to fail in one of two ways: memorising the handful of examples they have, or averaging a whole protein into one number and losing which position in the chain mattered.</p>
+ <p>A team at the University of Texas at Austin, with Aaron Feller, Andrew Ellington and Claus Wilke, trained their model to rank changes at single-residue resolution instead. Across 106 published mutation-scanning datasets, <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1">their method</a> enriched the top 1% of variants up to 4.6-fold, against 3.2-fold for the previous best sequence-level approach; combining the two reached 5.5-fold. They then ran it forward in the lab on HpaB, a natural enzyme used to make L-DOPA, the standard Parkinson's disease medicine. Of 119 new amino acid substitutions tested across six increasingly mutated starting points, 23.5% were hits, and the best chain of changes made the enzyme 42.5 times more productive than the original. Looking back at the failures, most had simply become structurally unstable; screening for stability first would have lifted the hit rate to 40.0%. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Industrial biology is full of enzymes that are nearly good enough, with budgets for about a hundred tests. That regime, not the data-rich one, is where most real campaigns live.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>And one result that says no: barcode embeddings are not evolutionary distances</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772833v1">bioRxiv 2026.12.10.772833, 11 December 2026</a></p>
+ <p>Biodiversity databases now hold millions of short "DNA barcodes" &mdash; one standard gene, sequenced to identify a species. Building a proper evolutionary tree from millions of sequences is computationally out of reach, so there is an obvious temptation: feed them to a DNA language model and treat the distances between its internal representations as evolutionary distances.</p>
+ <p>A group at the Naturalis Biodiversity Center in the Netherlands, led by Rutger Vos, <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772833v1">tested that directly</a>. They embedded 6.98 million insect barcodes in about 20 minutes on a GPU, built trees for moths and butterflies, and compared them against a conventional maximum-likelihood tree. The answer is a qualified no. The embeddings did add real information, raising the share of the reference tree's branching patterns recovered from 11% to 20%. But only 21% of their tree's own branches appeared in the reference, against 49% for a tree built from the Linnaean classification alone, and the distances tracked the reference closely only between members of the same species (rank correlation 0.62), weakly within a genus (0.40), and not at all between families. Simple, decades-old distance measures did better at every level tested. The authors conclude that these embeddings suit shallow questions under an independently built backbone tree, not whole-database trees. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Speed is not accuracy. A clearly reported negative result like this saves other groups a year of building on a shortcut that does not hold.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>Position is information, and most pipelines delete it</h3>
+ <p>Skin cells averaged into types lose their niches. RNA counted but not located loses its neighbours. A protein scored as one number loses which residue mattered. Three of today's results are the same move made in three different fields: keep the coordinate, and something reappears.</p>
+ <h3>The cheapest new data is the data you already have</h3>
+ <p>None of the six needed a new instrument. A better test found twice as many effects in finished CRISPR screens; a surface search found interactions inside interactomes that were already predicted. The backlog of under-analysed biological data is enormous, and it is where a good method pays fastest.</p>
+ <h3>A negative result is a result</h3>
+ <p>The barcode paper could easily have been written as a success &mdash; millions of sequences, twenty minutes, more branches recovered than from taxonomy alone. Instead it reports where the approach stops working and says so in the title's question. More of that, please.</p>
+ <p>The honest caveat: four of these six are preprints. They have not been peer reviewed, and some will change or fail to hold. The two peer-reviewed papers are descriptive resources rather than tested predictions, which is a different kind of limit, not a smaller one.</p>
+ <p><strong>If you work with biological data: what is the average your own pipeline takes that you most suspect is hiding something?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Single-cell and spatial atlas of skin pathological niches</td><td><a href="https://doi.org/10.1038/s41591-026-04738-3">Nature Medicine, 10.1038/s41591-026-04738-3</a></td><td>10 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>SCRIN, context-dependent RNA colocalisation networks</td><td><a href="https://doi.org/10.1038/s41592-026-03366-6">Nature Methods, 10.1038/s41592-026-03366-6</a></td><td>11 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>pertscan, perturbation-specific scoring of CRISPR screens</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772780v1">bioRxiv 2026.12.09.772780</a></td><td>11 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>MaSIF-mimicry, interaction discovery from interface similarity</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1">bioRxiv 2026.12.09.771118</a></td><td>11 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Single-residue ranking for low-data enzyme engineering (HpaB, L-DOPA)</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1">bioRxiv 2026.12.11.773280</a></td><td>12 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>DNA barcode embeddings tested as phylogenetic distances</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772833v1">bioRxiv 2026.12.10.772833</a></td><td>11 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology, 10&ndash;12 December 2026, with one thread running through them:</p>
+  <ol>
+   <li>A spatial atlas of 3.7 million human skin cells resolves 26 niches, including ones no stain reveals: memory T cells in the sebaceous gland, plasma cells in the sweat gland (<em>Nature Medicine</em>).</li>
+   <li>SCRIN maps which RNA molecules sit next to which inside a cell, and finds networks that reorganise through development (<em>Nature Methods</em>).</li>
+   <li>pertscan scores each CRISPR perturbation in its own most informative genes, and finds up to 2.2&times; as many real effects in existing screens (preprint, not peer reviewed).</li>
+   <li>MaSIF-mimicry finds protein interactions from surface shape rather than shared evolution, reaching host&ndash;pathogen pairs coevolution cannot (preprint, not peer reviewed).</li>
+   <li>Ranking mutations residue by residue gave 4.6&times; top-1% enrichment across 106 datasets, and a 42.5&times; more productive L-DOPA enzyme from 119 lab tests (preprint, not peer reviewed).</li>
+   <li>And a clean negative: DNA barcode embeddings carry real but shallow signal, and lose to simple distance measures at every depth tested (preprint, not peer reviewed).</li>
+  </ol>
+  <p>The thread: every one of these came from refusing an average and keeping the local detail &mdash; a neighbourhood, a residue, a surface patch, a single experiment.</p>
+  <p>What is the average in your own pipeline that you most suspect is hiding something?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 13 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

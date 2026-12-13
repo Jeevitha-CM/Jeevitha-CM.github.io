@@ -1,0 +1,21 @@
+Six things from AI × biology, 10–12 December 2026, with one thread running through them:
+
+1. A spatial atlas of 3.7 million human skin cells resolves 26 niches, including ones no stain reveals: memory T cells in the sebaceous gland, plasma cells in the sweat gland (Nature Medicine).
+
+2. SCRIN maps which RNA molecules sit next to which inside a cell, and finds networks that reorganise through development (Nature Methods).
+
+3. pertscan scores each CRISPR perturbation in its own most informative genes, and finds up to 2.2x as many real effects in screens that have already been run (preprint, not peer reviewed).
+
+4. MaSIF-mimicry finds protein interactions from surface shape rather than shared evolution, reaching host–pathogen pairs that coevolution cannot (preprint, not peer reviewed).
+
+5. Ranking mutations residue by residue gave 4.6x top-1% enrichment across 106 datasets, and a 42.5x more productive L-DOPA enzyme from 119 lab tests (preprint, not peer reviewed).
+
+6. And a clean negative: DNA barcode embeddings carry real but shallow evolutionary signal, and lose to simple distance measures at every depth tested (preprint, not peer reviewed).
+
+The thread: every one of these came from refusing an average and keeping the local detail — a neighbourhood, a residue, a surface patch, a single experiment.
+
+What is the average in your own pipeline that you most suspect is hiding something?
+
+Full brief, with every source linked: https://jeevitha-cm.github.io/briefs/2026-12-13.html
+
+#Bioinformatics #AI #Genomics #SingleCell #ComputationalBiology
