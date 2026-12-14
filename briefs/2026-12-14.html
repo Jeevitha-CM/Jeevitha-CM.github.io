@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The week the model stopped waiting for the data | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 9 to 12 December 2026 - identifying unknown molecules by simulating how they shatter, finding patients whose tumour genomes resemble each other, a brain-tumour study where radiologist and AI each improved the other, a microscope that decides where to look next, three AI agents designing a genetic switch for human approval, and a neural filter choosing which DNA to keep mid-sequencing-run. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">14 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The week the model stopped waiting for the data</h1>
+   <p>For most of the last decade, AI in biology has worked the same way. Run the experiment, collect the data, hand it to a model, read the answer. The model arrives last, and it never changes what was measured.</p>
+   <p>The six results below, from 9 to 12 December 2026, all break that order. A model decides which DNA to read while the sequencer is still running. A microscope works out for itself where to look next. Software designs a piece of DNA, argues with itself about the design, and then a human approves it before anyone touches a pipette. In one case a model and a radiologist each make the other better. Four are peer-reviewed papers. Two are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a straight pipeline from experiment to model to answer, beside a closed loop in which the model feeds back into the experiment while it is running</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+     <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f3f1ec"/></marker>
+    </defs>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <rect x="24" y="56" width="92" height="46" rx="6"/>
+     <rect x="24" y="146" width="92" height="46" rx="6"/>
+     <rect x="24" y="236" width="92" height="46" rx="6"/>
+    </g>
+    <text x="70" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">experiment</text>
+    <text x="70" y="174" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">model</text>
+    <text x="70" y="264" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">answer</text>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <path d="M70 104V140" marker-end="url(#aw)"/>
+     <path d="M70 194V230" marker-end="url(#aw)"/>
+    </g>
+    <text x="70" y="316" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">one direction</text>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <rect x="330" y="56" width="110" height="46" rx="6"/>
+     <rect x="330" y="236" width="110" height="46" rx="6"/>
+    </g>
+    <text x="385" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">instrument</text>
+    <text x="385" y="264" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#f3f1ec">model</text>
+    <g fill="none" stroke="#ff5a8c" stroke-width="2.4" class="pulse">
+     <path d="M440 79H500V259H446" marker-end="url(#ah)"/>
+     <path d="M330 259H270V79H324" marker-end="url(#ah)"/>
+    </g>
+    <text x="385" y="170" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="26" fill="#ff5a8c">in the loop</text>
+    <text x="385" y="316" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">decisions made while the run is live</text>
+    <line x1="200" y1="40" x2="200" y2="320" stroke="#4a4a4a" stroke-width="1.5" stroke-dasharray="4 6"/>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. The thread running through today's papers is where the model sits: after the experiment, or inside it.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Reading a molecule by predicting its pieces</a>
+ <a href="#s2">02 Patients who look alike to a genome</a>
+ <a href="#s3">03 The radiologist and the model, both improved</a>
+ <a href="#s4">04 A microscope that decides where to look</a>
+ <a href="#s5">05 Three agents design a switch</a>
+ <a href="#s6">06 Choosing what to sequence, mid-run</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Identifying an unknown molecule by predicting how it shatters</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03376-4">Nature Methods, 9 December 2026 &middot; doi:10.1038/s41592-026-03376-4</a></p>
+ <p>A mass spectrometer identifies molecules by breaking them and weighing the pieces. The catch is that two different molecules can weigh exactly the same and shatter into pieces of the same weight, so the machine's output alone often cannot tell you which one you had. This is why a large share of the signals in any metabolomics experiment stay unnamed.</p>
+ <p>Connor Coley's group at MIT, with colleagues at the Broad Institute, took the problem backwards. Instead of trying to read a structure out of a spectrum, <a href="https://doi.org/10.1038/s41592-026-03376-4">their model, ICEBERG</a>, simulates the breaking: given a candidate structure, it predicts which fragments would form and how strong each signal would be, taking into account the energy of the collision. Candidates are then ranked by how well their simulated spectrum matches the real one. On a standard reference set it put the correct structure first 40% of the time and in its top ten 92% of the time, and 42% first on the separate MassSpecGym benchmark. The team used it on real questions too: shortlisting biomarker candidates for depression and cardiovascular fitness, naming a breakdown product of a pesticide, and tracing biosynthesis in ashwagandha.</p>
+ <p class="why"><b>Why it matters.</b> Most of what a metabolomics run detects is never identified. A simulator that can be pointed at any candidate structure turns that backlog from a dead end into a ranking problem.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>When there is no biomarker, find the patients who look alike</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.cell.2026.11.017">Cell, 10 December 2026 &middot; doi:10.1016/j.cell.2026.11.017</a></p>
+ <p>Precision oncology has a standard move: sequence the tumour, find a mutation a drug is known to target, give that drug. It works beautifully for the minority of patients who have such a mutation. For everyone else &mdash; no actionable marker, or a tumour that has already learned to resist one &mdash; the genome report ends up being read and set aside.</p>
+ <p>Maha Shady, Eliezer Van Allen and colleagues at Dana-Farber, Harvard Medical School and the Broad Institute asked a different question of the same data: which other patients does this tumour resemble? <a href="https://doi.org/10.1016/j.cell.2026.11.017">Their deep learning framework</a> converts a tumour's genomic profile into a numerical representation and measures similarity between patients in that space, using real-world records from breast cancer and pan-cancer cohorts. The groupings it produced recovered clinically meaningful clusters, including both expected treatment associations and some that had not been described, and it produced patient-specific "neighbourhoods" even for people with no actionable marker and for cancers whose origin is unknown. The authors are explicit that this is meant to inform a clinician's judgement, not replace it.</p>
+ <p class="why"><b>Why it matters.</b> Hospitals already hold the genomic and treatment records of thousands of patients who ran out of options. Similarity is a way of asking that archive what happened to people like this one.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>The radiologist helped the AI as much as the AI helped the radiologist</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41467-026-79653-9">Nature Communications, 10 December 2026 &middot; doi:10.1038/s41467-026-79653-9</a></p>
+ <p>Studies of AI in medicine almost always run one way: does the model make the doctor better? The reverse case is rarely tested, even though in practice a clinician is sitting right there, able to correct an obvious error.</p>
+ <p>James Ruffle, Parashkev Nachev and colleagues at University College London ran <a href="https://doi.org/10.1038/s41467-026-79653-9">both directions at once</a>. Eleven board-certified radiologists assessed 564 brain tumour cases from ten datasets across four countries, judging from plain MRI scans whether a tumour would take up contrast dye &mdash; with and without the AI's segmentation to lean on. With AI support, radiologists' balanced accuracy rose from 0.698 to 0.743, and the time they spent per case fell from 45.6 to 30.6 seconds. Going the other way, the radiologist's input raised the model's balanced accuracy from 0.824 to 0.842, and did something more interesting to its confidence: the correlation between how sure the model was and how right it was went from &minus;0.078, essentially useless, to 0.272. Both agents improved when each supported the other.</p>
+ <p class="why"><b>Why it matters.</b> A model that is confident for no reason is dangerous in a clinic. That the human fixed the model's self-knowledge, not just its answers, is the more useful half of this result.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>A microscope that works out for itself where to look next</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03312-6">Nature Methods, 9 December 2026 &middot; doi:10.1038/s41592-026-03312-6</a></p>
+ <p>A modern microscope is an expensive camera that does as it is told. A person decides the field of view, the exposure, the interval, the focus. If the interesting thing happens in the next field over, or on a timescale nobody guessed, the data simply does not contain it.</p>
+ <p>A team at the Harbin Institute of Technology, led by Gang Huang and Huijun Gao, treated the instrument instead as <a href="https://doi.org/10.1038/s41592-026-03312-6">a semi-autonomous robot</a>. Their system connects a general-purpose AI model to the hardware controls and the acquisition workflow, so that a stated scientific intent is turned into a sequence of physical actions. It plans multi-step missions, explores a sample to find the regions worth imaging, and tunes its own imaging settings as it goes. The authors describe it as a step towards self-driving instruments, where the machine builds the workflow rather than executing a preset one.</p>
+ <p class="why"><b>Why it matters.</b> Imaging experiments usually fail by sampling the wrong place at the wrong time, and you only find out afterwards. Deciding during the run is the only fix that does not involve repeating it.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Three AI specialists argue about a genetic switch, and a human signs it off</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772396v1">bioRxiv 2026.12.08.772396, 11 December 2026</a></p>
+ <p>Cells carry short stretches of DNA that act as switches, turning a gene on in one cell type and leaving it off everywhere else. Designing a new one is valuable &mdash; it is how you make a gene therapy act only in the tissue you intend &mdash; and it draws on three kinds of expertise that rarely sit in the same room: experimental biology, sequence-to-function AI models, and the computational know-how to check that a designed sequence looks like something a genome would actually contain.</p>
+ <p>Loic Royer's group at the Chan Zuckerberg Biohub in San Francisco built <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772396v1">AgenticCRE</a>, a conversational system in which three AI agents take those three roles. A Biologist agent supplies biological priors, an AI/ML Scientist agent picks a predictive model and the objective to optimise, and a Computational Biologist agent checks the resulting sequence for the right motifs and for naturalness. A human reviews and approves the plan before anything is made. As a proof of concept the team designed two enhancers this way and tested them in zebrafish. The design loop is reviewable, step by step, and the model layer is interchangeable, so better oracles can be swapped in. It is a preprint and has not been peer reviewed; two validated enhancers is a demonstration, not an evaluation.</p>
+ <p class="why"><b>Why it matters.</b> The interesting part is not the agents, it is the shape: a design process that leaves a written argument a human can audit, instead of a sequence from a black box.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Deciding which DNA to keep while the sequencer is still running</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1">bioRxiv 2026.12.10.772541, 12 December 2026</a></p>
+ <p>Nanopore sequencers can be told to change their mind mid-read. The machine starts pulling a DNA strand through a pore, software looks at the first few hundred bases, and if the read looks irrelevant the strand is ejected and the pore moves on. Point it at a wastewater sample to hunt for viruses and the enrichment is free, software only. The catch is how the decision is made: by matching against a list of known genomes. A virus whose sequence has drifted, or one nobody has catalogued, is thrown away by the very filter meant to catch it.</p>
+ <p>Rafael Peres da Silva, Niranjan Nagarajan and colleagues at the Genome Institute of Singapore added a second opinion. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1">ViroCatch</a> pairs conventional mapping with a small neural network trained to recognise viral DNA by its general character rather than by exact match, including an explicit lesson in rejecting things it has never seen. On held-out human-infecting viruses it recovered more of the diverged reads than mapping alone while still rejecting over 98% of unrelated background organisms. In a replay of real wastewater spiked with virus at one part in ten thousand, it enriched enterovirus 37.9% better than mapping alone and rhinovirus 25.7% better. The code is open source. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Outbreak surveillance looks for the pathogen that is not yet in the database. A filter that only recognises what it was given is the wrong instrument for that job.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>The model has moved inside the experiment</h3>
+ <p>Four of today's six make a decision while something is still happening: which strand to keep, where to point the objective, which sequence to build, what to tell the radiologist. That is a different engineering problem from prediction after the fact. It has to be fast, it has to be wrong safely, and it changes what data exists rather than only what is concluded from it.</p>
+ <h3>Simulate forwards to identify backwards</h3>
+ <p>ICEBERG does not read a structure out of a spectrum; it predicts the spectrum a structure would give and compares. This trick &mdash; model the forward process, then search &mdash; keeps turning up wherever the inverse problem is ill-posed, and it has the useful property that you can see why a candidate scored well.</p>
+ <h3>The human is in the loop by design, not by default</h3>
+ <p>The enhancer system stops for approval. The oncology framework is written as an aid to clinical judgement. The brain tumour study measured what the human contributes and found it was the model's sense of its own reliability. None of these treat the person as a formality to be engineered away, which is a noticeable shift in tone from two years ago.</p>
+ <p>The honest caveat: two of these six are preprints, not peer reviewed, and the enhancer work rests on two validated sequences in zebrafish. Among the peer-reviewed four, the microscope paper is a systems demonstration rather than a benchmarked comparison, and the oncology framework shows clinically plausible groupings, not yet an outcome improved in a trial.</p>
+ <p><strong>If you run experiments: which of your decisions is still made by a person staring at a screen at 2am, purely because nothing else could make it fast enough?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>ICEBERG, neural spectral prediction for structure annotation</td><td><a href="https://doi.org/10.1038/s41592-026-03376-4">Nature Methods, 10.1038/s41592-026-03376-4</a></td><td>9 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>Patient similarity learned from tumour genomics</td><td><a href="https://doi.org/10.1016/j.cell.2026.11.017">Cell, 10.1016/j.cell.2026.11.017</a></td><td>10 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>Bidirectional human&ndash;AI collaboration in brain tumour assessment</td><td><a href="https://doi.org/10.1038/s41467-026-79653-9">Nature Communications, 10.1038/s41467-026-79653-9</a></td><td>10 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>Embodied intelligence for agentic automation in microscopy</td><td><a href="https://doi.org/10.1038/s41592-026-03312-6">Nature Methods, 10.1038/s41592-026-03312-6</a></td><td>9 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>AgenticCRE, multi-agent design of cis-regulatory elements</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772396v1">bioRxiv 2026.12.08.772396</a></td><td>11 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>ViroCatch, neural enrichment of divergent viruses in nanopore adaptive sampling</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1">bioRxiv 2026.12.10.772541</a></td><td>12 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology, 9&ndash;12 December 2026, with one thread running through them:</p>
+  <ol>
+   <li>ICEBERG identifies unknown molecules by simulating how each candidate would shatter in a mass spectrometer: correct structure ranked first 40% of the time, top ten 92% (<em>Nature Methods</em>).</li>
+   <li>When a tumour has no targetable mutation, a deep learning framework asks which past patients it resembles instead, and recovers treatment associations from real-world records (<em>Cell</em>).</li>
+   <li>Eleven radiologists and an AI assessed 564 brain tumour cases. AI support lifted human accuracy 0.698&rarr;0.743; human input lifted the model 0.824&rarr;0.842 and fixed its confidence calibration (<em>Nature Communications</em>).</li>
+   <li>A microscope driven by a general-purpose AI model plans multi-step missions, finds its own regions of interest and tunes its own settings (<em>Nature Methods</em>).</li>
+   <li>AgenticCRE puts a Biologist, an AI/ML Scientist and a Computational Biologist agent in one reviewable design loop for genetic switches, with human approval before the bench; two enhancers tested in zebrafish (preprint, not peer reviewed).</li>
+   <li>ViroCatch decides which DNA to keep while the nanopore run is live, catching diverged viruses that reference matching throws away: +37.9% enterovirus enrichment at a 0.01% spike-in (preprint, not peer reviewed).</li>
+  </ol>
+  <p>The thread: the model is moving from the end of the pipeline into the middle of the experiment, where it changes what data exists rather than only what is concluded from it.</p>
+  <p>Which decision in your own work is still made by a person staring at a screen, only because nothing else could make it fast enough?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 14 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

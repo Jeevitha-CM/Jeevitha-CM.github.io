@@ -1,0 +1,21 @@
+Six things from AI × biology, 9–12 December 2026, with one thread running through them:
+
+1. ICEBERG identifies unknown molecules by simulating how each candidate structure would shatter in a mass spectrometer, then matching: correct structure ranked first 40% of the time, in the top ten 92% (Nature Methods).
+
+2. When a tumour has no targetable mutation, a deep learning framework asks which past patients it resembles instead, and recovers real treatment associations from clinical records (Cell).
+
+3. Eleven radiologists and an AI assessed 564 brain tumour cases across four countries. AI support lifted human accuracy from 0.698 to 0.743; the radiologists lifted the model from 0.824 to 0.842, and fixed its confidence calibration, which had been useless (Nature Communications).
+
+4. A microscope driven by a general-purpose AI model plans multi-step missions, finds its own regions of interest and tunes its own imaging settings, instead of executing a preset script (Nature Methods).
+
+5. AgenticCRE puts a Biologist, an AI/ML Scientist and a Computational Biologist agent in one reviewable design loop for genetic switches, with a human approving the plan before the bench. Two designed enhancers were tested in zebrafish (preprint, not peer reviewed).
+
+6. ViroCatch decides which DNA to keep while a nanopore run is still live, catching diverged viruses that reference matching throws away: 37.9% better enterovirus enrichment at a 0.01% spike-in, while still rejecting over 98% of background (preprint, not peer reviewed).
+
+The thread: the model is moving from the end of the pipeline into the middle of the experiment, where it changes what data exists rather than only what is concluded from it.
+
+Which decision in your own work is still made by a person staring at a screen, only because nothing else could make it fast enough?
+
+Full brief, with every source linked: https://jeevitha-cm.github.io/briefs/2026-12-14.html
+
+#Bioinformatics #AI #Genomics #MassSpectrometry #ComputationalBiology
