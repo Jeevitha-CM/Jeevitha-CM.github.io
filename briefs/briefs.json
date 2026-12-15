@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-15",
+    "display_date": "15 December 2026",
+    "file": "2026-12-15.html",
+    "title": "Forecasting cells, and grading the forecasters",
+    "summary": "Six developments from 13 and 14 December 2026: a world model that forecasts cell development many steps ahead, the context rules behind how mutations change splicing, lab-plate quirks hiding in large drug screens, survivorship bias in CRISPR screens, how the choice of held-out data changes protease predictor scores, and a shared test bench for classifying jumping genes.",
+    "items": 6
+  },
+  {
     "date": "2026-12-14",
     "display_date": "14 December 2026",
     "file": "2026-12-14.html",

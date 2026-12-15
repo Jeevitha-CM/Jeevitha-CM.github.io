@@ -1,0 +1,21 @@
+Six things from AI × biology this week: one bold forecast, and five reminders to check the test.
+
+1. Devo, a "world model" of cells trained on 1.76 million embryonic cells from zebrafish, mouse and human, chains development forward and keeps most of its accuracy across up to 18 successive steps, where other methods drift (preprint, not peer reviewed).
+
+2. When two splice cut points sit close together, the distance between them decides when a cell switches to a hidden one. 93 RNA versions of CD19, a gene linked to leukaemia escaping CAR-T therapy, described quantitatively (Cell Systems).
+
+3. In big single-cell drug screens, each dose sits on essentially one plate, so plate quirks can pass for drug effects. A causal correction beat simple subtraction on unseen plates (preprint, not peer reviewed).
+
+4. CRISPR screens only measure the cells that survive. For the most essential genes, the measured response shrank to 0.68x between day 6 and day 8 (preprint, not peer reviewed).
+
+5. Testing protease cleavage predictors on unseen proteases, instead of unseen target proteins, moved scores a median 26 times more (preprint, not peer reviewed).
+
+6. PanTEon tests nine machine learning methods for classifying jumping genes on one shared bench: F1 from 0.31 to 0.95 depending on family and species (Nucleic Acids Research).
+
+The thread: as models start forecasting what cells will do, the design of the test matters as much as the model.
+
+Do you know which cells, plates or species your test set quietly left out?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-15.html
+
+#AIinBiology #Genomics #Bioinformatics #SingleCell #MachineLearning #ComputationalBiology

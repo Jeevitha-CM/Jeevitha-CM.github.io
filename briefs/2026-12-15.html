@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecasting cells, and grading the forecasters | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 13 to 14 December 2026 - a world model that forecasts cell development many steps ahead, context rules for how mutations change splicing, plate effects hiding in large drug screens, survivorship bias in CRISPR screens, how holdout design changes protease predictor scores, and a shared benchmark for classifying transposable elements. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">15 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Forecasting cells, and grading the forecasters</h1>
+   <p>The most ambitious idea in biology's AI right now is the forecast. Show a model a cell today and ask what it will become next week, or after a gene is switched off. Today's lead story is one of the boldest attempts yet: a model that plays development forward, step after step.</p>
+   <p>The other five stories are about the grading. A forecast is only as good as the test that scores it, and this week several groups showed how a test can flatter a model without anyone noticing: a hidden lab artefact, cells that died before they were counted, a benchmark that quietly asks an easier question. Two items are peer-reviewed papers. Four are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a chain of cell states projected forward in time, above a scorecard with a magnifying glass over one entry</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+     <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f3f1ec"/></marker>
+    </defs>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <circle cx="60" cy="90" r="22"/>
+     <circle cx="160" cy="90" r="22"/>
+    </g>
+    <g fill="none" stroke="#ff5a8c" stroke-width="2.2" stroke-dasharray="5 5" class="pulse">
+     <circle cx="260" cy="90" r="22"/>
+     <circle cx="360" cy="90" r="22"/>
+     <circle cx="460" cy="90" r="22"/>
+    </g>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <path d="M84 90H132" marker-end="url(#aw)"/>
+    </g>
+    <g fill="none" stroke="#ff5a8c" stroke-width="2.2">
+     <path d="M184 90H232" marker-end="url(#ah)"/>
+     <path d="M284 90H332" marker-end="url(#ah)"/>
+     <path d="M384 90H432" marker-end="url(#ah)"/>
+    </g>
+    <text x="110" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">measured</text>
+    <text x="360" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">forecast, step by step</text>
+    <line x1="24" y1="170" x2="536" y2="170" stroke="#4a4a4a" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2">
+     <rect x="60" y="196" width="260" height="130" rx="6"/>
+     <line x1="80" y1="230" x2="300" y2="230"/>
+     <line x1="80" y1="262" x2="300" y2="262"/>
+     <line x1="80" y1="294" x2="300" y2="294"/>
+    </g>
+    <text x="80" y="222" font-family="Inter,sans-serif" font-size="12.5" fill="#f3f1ec">score</text>
+    <g fill="none" stroke="#ff5a8c" stroke-width="3">
+     <circle cx="400" cy="250" r="40"/>
+     <path d="M429 279L470 320"/>
+    </g>
+    <text x="400" y="256" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="20" fill="#ff5a8c">audit</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Today's theme: forecasting what cells will do, and checking whether the test of a forecast is fair.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 A model that plays development forward</a>
+ <a href="#s2">02 Why one mutation splices differently</a>
+ <a href="#s3">03 The plate that looked like a drug</a>
+ <a href="#s4">04 Only the survivors get counted</a>
+ <a href="#s5">05 Holding out the right thing</a>
+ <a href="#s6">06 A fair test for jumping genes</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>A model that plays development forward, eighteen steps at a time</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1">bioRxiv 2026.12.13.773672, 13 December 2026</a></p>
+ <p>Single-cell sequencing gives a snapshot. It reads which genes are switched on in thousands of individual cells, but it destroys each cell in doing so. You never see the same cell twice. So the question every developmental biologist actually wants answered, what will this cell turn into, has to be pieced together from photographs of different cells taken at different times.</p>
+ <p>A team at the Arc Institute, with Stephen Quake, James Zou and colleagues, built <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1">Devo</a>, which they call a "world model" of cell state. It learns how cells move from one stage to the next, then chains those small steps into a long forecast. It was trained on 1.76 million cells from zebrafish, mouse and human embryos. The authors report that it beats simple extrapolation and existing single-cell models at predicting how gene activity changes during development. More importantly, it holds most of its one-step accuracy across up to 18 steps in a row, while the competing methods lose accuracy as the steps add up. They also show it predicting tissue defects after a gene knockout, and reproducing delayed brain-cell maturation in mice from autism-linked changes first measured in human organoids. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Most single-cell models answer "what happens right after a change". Development, ageing and cancer all play out over many steps, and a model that does not drift as it goes is the one you could eventually use to plan an experiment.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Why the same mutation splices differently in different places</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.cels.2026.101790">Cell Systems, 14 December 2026 &middot; doi:10.1016/j.cels.2026.101790</a></p>
+ <p>Before a gene's message is used to build a protein, the cell cuts pieces out of it and stitches the rest together. This is called splicing. The cut points are chosen by short signal sequences, and when there are several possible cut points close together they compete. A mutation that nudges one signal can change which version of the protein gets made. Predicting that effect is hard, because the same mutation can matter a lot in one gene and barely at all in another.</p>
+ <p>Congxin Li, Stefan Legewie and colleagues at the University of Stuttgart, with collaborators in Frankfurt, Mainz and Würzburg, combined <a href="https://doi.org/10.1016/j.cels.2026.101790">mathematical modelling with statistical learning</a> to find the rules of that competition. Using a large mutation dataset for CD19, a gene whose splicing is linked to leukaemia escaping CAR-T cell therapy, they described 93 different RNA versions quantitatively. Looking genome-wide, they found that the distance between two cut points controls when the cell switches from the usual one to an alternative or hidden one, and that mutations sitting between two nearby cut points tend to push them in opposite directions.</p>
+ <p class="why"><b>Why it matters.</b> Many disease mutations act through splicing, and AI splicing predictors often treat each signal on its own. A rule that depends on context, such as the distance to the next cut point, is exactly what such models need to learn or be given.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>The lab plate that looked like a drug effect</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1">bioRxiv 2026.12.08.772441, 14 December 2026</a></p>
+ <p>AI models that predict how a single cell responds to a drug are now trained on huge screens, such as Tahoe-100M, where many drugs are tested on many cell lines at once. Experiments like these run on plates with many small wells. Each plate has its own small quirks in temperature, timing or handling. In Tahoe-100M, each drug dose sits on essentially one plate. So a plate's quirk and a drug's effect are tangled together, and a model can get credit for "predicting the drug" when it has really learned the plate.</p>
+ <p>Fuhai Li and colleagues at Washington University in St. Louis <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1">proposed a fix in two parts</a>. First, they estimate how far each plate's quirk reaches into its drug wells, using the untreated control wells on the same plate, rather than simply subtracting the controls. In a test on unseen plates, registered in advance, this beat both no correction and plain subtraction. Second, they predict a whole population of treated cells, not just an average. They wrap it all in audits, including sealed test sets and shuffled-label checks, to separate real skill from scoring artefacts. Their own model leads some established methods on some measures, not all. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Large screens are becoming the training ground for "virtual cell" models. If the screen's design hides an artefact, every model trained on it inherits the same blind spot.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Only the survivors get counted</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773773v1">bioRxiv 2026.12.13.773773, 14 December 2026</a></p>
+ <p>In a single-cell CRISPR screen, scientists switch off one gene per cell and then read each cell's gene activity a few days later. These screens are a major source of training data for AI models of the cell. But if the switched-off gene is one the cell needs to grow, the cells where it was switched off most completely divide less or die. By the time anyone looks, they are gone. The data then describes the survivors.</p>
+ <p>Thai Huu Loc Tran and Thanh Nguyen <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773773v1">measured how big this effect is</a>. In K562 leukaemia cells screened with the same guides on day 6 and day 8, the downstream response to silencing the most essential genes shrank to 0.68 times its day-6 size, against 0.91 for the least essential genes. The knockdown itself fell from 76% to 63%. Across seven screens in six cell lines, selective survival alone could explain a median of 13% to 99% of the measured shift for the most essential genes in five of the screens, and none for non-essential genes. The authors suggest every screen report how many cells were lost per gene. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> A model trained on these screens will learn that essential genes have weak effects, because the cells that showed strong effects did not survive to be measured. That is a bias in the data, not a fact about biology.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Holding out the right thing changes the score twenty-six-fold</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772399v1">bioRxiv 2026.12.08.772399, 13 December 2026</a></p>
+ <p>Proteases are enzymes that cut other proteins at specific spots. Predicting where a protease will cut is useful in drug design and diagnostics. Published predictors often report scores near 0.9 on a scale where 1 is perfect. But those tests usually hide some target proteins from the model and keep the proteases it has already seen. In real use, the question is often about a protease the model has never met.</p>
+ <p>Abdullah Bin Murad at Northeastern University <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772399v1">ran both kinds of test</a> on the same data with the same simple model. Hiding target proteins in five different ways barely moved the score, a median change of 0.002. Hiding whole proteases changed it by between &minus;0.088 and +0.504 across 42 proteases, a median effect 26 times larger. How closely a protease resembled others in its family predicted the gap (r = &minus;0.82). On the same splits, the simple model scored higher on one standard measure than a retrained ESM-2 protein language model, and lower on another, for all four proteases tested. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> The choice of what to hide from a model during testing can matter far more than the model itself. A headline score tells you little until you know which question it answers.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>A fair test bench for classifying jumping genes</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/nar/gkag1356">Nucleic Acids Research, vol. 54 issue 22 (issue dated 23 November 2026, indexed in PubMed this week) &middot; doi:10.1093/nar/gkag1356</a></p>
+ <p>Transposable elements, sometimes called jumping genes, are stretches of DNA that can copy themselves around a genome. They make up a large share of many plant and animal genomes and drive a lot of genome evolution. Sorting them into families is messy. Databases use different naming systems, and tools trained on one group of species often stumble on another.</p>
+ <p>Simon Orozco-Arias, Toni Gabaldón and colleagues at the Barcelona Supercomputing Center and partner institutes built <a href="https://doi.org/10.1093/nar/gkag1356">PanTEon</a>. It combines a harmonised, automatically curated database spanning animals, plants and fungi with an open platform that trains and tests nine machine learning methods the same way. Performance varied widely by element family and by group of species, with F1 scores (a combined measure of accuracy, where 1 is perfect) between 0.31 and 0.95. Combining models, or training models for one phylum, helped by up to 0.09. Working well across species remained hard.</p>
+ <p class="why"><b>Why it matters.</b> Every new genome assembly needs its repeats annotated. A shared yardstick shows which tools fail on which species, before those errors spread into gene annotations built on top.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>The forecast is getting longer</h3>
+ <p>Devo's main claim is not that it predicts the next step well. It is that it keeps predicting well across many steps. That is the property a model needs before anyone trusts it to stand in for an experiment, and it is worth watching whether the claim holds up under peer review.</p>
+ <h3>The data has a shape you did not choose</h3>
+ <p>A plate quirk tangled with a drug. Cells that died before they were counted. In both cases the dataset looks complete and is not. These are not modelling errors. They are built into how the experiment was run, and only a deliberate audit finds them.</p>
+ <h3>The test decides the score</h3>
+ <p>The protease study and PanTEon make the same point from two sides. Change what is hidden from the model, or test across more species, and the ranking of methods changes. A number without its test design is not yet a result.</p>
+ <p>The honest caveat: four of these six are preprints, not peer reviewed. Devo's long-range forecasts are judged against held-out snapshots, not against the same cells followed over time, which no current method can do. The survivorship bounds are a range, from 13% to 99%, not a single figure.</p>
+ <p><strong>If you train or use a biology model: do you know which cells, plates or species your test set quietly left out?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Devo, a spatiotemporal world model of cell state</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1">bioRxiv 2026.12.13.773672</a></td><td>13 Dec</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Context-dependent effects of mutations on alternative splicing</td><td><a href="https://doi.org/10.1016/j.cels.2026.101790">Cell Systems, 10.1016/j.cels.2026.101790</a></td><td>14 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>Causal correction for plate effects in single-cell drug-response prediction</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1">bioRxiv 2026.12.08.772441</a></td><td>14 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Survivorship bias in single-cell CRISPR perturbation studies</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773773v1">bioRxiv 2026.12.13.773773</a></td><td>14 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Protease cleavage-site prediction: substrate- vs protease-level holdout</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772399v1">bioRxiv 2026.12.08.772399</a></td><td>13 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>PanTEon, a cross-kingdom framework for transposable element classifiers</td><td><a href="https://doi.org/10.1093/nar/gkag1356">Nucleic Acids Research, 10.1093/nar/gkag1356</a></td><td>Issue 23 Nov; indexed this week</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology this week: one bold forecast, and five reminders to check the test.</p>
+  <ol>
+   <li>Devo, a "world model" of cells trained on 1.76 million embryonic cells, chains development forward and keeps most of its accuracy across up to 18 steps (preprint, not peer reviewed).</li>
+   <li>The distance between two possible splice cut points decides when a cell switches to a hidden one; 93 RNA versions of the leukaemia-linked gene CD19 described quantitatively (<em>Cell Systems</em>).</li>
+   <li>In big drug screens, each dose sits on one plate, so plate quirks can pass for drug effects. A causal correction beat simple subtraction on unseen plates (preprint, not peer reviewed).</li>
+   <li>CRISPR screens measure the survivors. For the most essential genes, the measured response shrank to 0.68&times; between day 6 and day 8 (preprint, not peer reviewed).</li>
+   <li>Hiding whole proteases instead of target proteins changed predictor scores by a median 26 times more (preprint, not peer reviewed).</li>
+   <li>PanTEon tests nine ML methods for classifying jumping genes on one shared bench: F1 from 0.31 to 0.95 depending on family and species (<em>Nucleic Acids Research</em>).</li>
+  </ol>
+  <p>The thread: as models start forecasting what cells will do, the design of the test matters as much as the model.</p>
+  <p>Do you know which cells, plates or species your test set quietly left out?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 15 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
