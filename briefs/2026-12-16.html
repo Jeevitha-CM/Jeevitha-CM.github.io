@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading more from less, and knowing how sure to be | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 15 December 2026 - finding protein contact sites from a single sequence, fitting proteins into blurry cryo-EM maps in under a second, gene activity maps from routine stained slides, calibrated confidence for drug-target predictions, telling AI-designed proteins from natural ones, and enumerating every single-cell clustering at once. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">16 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Reading more from less, and knowing how sure to be</h1>
+   <p>Much of biology's AI is quietly doing one job: getting more out of data people already have. A single protein sequence, a blurry microscope map, a routine stained slide. Three of today's stories squeeze far more from those modest inputs than older methods could.</p>
+   <p>The other three ask a harder question: how sure should we be? One shows that a drug-prediction model's confidence breaks down faster than its accuracy. One shows that AI-designed proteins still carry a detectable fingerprint. One removes a guess that sits inside almost every single-cell study. One item is a peer-reviewed paper. Five are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a thin strand of sequence feeding into a funnel that opens into a detailed map, above a gauge whose needle carries an uncertainty band</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+    </defs>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2.2">
+     <path d="M30 90c20-18 40 18 60 0s40 18 60 0"/>
+     <path d="M160 60L250 40V140L160 120Z"/>
+    </g>
+    <path d="M255 90H290" fill="none" stroke="#ff5a8c" stroke-width="2.2" marker-end="url(#ah)"/>
+    <rect x="300" y="30" width="230" height="120" rx="6" fill="none" stroke="#f3f1ec" stroke-width="1.6"/>
+    <g fill="#ff5a8c" class="pulse">
+     <circle cx="340" cy="70" r="6"/><circle cx="372" cy="104" r="4"/><circle cx="410" cy="62" r="5"/>
+     <circle cx="452" cy="112" r="6"/><circle cx="488" cy="76" r="4"/><circle cx="430" cy="90" r="3"/>
+    </g>
+    <text x="90" y="135" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">modest input</text>
+    <text x="415" y="172" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">detailed map</text>
+    <line x1="24" y1="196" x2="536" y2="196" stroke="#4a4a4a" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <path d="M170 320A110 110 0 0 1 390 320" fill="none" stroke="#f3f1ec" stroke-width="2.2"/>
+    <path d="M280 320L262 216A110 110 0 0 1 350 236Z" fill="#ff5a8c" opacity=".22"/>
+    <path d="M280 320L306 214" stroke="#ff5a8c" stroke-width="3"/>
+    <circle cx="280" cy="320" r="6" fill="#ff5a8c"/>
+    <text x="280" y="348" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="18" fill="#ff5a8c">how sure?</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Today's theme: richer pictures from cheaper data, and honest confidence about what a model says.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Contact points from one sequence</a>
+ <a href="#s2">02 Fitting proteins into blur</a>
+ <a href="#s3">03 Gene maps from a stained slide</a>
+ <a href="#s4">04 When 90% does not mean 90%</a>
+ <a href="#s5">05 AI proteins leave a fingerprint</a>
+ <a href="#s6">06 Every clustering at once</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Finding a protein's contact points from the sequence alone</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1371/journal.pcbi.1015003">PLOS Computational Biology 22(12): e1015003, 15 December 2026 &middot; doi:10.1371/journal.pcbi.1015003</a></p>
+ <p>Proteins work by touching things: other proteins, DNA, RNA, small molecules. The handful of amino acids that form each contact surface matters enormously, because that is where a disease mutation does its damage and where a drug has to fit. Finding those positions usually needs a 3D structure, or a large alignment of related proteins from other species. Both take time, and neither is available for everything.</p>
+ <p>Gianluca Lombardi and Alessandra Carbone at Sorbonne Universit&eacute; took a different route with <a href="https://doi.org/10.1371/journal.pcbi.1015003">MuLAN</a>, published this week in PLOS Computational Biology. They trained the model on a single task: predict how much a mutation changes the strength of a binding. But the model has an internal attention mechanism, a record of which positions it paid most attention to, and the authors noticed that this record points at the contact surface itself, a job the model was never trained to do. Across 224,888 protein chains from bacteria, archaea, eukaryotes and viruses, the contact predictions held up even for fast-evolving viral proteins. Although it only ever saw protein-protein pairs, it also flags positions that contact DNA, RNA and small molecules, and it works on one sequence at a time, covering a whole proteome in minutes to under an hour. The authors have released results for the entire human proteome and every chain in the Protein Data Bank.</p>
+ <p class="why"><b>Why it matters.</b> Training on one question and getting an answer to a second, unrelated question for free is becoming a pattern in protein AI. It also means annotation no longer waits for a structure.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Fitting known proteins into a blurry map, in under a second</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1">bioRxiv 2026.12.12.773568, 15 December 2026</a></p>
+ <p>Cryo-electron microscopy freezes molecular machines and images them. At high resolution you can trace the atoms directly. But a great deal of real data, especially pictures taken inside intact cells, is blurrier than that, and you can see the overall blob without being able to say what it is made of. The usual move is to take protein shapes you already know and try them in the blob until one fits. Searching exhaustively is slow, and crowded machines with many parts confuse it.</p>
+ <p>Daisuke Kihara's group at Purdue University describes <a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1">FlashVESPER</a>, which treats the map as a field of directions rather than a cloud of brightness values, then polishes each fit continuously instead of on a fixed grid. On a 57-chain benchmark it recovered 96 to 98% of map-into-map placements and 71% of structure-into-map placements, with typical errors well under one &aring;ngstr&ouml;m, roughly the width of an atom. Individual fits finish in under a second, more than a hundred times faster than existing tools, on ordinary multi-core processors as well as graphics cards. In one test it screened all 21,615 predicted mouse protein structures against a density measured inside a cell in 11.6 minutes and put the correct one first. It plugs into ChimeraX, the viewer most structural biologists already use. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> AlphaFold gave biology a predicted structure for nearly every protein. Tools like this turn that pile of predictions into a searchable key for identifying what is actually in a picture of a cell.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Gene activity maps drawn from an ordinary stained slide</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773541v1">bioRxiv 2026.12.13.773541, 15 December 2026</a></p>
+ <p>Spatial transcriptomics measures which genes are active and where, across a slice of tissue. It is powerful and expensive, and it reads tissue in spots that are larger than single cells. Meanwhile, every pathology lab in the world already produces stained slides, the pink-and-purple images used to diagnose cancer. If a model could read gene activity off those, the measurement would come almost free.</p>
+ <p>Xinrui He, Shumin Li and colleagues at Shenzhen University present <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773541v1">ScaleST</a>, which looks at each small patch of a slide together with the surrounding tissue architecture, and predicts gene activity on a fine 8-micrometre grid, finer than the spots it was trained on. Across three cohorts of breast cancer and skin squamous cell carcinoma, 35 patients and 116 tissue sections, it improved agreement with the real measurements by 14 to 16% over the best competing method in each cohort. On new tissue it reached a correlation of 0.375 against 0.351 for the previous tool iStar, and a structural similarity of 0.496 against 0.226. Using its predicted maps to label cell types agreed with the truth 60.7% of the time, against 47.3% for iStar. Those correlations are modest in absolute terms, which is worth saying plainly. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Hospitals hold decades of stained slides. Even an imperfect molecular read-out from them would let researchers revisit enormous archives without any new sequencing.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>When a 90% score does not mean 90% confidence</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773747v1">bioRxiv 2026.12.14.773747, 15 December 2026</a></p>
+ <p>Models that guess whether a drug will stick to a protein are routine in early drug discovery. They output a number between 0 and 1, and it is tempting to read that as a probability. Usually it is not. It is a ranking score, and the difference matters: a lab commits reagents and weeks of assay time to a prediction said to be 90% likely, and almost nobody checks whether such predictions come true nine times in ten.</p>
+ <p>Bibars Amangeldy and colleagues at Farabi University in Kazakhstan, with international co-authors, built <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773747v1">AEGIS-DTI</a> by combining two existing frozen models, one that reads the drug's chemical formula and one that reads the protein's sequence, and then adding a step that converts the output into an honest probability. The result is a clear picture of where the trouble lies. On a standard benchmark it scored 0.924 on the usual accuracy measure when drugs and proteins were mixed freely, dropping to 0.882 when no test drug appeared in training and 0.856 when no test protein did. That is a 7.3% fall in accuracy. Over the same range, the error in its stated confidence rose by 62%: confidence degrades roughly eight times faster than accuracy. Recalibrating on validation data removed 82%, 55% and 43% of that confidence error while barely moving accuracy at all. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> A model can keep looking accurate while becoming badly overconfident. Since the cost of a wrong prediction is paid in laboratory time, the confidence number deserves as much testing as the accuracy number.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>AI-designed proteins still leave a fingerprint</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773477v1">bioRxiv 2026.12.11.773477, 15 December 2026</a></p>
+ <p>Generative models now write protein sequences that have never existed in nature, and some of them fold and work. They are usually judged by whether the protein does its job. A different question has gone mostly unasked: can you tell, looking at a sequence, that a machine wrote it?</p>
+ <p>Tia Pope at North Carolina Agricultural and Technical State University <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773477v1">tested this directly</a>, comparing sequences from two well-known generators, ProtGPT2 and EvoDiff, against real proteins from the SwissProt database and against random sequences as a control. Simple, interpretable features, such as amino acid composition and basic chemical properties, let a classifier identify the source with up to 92% accuracy. Using the internal representations of the protein language model ESM-2 pushed that past 96%. Both generators sit much closer to real proteins than random sequences do, and EvoDiff is closer to nature than ProtGPT2, which varies more widely. But neither is indistinguishable. The author is careful to frame detectability as a measure of how a generator behaves, not of whether its proteins are any good. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Detectability cuts two ways. It is a practical screening question for biosecurity, and it is a diagnostic: a residual fingerprint means the generator has not fully learned the statistics of real proteins.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Every possible grouping of cells, instead of a lucky guess</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773765v1">bioRxiv 2026.12.13.773765, 15 December 2026</a></p>
+ <p>Almost every single-cell study begins by sorting thousands of cells into groups that are then called cell types. The standard tool, Louvain clustering, has a dial called resolution: turn it up and you get many small groups, turn it down and you get a few large ones. There is no principled setting. Researchers try a handful of values and pick one. A different choice would have produced different cell types, and therefore a different paper.</p>
+ <p>Jiawen Wang, Maojin Liang and colleagues at Sun Yat-sen University <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773765v1">remove the dial</a>. Their method, MML, enumerates every grouping the algorithm can produce at any resolution, and they prove this takes only a manageable amount of computation under the standard settings, rather than the unlimited search it appears to require. You can then pick the best grouping by whatever criterion you prefer, with no tuning. Across 16 datasets they found that which criterion looks best depends heavily on the range of resolutions someone happened to scan, which is a quiet indictment of how these comparisons are usually run. In two mouse studies the automatically chosen groupings closely matched expert manual labelling, with agreement scores of 0.834 and 0.934 on a scale where 1 is identical. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> The cell types in a single-cell paper are a result, but they are also a choice. Seeing all the choices at once makes the result reproducible, and shows when a favourite grouping was never the best available.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>Cheap data is being made to work harder</h3>
+ <p>A single sequence yielding contact points. A blurry in-cell map matched against the whole predicted mouse proteome in minutes. A routine stained slide turned into a gene activity map. None of these needs a new instrument. They need a model that makes better use of what the instrument already produced, and that is where a lot of this year's gains have come from.</p>
+ <h3>Accuracy and confidence are not the same thing</h3>
+ <p>The drug-target study is the clearest statement of a problem that runs through all of applied biology AI. A score can stay respectable while the model's sense of its own reliability falls apart, and the second failure is the one that wastes a laboratory's month. Reporting calibration alongside accuracy costs almost nothing and is still rare.</p>
+ <h3>Defaults are decisions</h3>
+ <p>The resolution dial in single-cell clustering has been set by habit for a decade. Being able to enumerate every alternative turns a default into a choice someone has to justify. The same spirit runs through the fingerprinting study: generative protein models are usually graded on whether their output works, not on how far it still sits from nature.</p>
+ <p>The honest caveat: five of these six are preprints and have not been peer reviewed. ScaleST's correlations with measured expression, while better than the alternatives, remain modest, and a predicted map is not a measurement. MuLAN's contact predictions are evaluated against known interfaces, which are themselves incomplete. FlashVESPER's speed figures come from its own authors' benchmark.</p>
+ <p><strong>If you use a model's score to decide what to do next: has anyone checked that its 90% means 90%?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>MuLAN, mutation-informed sequence learning for molecular interaction sites</td><td><a href="https://doi.org/10.1371/journal.pcbi.1015003">PLOS Computational Biology, 10.1371/journal.pcbi.1015003</a></td><td>15 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>FlashVESPER, sub-&aring;ngstr&ouml;m cryo-EM fitting and proteome-scale search</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1">bioRxiv 2026.12.12.773568</a></td><td>15 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>ScaleST, spatial gene expression at and beyond spot resolution from histology</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773541v1">bioRxiv 2026.12.13.773541</a></td><td>15 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>AEGIS-DTI, calibrated drug-target interaction prediction</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773747v1">bioRxiv 2026.12.14.773747</a></td><td>15 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Benchmarking the detectability of AI-generated proteins</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773477v1">bioRxiv 2026.12.11.773477</a></td><td>15 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>MML, enumerating all Louvain clusterings across every resolution</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773765v1">bioRxiv 2026.12.13.773765</a></td><td>15 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology this week: three about getting more from cheap data, three about knowing how sure to be.</p>
+  <ol>
+   <li>MuLAN was trained only to predict how mutations change binding strength, but its attention map finds the contact surface itself, from a single sequence, across 224,888 protein chains (<em>PLOS Computational Biology</em>).</li>
+   <li>FlashVESPER fits known protein shapes into blurry cryo-EM maps in under a second, over 100&times; faster than existing tools, and screened 21,615 predicted mouse proteins against an in-cell density in 11.6 minutes (preprint, not peer reviewed).</li>
+   <li>ScaleST predicts gene activity on an 8-micrometre grid from ordinary stained pathology slides, 14 to 16% better than the strongest baseline across 116 tissue sections (preprint, not peer reviewed).</li>
+   <li>In a drug-target model, accuracy fell 7.3% as the task got harder, while the error in its stated confidence rose 62%. Recalibration removed up to 82% of that (preprint, not peer reviewed).</li>
+   <li>AI-written protein sequences are still identifiable: 92% accuracy from simple chemical features, over 96% using ESM-2 embeddings (preprint, not peer reviewed).</li>
+   <li>MML enumerates every Louvain clustering at every resolution, removing the arbitrary dial at the start of most single-cell studies. Automatic choices matched expert labels at 0.834 and 0.934 (preprint, not peer reviewed).</li>
+  </ol>
+  <p>The thread: the inputs are getting cheaper, and the honest reporting of uncertainty is lagging behind.</p>
+  <p>If you use a model's score to decide what to do next, has anyone checked that its 90% means 90%?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 16 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+Six things from AI × biology this week: three about getting more out of cheap data, three about knowing how sure to be.
+
+1. MuLAN was trained only to predict how mutations change binding strength, but the positions it pays attention to turn out to mark the contact surface itself, from a single sequence, across 224,888 protein chains from bacteria to viruses (PLOS Computational Biology).
+
+2. FlashVESPER fits known protein shapes into blurry cryo-EM maps in under a second, more than 100x faster than existing tools, and screened all 21,615 predicted mouse proteins against a density measured inside a cell in 11.6 minutes (preprint, not peer reviewed).
+
+3. ScaleST predicts gene activity on an 8-micrometre grid from ordinary stained pathology slides, 14 to 16% better than the strongest baseline across 35 patients and 116 tissue sections (preprint, not peer reviewed).
+
+4. In a drug-target prediction model, accuracy fell 7.3% as the task became more realistic, while the error in its stated confidence rose 62%. Recalibration on validation data removed up to 82% of that, without hurting accuracy (preprint, not peer reviewed).
+
+5. AI-written protein sequences are still identifiable as such: 92% accuracy from simple chemical features, over 96% using ESM-2 embeddings (preprint, not peer reviewed).
+
+6. MML enumerates every Louvain clustering at every resolution, removing the arbitrary dial at the start of most single-cell studies. Its automatic choices matched expert manual labelling at 0.834 and 0.934 (preprint, not peer reviewed).
+
+The thread: the inputs are getting cheaper, and the honest reporting of uncertainty is lagging behind.
+
+If you use a model's score to decide what to do next, has anyone checked that its 90% means 90%?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-16.html
+
+#AIinBiology #Genomics #Bioinformatics #ProteinDesign #MachineLearning #ComputationalBiology

@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-16",
+    "display_date": "16 December 2026",
+    "file": "2026-12-16.html",
+    "title": "Reading more from less, and knowing how sure to be",
+    "summary": "Six developments from 15 December 2026: a model that finds protein contact sites from a single sequence, fitting known structures into blurry cryo-EM maps in under a second, gene activity maps drawn from ordinary stained slides, a drug-target model whose confidence degrades faster than its accuracy, AI-designed proteins that still leave a detectable fingerprint, and a way to enumerate every single-cell clustering instead of guessing one.",
+    "items": 6
+  },
+  {
     "date": "2026-12-15",
     "display_date": "15 December 2026",
     "file": "2026-12-15.html",
