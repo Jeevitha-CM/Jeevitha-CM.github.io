@@ -1,0 +1,21 @@
+Six things from AI × biology this week, each one improved by adding a single missing ingredient.
+
+1. FedMbio lets hospitals train a gut-microbiome cancer detector together without sharing patient data. On 3,586 samples from 21 datasets it came close to a fully pooled model, with the biggest gains for precancerous adenomas (Cell Reports Methods).
+
+2. MRI predicted spatial gene-expression maps in the mouse brain: correlation 0.757 for 20 MRI-linked genes, 0.473 across all 500 measured genes (preprint, not peer reviewed).
+
+3. Eight expert-written rules lifted an AI agent from about half to 90% accuracy on reading cyclic peptide structures from papers, and checking its benchmark exposed 119 errors in the database itself (preprint, not peer reviewed).
+
+4. A cheap, always-on diversity penalty for generative drug design found up to 5x more distinct high-scoring molecules than the usual skeleton-based penalty (preprint, not peer reviewed).
+
+5. Trapiche reads study descriptions plus microbe lists to label where a metagenome came from: 0.80 vs 0.54 from microbes alone, and new labels for 21,990 public samples (preprint, not peer reviewed).
+
+6. Phi-HDB adds DNA physics to predict bacterial promoter strength as a continuous number, explaining up to 76% of measured variation (Bioinformatics).
+
+The thread: more data is not always the answer. Often it is one piece of the right context.
+
+What single missing ingredient would most improve the models you rely on?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-17.html
+
+#AIinBiology #Genomics #Bioinformatics #Microbiome #DrugDiscovery #MachineLearning

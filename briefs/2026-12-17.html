@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The missing ingredient: what makes biology's AI work better | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 16 December 2026 - federated learning on gut microbiome data for tumour detection, predicting gene-expression maps from MRI, expert rules that rescue an AI agent reading cyclic peptide papers, diversity-aware generative drug design, labelling where metagenomes came from using text and microbes, and physics-informed promoter strength prediction. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">17 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The missing ingredient: what makes biology's AI work better</h1>
+   <p>A model trained on one kind of data usually hits a ceiling. Today's six stories each break through one by adding a single missing ingredient. Hospitals pool what their models learn without pooling patients. A brain scan stands in for a gene measurement. A chemist's few written rules rescue an AI agent that had stalled.</p>
+   <p>The other three add something just as simple: a reward for variety, a sentence of plain-English context, and a dose of physics. Two items are peer-reviewed papers. Four are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: three separate data stores, each sending a small arrow to a shared central node, without moving the stores themselves, above a puzzle with one magenta piece being added</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+    </defs>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2">
+     <ellipse cx="90" cy="50" rx="44" ry="12"/><path d="M46 50V110c0 7 20 12 44 12s44-5 44-12V50"/>
+     <ellipse cx="280" cy="40" rx="44" ry="12"/><path d="M236 40V100c0 7 20 12 44 12s44-5 44-12V40"/>
+     <ellipse cx="470" cy="50" rx="44" ry="12"/><path d="M426 50V110c0 7 20 12 44 12s44-5 44-12V50"/>
+    </g>
+    <g stroke="#ff5a8c" stroke-width="2" fill="none" stroke-dasharray="5 5">
+     <path d="M110 128L250 164" marker-end="url(#ah)"/>
+     <path d="M280 118V150" marker-end="url(#ah)"/>
+     <path d="M450 128L310 164" marker-end="url(#ah)"/>
+    </g>
+    <circle cx="280" cy="172" r="12" fill="#ff5a8c" class="pulse"/>
+    <text x="280" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">shared lessons, not shared records</text>
+    <line x1="24" y1="222" x2="536" y2="222" stroke="#4a4a4a" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2">
+     <rect x="170" y="244" width="70" height="70" rx="4"/>
+     <rect x="245" y="244" width="70" height="70" rx="4"/>
+     <rect x="170" y="319" width="70" height="30" rx="4"/>
+    </g>
+    <rect x="330" y="300" width="70" height="40" rx="4" fill="#ff5a8c" opacity=".85"/>
+    <path d="M325 318H300" stroke="#ff5a8c" stroke-width="2" marker-end="url(#ah)"/>
+    <text x="420" y="270" font-family="Newsreader,Georgia,serif" font-size="18" fill="#ff5a8c">the missing piece</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Today's theme: each advance comes from adding one ingredient the model was missing.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Learning together, sharing nothing</a>
+ <a href="#s2">02 Gene maps from a brain scan</a>
+ <a href="#s3">03 An expert's eight rules</a>
+ <a href="#s4">04 Rewarding variety</a>
+ <a href="#s5">05 Where did this sample come from?</a>
+ <a href="#s6">06 Physics for promoters</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Hospitals learning together without sharing patient data</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.crmeth.2026.101695">Cell Reports Methods 101695, 16 December 2026 &middot; doi:10.1016/j.crmeth.2026.101695</a></p>
+ <p>The bacteria in our gut shift when a bowel tumour starts to grow, so a stool sample could one day help catch colorectal cancer early. The obstacle is data. Each hospital has only a few hundred samples. Privacy rules stop them from pooling patient records. And every hospital sequences a little differently, so a model trained in one place often stumbles in another.</p>
+ <p>Xiaoquan Su's group at Qingdao University, with clinical partners in Jinan, built <a href="https://doi.org/10.1016/j.crmeth.2026.101695">FedMbio</a> on federated learning. Each site trains its own model on its own data. Only what the model learned travels to the centre, never the samples. FedMbio adds shared reference points, a kind of common template of what disease-linked microbes look like, so that each site's model learns to see the data the same way. The team tested it on 3,586 samples from around the world: 15 datasets from whole-genome sequencing and 6 from a cheaper method that reads a single bacterial gene. It beat models trained at each site alone and came close to a model trained with all the data in one place. The gains were largest for precancerous growths called adenomas, the stage where catching disease matters most.</p>
+ <p class="why"><b>Why it matters.</b> Rare diseases and early-stage cancers never have enough cases in one hospital. A way to learn from many sites without moving anyone's data removes one of the biggest barriers to medical AI.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Predicting gene activity maps from an MRI scan</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1">bioRxiv 2026.12.14.773995, 16 December 2026</a></p>
+ <p>Spatial transcriptomics shows which genes are switched on, and where, across a slice of tissue. The catch is that the tissue has to be cut out and destroyed to measure it. MRI, by contrast, looks inside a living body without touching it. Researchers have long seen that MRI signals line up with some gene patterns. Nobody had seriously tried to predict the gene map from the scan.</p>
+ <p>Marc Niethammer's group at the University of California San Diego <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1">did exactly that</a> in the mouse brain. They trained image networks on six types of MRI contrast and tested them on slices of the opposite side of the brain that the networks had never seen. For 20 genes known to track MRI signals, the predictions agreed well with reality, with a correlation of 0.757 (1 would be perfect). Across all 500 measured genes the average fell to 0.473, still well ahead of simpler methods. Much of the success in grey matter came simply from knowing which brain region a spot belonged to. But in white matter, the wiring of the brain, MRI added real information that anatomy alone did not. This is a proof of concept in one averaged adult male mouse brain. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> If a scan can stand in, even roughly, for a molecular measurement, researchers could one day follow gene activity in a living animal over time instead of taking a single snapshot at the end.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Eight rules from an expert rescue an AI agent that had stalled</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.774042v1">bioRxiv 2026.12.14.774042, 16 December 2026</a></p>
+ <p>Ring-shaped peptides, called cyclic peptides, are a promising kind of drug. The data on them is scattered across journal articles, where a single molecule's structure is often split between a drawing, a sequence and a table of substitutions. AI agents that read papers can pull out numbers well. Piecing a structure together from three places is harder.</p>
+ <p>A team at Insilico Medicine <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.774042v1">tested agents</a> on 54 articles from a public database called CycPeptMPDB. Letting the agent learn from its own mistakes worked well for simple jobs: 95% of permeability values and 99% of machine-readable structures came out right. But for structures that had to be interpreted from the paper, it stalled at about half, and further tweaks to the workflow did not help. So an expert explained the errors in seven articles. Those explanations were boiled down into eight short rules, and the agent applies only the rules that fit each paper. Accuracy on the hard structures rose to 90%, and on ten fresh articles the final pipeline got 97% of structures right. Checking the benchmark against the original papers also turned up errors in 119 entries of the database itself. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Trial and error teaches an AI agent where it went wrong, not how an expert would read the page. A small amount of human know-how, written down well, can be worth more than many more rounds of automation.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Teaching drug-design AI to stop repeating itself</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1">bioRxiv 2026.12.14.773882, 16 December 2026</a></p>
+ <p>Generative AI can invent new drug-like molecules and be steered, through trial-and-reward learning, toward ones that score well on a target. The problem is that it gets stuck. It finds one good molecule and keeps proposing small variations of it. Chemists want several different starting points, in case the favourite fails later.</p>
+ <p>The usual fix penalises molecules that share the same core skeleton, which is an all-or-nothing test. Comparing every molecule with every other one would be fairer, but the cost grows with the square of the number of molecules. Ramon Alain Miranda Quintana's group at the University of Florida <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1">sidestepped this</a> with two methods whose cost grows only in step with the number of molecules. That makes it cheap to keep the whole history of a run sorted into groups and update it as new molecules appear. They built it into REINVENT, a widely used open-source design tool. Across three standard tests and 20 runs each, the best setting found up to five times more distinct high-scoring molecules than the best skeleton-based approach. They also show that counting skeletons alone can give a misleading sense of variety. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Most drug candidates fail. A design tool that hands chemists several genuinely different options, not one idea in disguise, gives a project more chances to succeed.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Working out where a microbial sample came from</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1">bioRxiv 2026.12.14.773876, 16 December 2026</a></p>
+ <p>Public databases hold DNA from millions of microbial samples: soil, seawater, skin, gut. To reuse them, you need to know where each sample came from, its "biome". That label is often missing or vague. Guessing it from which microbes are present can go wrong, because very different places can host similar communities.</p>
+ <p>Robert Finn's team at EMBL's European Bioinformatics Institute built <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1">Trapiche</a>, which reads two things at once: the list of microbes, and the plain-English description the original researchers wrote about their study. A language model reads the text and makes a broad call, such as "human" or "marine". A second network then uses the microbes to narrow it down. On an independent test of 4,459 samples from 87 studies it scored 0.80 on a standard accuracy measure, against 0.54 using microbes alone and 0.45 for an existing tool. Applied to MGnify, EBI's public microbiome resource, it assigned more detailed labels to 21,990 samples, 79.1% of them with high confidence. The biggest gain was for human skin. The tool is open source. It is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Data that cannot be found cannot be reused. Better labels make years of public sequencing searchable, and the trick of reading the scientists' own words is easy to borrow.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Adding physics to predict how strongly a gene switches on</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/bioinformatics/btag949">Bioinformatics, 16 December 2026 &middot; doi:10.1093/bioinformatics/btag949</a></p>
+ <p>In bacteria, a short stretch of DNA called a promoter sits in front of each gene and sets how strongly it is switched on. Synthetic biologists who engineer microbes to make medicines or chemicals need to dial that strength precisely. Most AI tools only say whether a stretch of DNA is a promoter, or sort it into "weak" or "strong".</p>
+ <p>Haitian Lin, Zhaohong Deng and colleagues at Jiangnan University, with a co-author at Murdoch University, present <a href="https://doi.org/10.1093/bioinformatics/btag949">Phi-HDB</a>, which predicts strength as a continuous number. It looks at the DNA in two ways at once: as a string of letters, and as a network of short repeated words and their positions. It is also trained to respect physical properties of the DNA, such as how it bends. On two test sets it explained about half (R&sup2; 0.52) and about three-quarters (R&sup2; 0.76) of the variation in measured strength. When the authors looked inside the model, the signals it relied on clustered around the "-10" region, a well-known landing spot for the cell's copying machinery. The code is <a href="https://github.com/LANNXXX/Phi-HDB">openly available</a>.</p>
+ <p class="why"><b>Why it matters.</b> A model that agrees with known biology about where it is looking is easier to trust, and continuous predictions are what engineers actually need to tune a microbe.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>Bring in a second source of information</h3>
+ <p>MRI alongside anatomy. The researchers' own words alongside the microbe list. Physical properties of DNA alongside its letters. In each case the second source covers a blind spot of the first. In the MRI study the authors even measured how much came from anatomy alone, which is the honest way to show what a new signal really adds.</p>
+ <h3>Human know-how is still cheap and powerful</h3>
+ <p>Eight written rules lifted an agent from about half to 90% on the hardest task. The same agent also exposed 119 errors in the database used to test it. Benchmarks are made by people and contain mistakes, so checking them against the original sources is part of the work.</p>
+ <h3>Collaboration and variety beat a single best answer</h3>
+ <p>Federated learning lets many small collections act like one large one. The drug-design study rewards several distinct good molecules over one favourite. Both treat a single dataset or a single answer as a weakness.</p>
+ <p>The honest caveat: four of these six are preprints and have not been peer reviewed. The MRI result comes from one averaged mouse brain. The cyclic peptide benchmark is 54 articles, and the drug-design comparison uses computer scoring functions, not laboratory tests. FedMbio matches, rather than beats, a model trained with all the data pooled.</p>
+ <p><strong>What single missing ingredient would most improve the models you rely on: more data, or one piece of the right context?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>FedMbio, federated learning on gut microbiome data for multi-center intestinal tumour detection</td><td><a href="https://doi.org/10.1016/j.crmeth.2026.101695">Cell Reports Methods, 10.1016/j.crmeth.2026.101695</a></td><td>16 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>Multi-parametric MRI predicts spatial gene expression in the mouse brain</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1">bioRxiv 2026.12.14.773995</a></td><td>16 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>LLM agents with expert-guided adaptive context for cyclic peptide data extraction</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.774042v1">bioRxiv 2026.12.14.774042</a></td><td>16 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>On-the-fly diversity metrics for generative molecular design (iSIM, BitBIRCH, REINVENT)</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1">bioRxiv 2026.12.14.773882</a></td><td>16 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Trapiche, biome classification of metagenomes from text and taxonomic profiles</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1">bioRxiv 2026.12.14.773876</a></td><td>16 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Phi-HDB, physics-informed prokaryotic promoter strength prediction</td><td><a href="https://doi.org/10.1093/bioinformatics/btag949">Bioinformatics, 10.1093/bioinformatics/btag949</a></td><td>16 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology this week, each one improved by adding a single missing ingredient.</p>
+  <ol>
+   <li>FedMbio lets hospitals train a gut-microbiome cancer detector together without sharing patient data. On 3,586 samples from 21 datasets it came close to a fully pooled model, with the biggest gains for precancerous adenomas (<em>Cell Reports Methods</em>).</li>
+   <li>MRI predicted spatial gene-expression maps in the mouse brain: correlation 0.757 for 20 MRI-linked genes, 0.473 across all 500 (preprint, not peer reviewed).</li>
+   <li>Eight expert-written rules lifted an AI agent from about half to 90% accuracy on reading cyclic peptide structures from papers, and exposed 119 errors in the benchmark database (preprint, not peer reviewed).</li>
+   <li>A cheap, always-on diversity penalty for generative drug design found up to 5&times; more distinct high-scoring molecules than skeleton-based penalties (preprint, not peer reviewed).</li>
+   <li>Trapiche reads study descriptions plus microbe lists to label where a metagenome came from: 0.80 vs 0.54 from microbes alone, and new labels for 21,990 public samples (preprint, not peer reviewed).</li>
+   <li>Phi-HDB adds DNA physics to predict bacterial promoter strength as a continuous number, explaining up to 76% of measured variation (<em>Bioinformatics</em>).</li>
+  </ol>
+  <p>The thread: more data is not always the answer. Often it is one piece of the right context.</p>
+  <p>What single missing ingredient would most improve the models you rely on?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 17 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
