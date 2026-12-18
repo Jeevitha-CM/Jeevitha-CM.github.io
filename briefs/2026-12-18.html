@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortcuts and borrowed knowledge: how biology's AI really learns | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six verified developments from 17 December 2026 - hidden shortcuts that inflate enzyme turnover predictions, protein language models trained one domain at a time, cell tracking with an off-the-shelf table model, AI-designed small molecules for RNA and DNA targets, predicting single-cell responses to gene perturbations in new cell types, and using unlabelled antibody candidates to adapt developability predictors. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5;white-space:nowrap}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">18 December 2026 &middot; Six developments &middot; 8 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Shortcuts and borrowed knowledge: how biology's AI really learns</h1>
+   <p>A model can score well for the wrong reason. Today's lead story shows how enzyme predictors looked accurate mostly by learning patterns in how data gets reported, not how mutations work. Once the shortcuts were blocked, much of the accuracy went away.</p>
+   <p>The other five show the good version of the same idea: borrowing knowledge honestly. A general-purpose table model tracks cells without any tracking training. Lessons from protein drug pockets help design molecules for RNA and DNA. Two models adapt to new cells and new antibody pools using data nobody had to label. Two items are peer-reviewed papers. Four are preprints, which means they have not yet been peer reviewed, and they are labelled as such throughout.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a long winding path from a start point to a goal, with a dashed magenta shortcut cutting straight across and crossed out; below, an arrow carrying a block from one box labelled known to another labelled new</title>
+    <defs>
+     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker>
+     <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f3f1ec"/></marker>
+    </defs>
+    <circle cx="60" cy="110" r="10" fill="none" stroke="#f3f1ec" stroke-width="2"/>
+    <circle cx="500" cy="110" r="10" fill="#f3f1ec"/>
+    <path d="M70 110C130 20 190 20 220 90S320 190 360 120S450 40 490 110" fill="none" stroke="#f3f1ec" stroke-width="2" marker-end="url(#aw)"/>
+    <path d="M72 116H488" fill="none" stroke="#ff5a8c" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M262 98L298 134M298 98L262 134" stroke="#ff5a8c" stroke-width="3"/>
+    <text x="280" y="188" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#a9a69f">the shortcut looks faster, but learns nothing</text>
+    <line x1="24" y1="204" x2="536" y2="204" stroke="#4a4a4a" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2">
+     <rect x="70" y="230" width="140" height="90" rx="6"/>
+     <rect x="350" y="230" width="140" height="90" rx="6"/>
+    </g>
+    <rect x="118" y="258" width="44" height="34" rx="4" fill="#ff5a8c" opacity=".85"/>
+    <rect x="398" y="258" width="44" height="34" rx="4" fill="#ff5a8c" class="pulse"/>
+    <path d="M222 275H338" stroke="#ff5a8c" stroke-width="2" marker-end="url(#ah)"/>
+    <text x="140" y="340" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="17" fill="#f3f1ec">what is known</text>
+    <text x="420" y="340" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="17" fill="#ff5a8c">what is new</text>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Today's theme: shortcuts that only look like learning, and honest ways to borrow knowledge from one problem for another.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 The shortcut in enzyme predictions</a>
+ <a href="#s2">02 Reading proteins one domain at a time</a>
+ <a href="#s3">03 Tracking cells with a table model</a>
+ <a href="#s4">04 Drug design for RNA and DNA</a>
+ <a href="#s5">05 Gene knockouts in new cells</a>
+ <a href="#s6">06 Using the unlabelled pile</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>The hidden shortcut inside enzyme speed predictions</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2625112123">PNAS 123(51) e2625112123, published online 17 December 2026 &middot; doi:10.1073/pnas.2625112123</a></p>
+ <p>Enzymes are the cell's workers, and one key number describes how fast each one works: its turnover number, written k<sub>cat</sub>. Protein engineers would love to know, before going into the lab, whether a mutation will speed an enzyme up or slow it down. Several machine learning models claim to predict this from the protein sequence with high accuracy.</p>
+ <p>Yvan Rousset, Alexander Kroll and Martin Lercher at Heinrich Heine University D&uuml;sseldorf <a href="https://doi.org/10.1073/pnas.2625112123">looked at where that accuracy comes from</a>. They found two biases in the data. Variants of the same enzyme all sit in a narrow speed range, so guessing "about the same as the original" is already close. And mutations reported together tend to move in the same direction. Simple baseline methods that only use these two patterns matched or beat the published models. The team then rebuilt the task: predict the change between two mutants of the same enzyme, tested on pairs the model has never seen. Under these strict conditions their first model explains roughly one third of the variation, and it beats existing models on tests where information cannot leak between training and testing.</p>
+ <p class="why"><b>Why it matters.</b> A high score is not the same as understanding. Any field that trains on collected lab measurements, which is most of biology, can carry the same hidden shortcuts, and this paper shows a way to test for them.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Protein language models that read one domain at a time</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/bioinformatics/btag948">Bioinformatics, published online 17 December 2026 &middot; doi:10.1093/bioinformatics/btag948</a> &middot; <a href="https://github.com/psipred/tedlm">code (Apache-2.0)</a></p>
+ <p>Protein language models learn from millions of protein sequences, much as chatbots learn from text. Most of them read each protein from end to end. But proteins are built from domains: compact, folded units that each do a job. Between them sit floppy linkers and disordered stretches that may only add noise.</p>
+ <p>David Jones's group at University College London trained <a href="https://doi.org/10.1093/bioinformatics/btag948">TEDlm</a> on domain segments only. A second version, TEDlm3D, also learns which parts of the chain sit close together in AlphaFold's predicted structures. On a hard test, spotting distantly related proteins that share a fold, a 650-million-parameter TEDlm scored 0.28 on the paper's main metric, beating the much larger 3-billion-parameter ESM2. The 1.3-billion TEDlm3D, with the best internal layer chosen by cross-validation, scored 0.61 against 0.52 for Foldseek, a tool that compares actual 3D structures. TEDlm did this from sequence alone. Code and weights are public.</p>
+ <p class="why"><b>Why it matters.</b> Cleaner training data let a smaller model beat a bigger one. Finding distant relatives of a protein is often the first clue to what an unknown gene does.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Tracking cells in microscope videos with an off-the-shelf table model</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774681v1">bioRxiv 2026.12.16.774681, 17 December 2026</a></p>
+ <p>In time-lapse microscopy, scientists need to know which cell in one frame is which cell in the next, and which ones divided. The best tools are neural networks trained on many hand-labelled cell family trees. Those labels are scarce, and each new microscope or organism usually means retraining.</p>
+ <p>Lo&iuml;c Royer's group at Biohub, San Francisco built <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774681v1">TabulaTrack</a>, which is never trained on tracking at all. Each possible link between two cells becomes a row in a table. A pretrained "tabular foundation model", a general AI for spreadsheet-style data, scores every row after seeing a few hundred labelled examples. An optimiser then assembles the scores into consistent family trees. On the hidden test set of the Cell Tracking Challenge it ranked third on the official leaderboard, 0.014 behind the best trained method, and first or tied first on 6 of 16 datasets. On a bacteria dataset unlike anything it had seen, 34 hand-checked links halved its error. A trained method needed 134 links for the same gain. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> A lab with a new kind of movie and no labelled data could get good tracking by checking a few dozen links by hand, instead of building a full training set first.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Borrowing from proteins to design drugs for RNA and DNA</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774698v1">bioRxiv 2026.12.16.774698, 17 December 2026</a></p>
+ <p>Most drugs bind proteins, and AI tools that design new drug molecules learned from tens of thousands of protein structures. RNA and DNA can also hold small molecules in pockets, which opens new ways to treat disease. But far fewer of those structures exist, so the AI tools have little to learn from.</p>
+ <p>Zhi John Lu's group, at the MOE Key Laboratory of Bioinformatics in China, built <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774698v1">Nucleic2smol</a>, which describes pockets with shared physical and chemical features so that lessons from protein pockets carry over to RNA and DNA. On curated RNA benchmarks it beat six other generators on recovering known binders, docking scores, drug-likeness and ease of synthesis. The team then made and tested molecules in the lab. Its most common design bound an RNA aptamer called Clivia and blocked its fluorescent dye, both in solution and inside cells. A second molecule bound a knotted DNA structure, a G-quadruplex, in the promoter of the cancer gene KRAS, and reduced that gene's transcription in cells. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> RNA and DNA structures are largely untapped drug targets. Showing that design knowledge can be transferred, and backing it with lab tests, makes them easier to pursue.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Predicting how cells respond to gene knockouts, in cells never tested</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774442v1">bioRxiv 2026.12.15.774442, 17 December 2026</a></p>
+ <p>Turning off one gene and reading how every other gene in a cell responds is a powerful experiment, but there are far too many genes and cell types to test them all. "Virtual cell" models try to predict the result instead. They struggle because most genes do not respond at all, which buries the few that do.</p>
+ <p>Raghu Kalluri's group at the University of Texas Medical Branch built <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774442v1">K-Nexus</a>, which uses known gene networks and gives extra weight to the genes that actually change. Across six single-cell datasets it recovered the responding genes better than eight other methods. In a cell line it had never seen, it did better than its rivals after adapting on untreated cells alone, and improved further with just 5% of that cell line's experiments. In a past screen of melanoma cells facing T cells, its outputs picked out known immune-escape genes, CD58, STAT1 and JAK1, and nominated a new candidate, CCT3, which still needs testing. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> If a model can adapt to a new cell type using only cheap untreated samples, labs can narrow a huge screen down to a shortlist before spending money on experiments.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Using the unlabelled pile to judge antibody candidates</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774388v1">bioRxiv 2026.12.15.774388, 17 December 2026</a> &middot; <span class="lab nw">Dataset/code</span> <a href="https://github.com/AstraZeneca/PLM-Developability">github.com/AstraZeneca/PLM-Developability</a></p>
+ <p>Before an antibody becomes a medicine, teams check its "developability": will it be made in good amounts, and will it stick to things it should not? Machine learning can flag bad candidates early. But each new screening campaign brings sequences unlike the training set, and few have lab labels.</p>
+ <p>Ziko Imtiaz Masud and M. Boroumand at AstraZeneca <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774388v1">compared five ways</a> to adapt protein language models. These ranged from using the raw model as is, to fine-tuning it, to a method called Gini-TIM that learns from the unlabelled candidates in the current pool. A small learned transformation of the model's output gave the biggest gains when labels were scarce and the test set had close relatives in training. Gini-TIM added modest gains that depended on the setting. When whole antibody loop sequences were held out, no method won everywhere. The honest result is mixed, and the datasets, splits and code are public. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Drug teams always have far more unlabelled candidates than tested ones. Knowing when that pile helps, and when it does not, saves effort and avoids false confidence.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <p class="kicker" style="color:#a9a69f">Three threads connect today's six.</p>
+ <h3>Test for shortcuts before trusting a score</h3>
+ <p>The enzyme study is the warning. Simple rules that exploit how data was collected matched sophisticated models. The AstraZeneca study makes the same point gently: when the test set has no close relatives in training, no method wins everywhere. Both teams split their data so that close relatives cannot leak between training and testing, and both report what survives.</p>
+ <h3>Knowledge travels further than expected</h3>
+ <p>A table model built for spreadsheets tracks cells. Protein pocket chemistry helps design binders for RNA and DNA. A gene response model adapts to a new cell line using only untreated cells. In each case the borrowed knowledge was checked on a new problem, not just assumed.</p>
+ <h3>Cleaner input can beat a bigger model</h3>
+ <p>TEDlm trained on domains rather than whole proteins and beat a model nearly five times its size. Choosing what to feed a model is as important as how large it is.</p>
+ <p>The honest caveat: four of these six are preprints and have not been peer reviewed. The enzyme model still explains only about a third of the variation. The Nucleic2smol lab tests cover two targets. The K-Nexus candidate CCT3 is a prediction that has not yet been tested.</p>
+ <p><strong>Which result in your field would you most like to see re-tested with the shortcuts blocked?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Overcoming systematic data biases enables accurate prediction of enzyme k<sub>cat</sub> fold changes for computational protein design</td><td><a href="https://doi.org/10.1073/pnas.2625112123">PNAS, 10.1073/pnas.2625112123</a></td><td>17 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>TEDlm, domain-centric protein language models for homology, contact and function prediction</td><td><a href="https://doi.org/10.1093/bioinformatics/btag948">Bioinformatics, 10.1093/bioinformatics/btag948</a></td><td>17 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>TabulaTrack, few-shot cell tracking with tabular foundation models</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774681v1">bioRxiv 2026.12.16.774681</a></td><td>17 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Nucleic2smol, bridging protein and nucleic-acid pockets for structure-based small-molecule design</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774698v1">bioRxiv 2026.12.16.774698</a></td><td>17 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>K-Nexus, perturbation-responsive single-cell expression prediction</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774442v1">bioRxiv 2026.12.15.774442</a></td><td>17 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Transductive learning for antibody developability under distribution shift (AstraZeneca)</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774388v1">bioRxiv 2026.12.15.774388</a>; <a href="https://github.com/AstraZeneca/PLM-Developability">code</a></td><td>17 Dec</td><td>Preprint + code</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <p class="kicker">Paste this straight into a LinkedIn or X post and link the article.</p>
+ <div class="post">
+  <p>Six things from AI &times; biology this week: one shortcut exposed, and five honest ways to borrow knowledge.</p>
+  <ol>
+   <li>Enzyme speed (k<sub>cat</sub>) predictors looked accurate mostly thanks to biases in how data is reported. Simple baselines matched them. A stricter pairwise test leaves about a third of the variation explained (<em>PNAS</em>).</li>
+   <li>TEDlm trains protein language models on folded domains only. A 650M model beat the 3B ESM2 on remote homology, and TEDlm3D beat Foldseek 0.61 vs 0.52 from sequence alone (<em>Bioinformatics</em>).</li>
+   <li>TabulaTrack tracks cells with an off-the-shelf table model and no tracking training: 3rd on the Cell Tracking Challenge leaderboard (preprint, not peer reviewed).</li>
+   <li>Nucleic2smol carries lessons from protein pockets to RNA and DNA; designed molecules hit an RNA aptamer and a KRAS promoter G-quadruplex in lab tests (preprint, not peer reviewed).</li>
+   <li>K-Nexus predicts single-cell responses to gene knockouts and adapts to a new cell line using only untreated cells (preprint, not peer reviewed).</li>
+   <li>AstraZeneca tested five ways to adapt protein language models for antibody developability; the results are mixed and the code is public (preprint, not peer reviewed).</li>
+  </ol>
+  <p>The thread: a high score is not understanding, but knowledge does travel when you test it honestly.</p>
+  <p>Which result in your field would you like re-tested with the shortcuts blocked?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 18 December 2026. Every figure here comes from the source linked in the sources table. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

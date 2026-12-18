@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-18",
+    "display_date": "18 December 2026",
+    "file": "2026-12-18.html",
+    "title": "Shortcuts and borrowed knowledge: how biology's AI really learns",
+    "summary": "Six developments from 17 December 2026: hidden data biases that inflate enzyme speed predictions, protein language models trained one folded domain at a time, cell tracking with an off-the-shelf table model, AI-designed small molecules for RNA and DNA targets tested in the lab, predicting how cells respond to gene knockouts in cell types never tested, and when unlabelled antibody candidates help developability predictions.",
+    "items": 6
+  },
+  {
     "date": "2026-12-17",
     "display_date": "17 December 2026",
     "file": "2026-12-17.html",

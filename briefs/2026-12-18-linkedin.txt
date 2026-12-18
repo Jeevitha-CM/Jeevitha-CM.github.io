@@ -1,0 +1,21 @@
+Six things from AI × biology this week: one shortcut exposed, and five honest ways to borrow knowledge.
+
+1. Enzyme speed (kcat) predictors looked accurate mostly thanks to biases in how data is reported. Simple baselines matched them. A stricter pairwise test leaves about a third of the variation explained (PNAS).
+
+2. TEDlm trains protein language models on folded domains only. A 650M model beat the 3B ESM2 on remote homology, and TEDlm3D beat Foldseek 0.61 vs 0.52 from sequence alone (Bioinformatics).
+
+3. TabulaTrack tracks cells in microscope videos with an off-the-shelf table model and no tracking training, ranking 3rd on the Cell Tracking Challenge leaderboard (preprint, not peer reviewed).
+
+4. Nucleic2smol carries lessons from protein drug pockets to RNA and DNA. Designed molecules hit an RNA aptamer and a KRAS promoter G-quadruplex in lab tests (preprint, not peer reviewed).
+
+5. K-Nexus predicts single-cell responses to gene knockouts and adapts to a new cell line using only untreated cells (preprint, not peer reviewed).
+
+6. AstraZeneca tested five ways to adapt protein language models for antibody developability. The results are mixed, and the data and code are public (preprint, not peer reviewed).
+
+The thread: a high score is not understanding, but knowledge does travel when you test it honestly.
+
+Which result in your field would you like re-tested with the shortcuts blocked?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-18.html
+
+#AIinBiology #ProteinDesign #Bioinformatics #SingleCell #DrugDiscovery #MachineLearning
