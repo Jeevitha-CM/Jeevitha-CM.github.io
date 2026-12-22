@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one lesson: look at what the AI was taught, then test it properly.
+
+1. Adding non-European patients to an AI that reads rare diseases from faces raised first-guess accuracy for non-European patients by 17.1 percentage points, with no loss for European patients (Nature Genetics).
+
+2. Six open-source antibody design tools took the same lab test: 178 of 2,445 designs stuck to their target (preprint, not peer reviewed).
+
+3. TmBench shows that many protein heat-stability models lean on the organism's growth temperature, not the protein itself (preprint, not peer reviewed).
+
+4. For a rice blast DNA tool, cleaning the training labels made the difference. A hidden bug had removed every true deletion from training one model (preprint, not peer reviewed).
+
+5. TomoSegNet learned to trace cell membranes only from simulated images, then beat other advanced tools on real ones (Nature Methods).
+
+6. Anthropic released several hundred AI-generated biology conjectures and up to $100 million to test them. They are ideas, not findings (company release).
+
+The thread: good teachers and hard exams matter more than clever models.
+
+If you could check one AI tool's training data, which would you pick?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-22.html
+
+#AIinBiology #Genomics #RareDisease #ProteinDesign #Bioinformatics #MachineLearning

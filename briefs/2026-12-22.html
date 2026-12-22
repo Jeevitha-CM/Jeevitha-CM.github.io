@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good teachers, hard exams: what makes biology's AI trustworthy | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six developments from 17 to 20 December 2026 - fairer face-based rare disease diagnosis, a lab test of six antibody design tools, protein heat-stability models that learned the wrong lesson, cleaning training labels for a rice blast DNA tool, tracing cell membranes from simulated images, and a catalogue of unconfirmed AI-made biology ideas. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">22 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Good teachers, hard exams: what makes biology's AI trustworthy</h1>
+   <p>An AI is only as good as its lessons, and we only know how good it is if the exam is fair. In today's lead story, a face-reading tool for rare diseases got much better for the patients it used to miss, once they were included in its training.</p>
+   <p>The other five follow the same thread: dirty labels, useful simulations, a model that learned the wrong thing, a proper lab test, and a long list of ideas still waiting for proper experiments. Two items are peer-reviewed papers, three are preprints that have not been peer reviewed, and one is a company release.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a grid of training examples, a few of them marked magenta as faulty, feeds a small network, which is then checked against an exam sheet with ticks and a cross</title>
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a8c"/></marker></defs>
+    <rect x="24" y="106" width="144" height="122" rx="6" fill="none" stroke="#8a8780" stroke-width="1.5"/>
+    <circle cx="44" cy="128" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="70" cy="128" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="96" cy="128" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="122" cy="128" r="7" fill="#ff5a8c" stroke="#ff5a8c" stroke-width="2"/><circle cx="148" cy="128" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="44" cy="154" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="70" cy="154" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="96" cy="154" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="122" cy="154" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="148" cy="154" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="44" cy="180" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="70" cy="180" r="7" fill="#ff5a8c" stroke="#ff5a8c" stroke-width="2"/><circle cx="96" cy="180" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="122" cy="180" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="148" cy="180" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="44" cy="206" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="70" cy="206" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="96" cy="206" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="122" cy="206" r="7" fill="none" stroke="#f3f1ec" stroke-width="2"/><circle cx="148" cy="206" r="7" fill="#ff5a8c" stroke="#ff5a8c" stroke-width="2"/>
+    <path d="M178 167H212" stroke="#ff5a8c" stroke-width="2" marker-end="url(#ah)"/><path d="M350 167H384" stroke="#ff5a8c" stroke-width="2" marker-end="url(#ah)"/>
+    <g stroke="#8a8780" stroke-width="1.5"><path d="M232 128L281 110M232 128L281 167M232 128L281 224M232 206L281 110M232 206L281 167M232 206L281 224M281 110L330 167M281 167L330 167M281 224L330 167"/></g>
+    <g fill="#141414" stroke="#f3f1ec" stroke-width="2"><circle cx="232" cy="128" r="10"/><circle cx="232" cy="206" r="10"/><circle cx="281" cy="110" r="10"/><circle cx="281" cy="167" r="10"/><circle cx="281" cy="224" r="10"/></g>
+    <circle cx="330" cy="167" r="10" fill="#ff5a8c" class="pulse"/>
+    <rect x="396" y="90" width="136" height="154" rx="6" fill="none" stroke="#f3f1ec" stroke-width="2"/>
+    <g stroke="#8a8780" stroke-width="2"><path d="M446 120H514M446 152H504M446 184H514M446 216H498"/></g>
+    <g fill="none" stroke="#f3f1ec" stroke-width="3"><path d="M414 120l6 7l11 -14M414 152l6 7l11 -14M414 216l6 7l11 -14"/></g>
+    <path d="M415 177l14 14M429 177l-14 14" stroke="#ff5a8c" stroke-width="3"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="17" text-anchor="middle" fill="#f3f1ec"><text x="96" y="276">the lessons</text><text x="281" y="276">the model</text><text x="464" y="276">the exam</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Today's theme: a few bad examples in the lessons can shape a model, and only a good exam will show it.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Rare diseases, fairer faces</a>
+ <a href="#s2">02 Antibody AI in the lab</a>
+ <a href="#s3">03 The wrong lesson about heat</a>
+ <a href="#s4">04 Dirty labels, hidden bug</a>
+ <a href="#s5">05 Learning from a simulator</a>
+ <a href="#s6">06 AI ideas awaiting a lab</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Reading rare diseases from faces, fairly</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41588-026-02868-5">Nature Genetics, 18 December 2026 &middot; doi:10.1038/s41588-026-02868-5</a></p>
+ <p>Many rare genetic conditions leave subtle signs in the face. AI tools can compare a patient's photo with known cases and suggest which conditions a doctor should consider. But most of these tools learned mainly from patients of European ancestry, so they can miss the same condition in everyone else.</p>
+ <p>An international team led from the University of Bonn built the <a href="https://doi.org/10.1038/s41588-026-02868-5">GestaltMatcher Database</a> to measure that gap and try to close it. The part they studied holds 10,980 portraits of 8,346 patients with 581 disorders. They added non-European cases in two places: the photos the AI learns from, and the reference gallery it compares against. For patients of non-European ancestries, the share whose correct diagnosis came out as the very first suggestion rose by 17.1 percentage points. Accuracy for European patients did not suffer.</p>
+ <p class="why"><b>Why it matters.</b> Families can wait years for the name of a rare disease. This is evidence that fairness here is not a trade-off: better data helped the people who were being missed, and cost nobody else.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Six antibody designers, one honest lab test</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1">bioRxiv 2026.12.17.774732, 18 December 2026</a></p>
+ <p>Antibodies are proteins that grip a chosen target, and many modern medicines are built from them. Several free AI tools now claim to design new ones from scratch. Comparing the claims is hard, because each team picks its own targets and its own lab test.</p>
+ <p>Researchers including Bowen Jing at Divergence Labs <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1">put six open-source methods through the same exam</a>. Each designed nanobodies, a small kind of antibody, against the same 17 medical targets with matched computing effort. The team then made the designs and measured whether they stuck. Of 2,445 designs, 178 did, or about 7%. The best success rate for a single method was 13.8% of designs, and the best methods found a binder for up to 15 of the 17 targets. A separate structure-prediction model's confidence score tracked closely with which methods did well. All tested sequences and raw measurements are public. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Most AI designs still fail, but at about one hit in fourteen, a lab can test a few dozen candidates and reasonably hope for a binder. Sticking to a target is only the first step towards a medicine.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>When the protein model learned the wrong lesson</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1">bioRxiv 2026.12.11.772873, 18 December 2026</a></p>
+ <p>Proteins fall apart when they get too hot. Knowing the melting point of each one helps in designing sturdier enzymes for industry and medicine. AI models that read protein sequences have reported very good scores at predicting it.</p>
+ <p>Fabrizio Pucci's team at the Universit&eacute; Libre de Bruxelles built <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1">TmBench</a>, a stricter test. Many leading models did much worse on it. The biggest clue came from testing within one organism at a time, where scores dropped sharply. The models tended to recognise which organism a protein came from and predict the temperature that organism likes to grow at. That is related to the protein's own melting point, but it is not the same thing. On outside data the models had never seen, scores fell further. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> An engineer wants to know which version of <em>one</em> protein is tougher. A model that has really learned “this looks like a heat-loving microbe” cannot answer that.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Dirty labels, and a bug that hid every deletion</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773510v1">bioRxiv 2026.12.12.773510, 20 December 2026</a></p>
+ <p>Rice blast is a fungus that attacks rice. Pocket-sized DNA sequencers could one day help track it in the field, but the software that spots DNA changes was trained on human or bacterial DNA.</p>
+ <p>Roman Gorbenko and Alexey Lagunin <a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773510v1">retrained one such tool, Clair3, for the fungus</a>. First they checked their answer key against a second sequencing method. Single-letter changes held up well. But for small insertions and deletions taken from one common type of genome assembly, only about half were confirmed. Training on the cleaned key lifted the score for those changes to 0.813, where 1 is perfect. The uncleaned key gave 0.724, and the best matching ready-made model gave 0.754. For single-letter changes, retraining brought no real gain. Along the way, one model found just 1 of 276 real deletions. The cause was a tiny counting error in the training code, combined with the way the data was filtered. Together they had silently removed every deletion from its lessons. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> The model never complained. It simply could not see what it had never been shown. Checking what is really in the training data can matter more than choosing a cleverer model.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Learning to see cell membranes from a simulator</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03409-y">Nature Methods, 17 December 2026 &middot; doi:10.1038/s41592-026-03409-y</a></p>
+ <p>Cryo-electron tomography takes 3D pictures of frozen cells at very fine detail. A key step is tracing the membranes, the thin walls that wrap cells and their compartments. AI can do it, but it usually learns from tracings made by people. The images also have distortions that make parts of a membrane vanish, and nobody can trace what they cannot see.</p>
+ <p>Teams at Thermo Fisher Scientific and the University of Murcia took another route with <a href="https://doi.org/10.1038/s41592-026-03409-y">TomoSegNet</a>. They built a simulator that creates realistic images using the physics of membranes, so the right answer is always known, even for the parts that vanish. Trained only on these artificial images, their model beat other advanced tools on a varied set of real data. Its edge was clearest on the missing membranes.</p>
+ <p class="why"><b>Why it matters.</b> Made-up data has a bad name, but here it taught something human labels could not. It worked because the simulator was built on real physics and the exam used real images.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Hundreds of AI-made ideas, waiting for a lab</h2></div>
+ <p class="meta"><span class="lab nw">Company release</span> <a href="https://www.anthropic.com/conjectures">Anthropic, 17 December 2026, updated 18 December</a> &middot; <a href="https://doi.org/10.1038/d41586-026-04156-y">Nature news, 17 December 2026</a></p>
+ <p>The AI company Anthropic released <a href="https://www.anthropic.com/conjectures">Claude Conjectures</a>, an open catalogue of several hundred biology ideas proposed by its AI agents. The agents searched public DNA and protein data, criticised each other's leads and checked the literature. Company scientists then chose what to publish. The ideas range from unusual genetic codes to smell receptors in sharks.</p>
+ <p>The word “conjecture” is deliberate: these are not confirmed by experiment. The company reports only preliminary lab evidence for four of them, and says some will prove false or turn out to be known already. It is offering up to $100 million for academic and non-profit labs to test them. Each project gets $120,000 in cash plus $100,000 in credits for the company's own AI. Reactions are mixed. <a href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/">Scientists quoted by Fortune</a> were enthusiastic, while <a href="https://aiweekly.co/alerts/anthropic-releases-hundreds-of-ai-biology-conjectures-and-offers-100-million">others were sharply critical on social media</a>. These are the company's claims about its own product.</p>
+ <p class="why"><b>Why it matters.</b> Ideas are becoming cheap, and careful experiments are not. Labs are asked to share results within six months, including failures. That record will say more than the size of the list.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Look at the lessons first</h3>
+ <p>More varied faces, cleaner labels and a physics-based simulator each improved a model by changing what it was taught.</p>
+ <h3>Then set a hard exam</h3>
+ <p>TmBench and the antibody study show why. One found that high scores hid the wrong lesson. The other replaced separate claims with one shared lab test.</p>
+ <p>The caveats: three of these six are preprints and have not been peer reviewed. The rice blast tool was judged on one held-out fungal sample. The conjectures are ideas, not findings.</p>
+ <p><strong>If you could check one AI tool's training data, which would you pick?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. Journal and preprint items are based on their abstracts. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Performance of AI face analysis for rare diseases across global populations, GestaltMatcher Database</td><td><a href="https://doi.org/10.1038/s41588-026-02868-5">Nature Genetics, 10.1038/s41588-026-02868-5</a></td><td>18 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>Large-scale experimental benchmark of open-source generative antibody design methods</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1">bioRxiv 2026.12.17.774732</a></td><td>18 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>TmBench, assessing protein language models for predicting protein thermal stability</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1">bioRxiv 2026.12.11.772873</a></td><td>18 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Fine-tuning a nanopore variant caller for the rice blast fungus: label quality decides indel accuracy</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773510v1">bioRxiv 2026.12.12.773510</a></td><td>20 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>TomoSegNet, membrane segmentation for cryo-electron tomography by simulating the cellular context</td><td><a href="https://doi.org/10.1038/s41592-026-03409-y">Nature Methods, 10.1038/s41592-026-03409-y</a></td><td>17 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>06</td><td>Claude Conjectures, catalogue of AI-generated biology hypotheses</td><td><a href="https://www.anthropic.com/conjectures">Anthropic</a>; <a href="https://doi.org/10.1038/d41586-026-04156-y">Nature news (headline record only)</a>; <a href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/">Fortune</a></td><td>17 Dec</td><td>Company release + news</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one lesson: look at what the AI was taught, then test it properly.</p>
+  <ol>
+   <li>Adding non-European patients to an AI that reads rare diseases from faces raised first-guess accuracy for non-European patients by 17.1 percentage points, with no loss for European patients (<em>Nature Genetics</em>).</li>
+   <li>Six open-source antibody design tools took the same lab test: 178 of 2,445 designs stuck to their target (preprint, not peer reviewed).</li>
+   <li>TmBench shows that many protein heat-stability models lean on the organism's growth temperature, not the protein itself (preprint, not peer reviewed).</li>
+   <li>For a rice blast DNA tool, cleaning the training labels made the difference. A hidden bug had removed every true deletion from training one model (preprint, not peer reviewed).</li>
+   <li>TomoSegNet learned to trace cell membranes only from simulated images, then beat other advanced tools on real ones (<em>Nature Methods</em>).</li>
+   <li>Anthropic released several hundred AI-generated biology conjectures and up to $100 million to test them. They are ideas, not findings (company release).</li>
+  </ol>
+  <p>The thread: good teachers and hard exams matter more than clever models.</p>
+  <p>If you could check one AI tool's training data, which would you pick?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 22 December 2026. Every figure here comes from the source linked beside it. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
