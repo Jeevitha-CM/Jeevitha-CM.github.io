@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second looks: simple checks that caught biology's AI out | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics: six developments from 21 December 2026 - an RNA folding contest won without deep learning, structure models that flip mirror-image drug molecules, misleading comparisons in pooled cell atlases, gut bacteria genes that may be software errors, checking rice genes by protein shape, and seven mouse brain atlases joined into one map. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">23 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Second looks: simple checks that caught biology's AI out</h1>
+   <p>More than 1,700 teams raced to predict the shapes of RNA molecules. The best strategy used no deep learning at all. It looked up shapes that were already known.</p>
+   <p>Today's other stories share that spirit. A plain question, asked at the right moment, showed where clever tools go wrong or gave them a better footing. Two items are peer-reviewed papers and four are preprints that have not been peer reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a molecule on the left and its mirror image on the right of a dashed mirror line, with a magnifying glass over the mirrored one</title>
+    <path d="M270 56V262" stroke="#ff5a8c" stroke-width="2" stroke-dasharray="7 7"/>
+    <g transform="translate(140 170) scale(1 1)"><path d="M0 0L0 -62M0 0L-58 30M0 0L52 40" stroke="#8a8780" stroke-width="3"/><path d="M0 0L34 -30L44 -18z" fill="#8a8780"/><circle r="15" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><circle cy="-72" r="13" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><rect x="-80" y="24" width="24" height="24" rx="3" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><path d="M60 30L76 58H44z" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><circle cx="46" cy="-30" r="12" fill="#f3f1ec"/></g>
+    <g transform="translate(400 170) scale(-1 1)"><path d="M0 0L0 -62M0 0L-58 30M0 0L52 40" stroke="#8a8780" stroke-width="3"/><path d="M0 0L34 -30L44 -18z" fill="#8a8780"/><circle r="15" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><circle cy="-72" r="13" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><rect x="-80" y="24" width="24" height="24" rx="3" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><path d="M60 30L76 58H44z" fill="#141414" stroke="#f3f1ec" stroke-width="2"/><circle cx="46" cy="-30" r="12" fill="#ff5a8c"/></g>
+    <circle cx="354" cy="140" r="34" fill="none" stroke="#ff5a8c" stroke-width="3" class="pulse"/><path d="M330 164L298 198" stroke="#ff5a8c" stroke-width="6" stroke-linecap="round"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="17" text-anchor="middle" fill="#f3f1ec"><text x="140" y="300">what you asked for</text><text x="400" y="300">what you got</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Two mirror-image molecules look alike at a glance. Only a second look shows that they are different.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 RNA contest, old trick</a>
+ <a href="#s2">02 Mirror-image molecules</a>
+ <a href="#s3">03 When the lab outshouts the disease</a>
+ <a href="#s4">04 Genes that may not exist</a>
+ <a href="#s5">05 Rice genes, checked by shape</a>
+ <a href="#s6">06 Seven brain maps in one</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>The RNA contest won without deep learning</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03293-6">Nature Methods, 21 December 2026 &middot; doi:10.1038/s41592-026-03293-6</a></p>
+ <p>RNA is DNA's busy cousin. It carries messages, controls genes and is the active ingredient in some vaccines. Much of what it does depends on how it folds in 3D, and predicting that fold from its sequence is still an unsolved problem.</p>
+ <p>A team led from Stanford University turned the problem into <a href="https://doi.org/10.1038/s41592-026-03293-6">an open contest on Kaggle</a>, a site where people compete to write the best prediction code. More than 1,700 teams entered. They were judged on 43 RNA structures that had not been made public, so nobody could look up the answers. The top three programs scored level, within statistical error, with the winners of CASP16, a recent expert competition. The surprise was how the best one worked. It used no deep learning. It searched for RNA shapes already solved and used them as templates. The team then combined the best ideas into one model, RNAPro, which beat each individual contest entry on the same test set. That last comparison was made after the contest ended, so it is less strict than a blind test.</p>
+ <p class="why"><b>Why it matters.</b> The most complex tool is not always the best one. When good examples exist, looking them up carefully can still win.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>The drug models that cannot tell left from right</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1">bioRxiv 2026.12.14.773885, 21 December 2026</a></p>
+ <p>Your left and right hands are mirror images, and no amount of turning makes one into the other. Many drug molecules are the same. Two mirror-image forms can behave very differently in the body, so a model that predicts how a drug sits in a protein needs to keep them apart.</p>
+ <p>Researchers led from the Institute of Automation at the Chinese Academy of Sciences <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1">tested six openly available structure models</a> on this. All six quietly swapped some molecules for their mirror image, without any warning. The weaker form of a drug was flipped 2.3 to 5.3 times more often than the active form. The authors argue that the models learned which hand is common in biology, not the geometry itself. The error even carries information: the direction of the flip pointed to the more active form in 43 of 51 test pairs. The team also offers a correction, MirrorBind, that works on existing models without retraining them. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> A predicted structure can look perfect and show the wrong molecule. Anyone using these models for drug design should check the handedness of the result against what they put in.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>When the lab looks louder than the disease</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.19.775430v1">bioRxiv 2026.12.19.775430, 21 December 2026</a></p>
+ <p>Huge public collections now pool gene activity from millions of single cells. It is tempting to take patients from one study and compare them with healthy people from another.</p>
+ <p>A team including researchers at Jinan University shows <a href="https://www.biorxiv.org/content/10.64898/2026.12.19.775430v1">why that can mislead</a>. They compared healthy people with other healthy people, just from different studies. Around 1% of genes should differ by chance. Instead, the typical figure was 43% in lung and 47% in brain. Those gaps come from how each lab worked, and they can hide the real effect of a disease. Standard corrections barely helped, and deep learning fixed only part of the problem, in some groups. Size did not help either. In a pool of 2.28 million lung cells, 60 COVID-19 patients gave about as much precision as five patients and five healthy people. The authors provide a tool that estimates how much evidence a comparison really holds. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Millions of cells sound convincing, but what counts is how many people were compared fairly. The fix is old-fashioned: process patients and healthy volunteers together.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>The gut genes that may not exist</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1">bioRxiv 2026.12.18.775322, 21 December 2026</a></p>
+ <p>Bacteria in the human gut have many “orphan” genes, which look like nothing known in any other species. Scientists are interested in them because they might do something new.</p>
+ <p>Two researchers at North Carolina State University <a href="https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1">took a second look</a>. They used the internal features of a protein language model, an AI trained on protein sequences, to sort 631,104 predicted orphan proteins into groups. Two groups looked odd. They often came from badly broken-up genomes, and many matched the reverse strand of ordinary genes. The trail led to one setting in a popular gene-finding program, which tells it to ignore genes cut off at the edge of a DNA fragment. With that setting changed, 191,397 of the orphans, about 30%, were replaced by a partial gene on the opposite strand. The authors call them antisense shadows. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> A single software option may have filled a major catalogue with genes that are not there. Here AI was most useful as a detective, pointing people to the strange cases.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Checking rice genes by the shape they would make</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.773676v1">bioRxiv 2026.12.15.773676, 21 December 2026</a></p>
+ <p>Knowing a plant's DNA is not the same as knowing its genes. Software often proposes several versions of the same gene, and picking the right one is hard. For rice, different sources still circulate different and incorrect versions.</p>
+ <p>A team led from the University of Liverpool built <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.773676v1">GeneStructor</a> to help choose. The idea is simple: a real gene should make a protein that folds into a sensible shape, similar to shapes seen in other species. AI models predict the shape of each candidate, and a second program, trained on rice genes checked by experts, ranks them. The team ran a faster version on more than 110,000 rice proteins. They report cases where the best-ranked version was more accurate and would have been missed using gene-activity data alone. The top choices are due to feed into the next release of a major rice gene database. This is a preprint and has not been peer reviewed.</p>
+ <p class="why"><b>Why it matters.</b> Rice feeds billions of people, and breeders rely on gene lists being right. Shape gives them an independent second opinion.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Seven maps of the mouse brain, joined into one</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03322-4">Nature Methods, 21 December 2026 &middot; doi:10.1038/s41592-026-03322-4</a></p>
+ <p>New methods can show which genes are active at each spot in a slice of brain. But every atlas covers different regions, different genes and a different level of detail, so they do not line up.</p>
+ <p>A team from the Broad Institute, Harvard and MIT built <a href="https://doi.org/10.1038/s41592-026-03322-4">FuseMap</a> to join them. It learned from seven large mouse brain atlases, covering 18.6 million cells or spots, 26,665 genes and 434 slices, and placed them on one shared set of coordinates. The combined map can estimate the activity of genes that a particular atlas did not measure, and new data can be placed onto it. An AI agent helps people explore and label it. The authors also apply it to ageing, brain disease and developing embryos.</p>
+ <p class="why"><b>Why it matters.</b> A shared map lets labs build on each other's work. But estimated values are not measurements, and today's third story is a reminder that joining data from different labs needs care.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Ask the plain question</h3>
+ <p>Is this the molecule I put in? Do healthy people differ from healthy people? What did that software setting do? None of these questions needs a bigger model, and each one uncovered a real problem.</p>
+ <h3>Let independent clues disagree</h3>
+ <p>Protein shape can question a gene list. A known template can beat a newer method. Trust grows when separate kinds of evidence agree.</p>
+ <p>The caveats: four of these six are preprints and have not been peer reviewed. The brain map is built from mice, not people. The orphan genes that were replaced are likely errors, not proven ones.</p>
+ <p><strong>Which result would you most like to see someone check twice?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026. Peer-reviewed records located via PubMed; preprints via bioRxiv. All items are based on their published abstracts. Preprints are not peer reviewed.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Template-based RNA structure prediction advanced through a blind code competition (RNAPro)</td><td><a href="https://doi.org/10.1038/s41592-026-03293-6">Nature Methods, 10.1038/s41592-026-03293-6</a></td><td>21 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>All-atom biomolecular foundation models learn biological handedness, not 3D chirality (MirrorBind)</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1">bioRxiv 2026.12.14.773885</a></td><td>21 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>Design limits on disease inference from integrated expression atlases</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.19.775430v1">bioRxiv 2026.12.19.775430</a></td><td>21 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1">bioRxiv 2026.12.18.775322</a></td><td>21 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>GeneStructor: protein structural modelling and machine learning for refining gene structures</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.15.773676v1">bioRxiv 2026.12.15.773676</a></td><td>21 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>An agentic AI spatial molecular foundation model of the brain (FuseMap)</td><td><a href="https://doi.org/10.1038/s41592-026-03322-4">Nature Methods, 10.1038/s41592-026-03322-4</a></td><td>21 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one lesson: a simple second look can change the answer.</p>
+  <ol>
+   <li>More than 1,700 teams competed to predict RNA shapes. The best strategy used no deep learning. It looked up known shapes as templates (<em>Nature Methods</em>).</li>
+   <li>Six structure models quietly swapped some drug molecules for their mirror image (preprint, not peer reviewed).</li>
+   <li>Compare healthy people from one study with healthy people from others, and 43% of genes in lung look different. Chance would give 1% (preprint, not peer reviewed).</li>
+   <li>About 30% of 631,104 “orphan” gut proteins may trace back to one software setting (preprint, not peer reviewed).</li>
+   <li>GeneStructor picks the right version of a rice gene by asking if its protein would fold sensibly (preprint, not peer reviewed).</li>
+   <li>FuseMap joined seven mouse brain atlases, 18.6 million cells or spots, into one shared map (<em>Nature Methods</em>).</li>
+  </ol>
+  <p>The thread: plain questions catch what clever models miss.</p>
+  <p>Which result would you most like to see someone check twice?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 23 December 2026. Every figure here comes from the source linked beside it. Preprints are labelled and have not been peer reviewed. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

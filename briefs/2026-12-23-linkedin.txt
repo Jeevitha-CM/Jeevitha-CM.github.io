@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one lesson: a simple second look can change the answer.
+
+1. More than 1,700 teams competed to predict RNA shapes. The best strategy used no deep learning. It looked up known shapes as templates (Nature Methods).
+
+2. Six structure models quietly swapped some drug molecules for their mirror image (preprint, not peer reviewed).
+
+3. Compare healthy people from one study with healthy people from others, and 43% of genes in lung look different. Chance would give 1% (preprint, not peer reviewed).
+
+4. About 30% of 631,104 “orphan” gut proteins may trace back to one software setting (preprint, not peer reviewed).
+
+5. GeneStructor picks the right version of a rice gene by asking if its protein would fold sensibly (preprint, not peer reviewed).
+
+6. FuseMap joined seven mouse brain atlases, 18.6 million cells or spots, into one shared map (Nature Methods).
+
+The thread: plain questions catch what clever models miss.
+
+Which result would you most like to see someone check twice?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-23.html
+
+#AIinBiology #Genomics #RNA #DrugDiscovery #Bioinformatics #MachineLearning
