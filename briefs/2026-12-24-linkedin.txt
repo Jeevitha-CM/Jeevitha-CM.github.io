@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one question: how much can AI learn just by reading the letters of life?
+
+1. Two teams built AI models that predict where cells start copying a gene, down to the single DNA letter. Both found that some patterns set the place and others set the amount (Nature Genetics).
+
+2. Two well-known single-cell AI models, used without extra training, did not beat a well-set-up simple method. Test settings mattered as much as the model (Advanced Science).
+
+3. AlphaFold 3 drew nearly the same picture for a normal protein and an altered one. Physics simulations showed a difference (The Journal of Physical Chemistry B).
+
+4. Some RNA shapes can be read from the letters alone. Many cannot (PLOS Computational Biology).
+
+5. A small AI-assisted protein design gripped an immune switch and turned it on in a lab test (Nano Letters).
+
+6. Boltz-1, a free and open rival to AlphaFold 3, is now peer-reviewed (Nature Methods).
+
+The thread: sequence says a lot, but context and careful testing still matter.
+
+What would you most like AI to read from a DNA sequence?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-24.html
+
+#AIinBiology #Genomics #ProteinDesign #RNA #Bioinformatics #MachineLearning

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the letters: what AI can and cannot learn from sequence | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 20 to 23 December 2026: two AI models that read the DNA code for switching genes on, why single-cell AI rankings depend on the test, a protein change AlphaFold does not notice, which RNA shapes can be read from sequence, small designed proteins that activate an immune switch, and an open rival to AlphaFold 3. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">24 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Reading the letters: what AI can and cannot learn from sequence</h1>
+   <p>DNA, RNA and proteins can all be written as strings of letters, and AI is very good at reading strings of letters. This week, two teams showed how much it can learn from them: a code that tells a cell where to start copying a gene.</p>
+   <p>Today's other stories test the limits. Some answers are in the letters, some are not, and some depend on how you ask. All six items are peer-reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a row of DNA letters with an arrow marking where copying starts, and the letters fading into dots towards the right</title>
+    <g font-family="Newsreader,Georgia,serif" font-size="30" font-weight="700" text-anchor="middle" fill="#f3f1ec"><text x="32" y="200" opacity="1.00">A</text><text x="65" y="200" opacity="1.00">C</text><text x="98" y="200" opacity="1.00" fill="#ff5a8c">G</text><text x="131" y="200" opacity="1.00" fill="#ff5a8c">T</text><text x="164" y="200" opacity="1.00" fill="#ff5a8c">T</text><text x="197" y="200" opacity="1.00" fill="#ff5a8c">G</text><text x="230" y="200" opacity="1.00">C</text><text x="263" y="200" opacity="1.00">A</text><text x="296" y="200" opacity="1.00">T</text><text x="329" y="200" opacity="0.87">A</text><text x="362" y="200" opacity="0.74">T</text><text x="395" y="200" opacity="0.61">A</text><text x="428" y="200" opacity="0.48">A</text><text x="461" y="200" opacity="0.35">G</text><text x="494" y="200" opacity="0.22">G</text><text x="527" y="200" opacity="0.12">C</text></g>
+    <path d="M82 214H214" stroke="#ff5a8c" stroke-width="3"/>
+    <path d="M230 160V104H318" fill="none" stroke="#ff5a8c" stroke-width="4" class="pulse"/><path d="M316 94L336 104L316 114z" fill="#ff5a8c"/>
+    <path d="M20 236H300" stroke="#8a8780" stroke-width="2"/><path d="M300 236H540" stroke="#8a8780" stroke-width="2" stroke-dasharray="3 9"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="18" text-anchor="middle" fill="#f3f1ec"><text x="283" y="84">start here</text><text x="150" y="270">written in the letters</text><text x="425" y="270">needs wider context</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Some instructions can be read directly from the letters. Others depend on what surrounds them.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Finding where a gene begins</a>
+ <a href="#s2">02 The exam decides the winner</a>
+ <a href="#s3">03 AlphaFold's blind spot</a>
+ <a href="#s4">04 RNA shapes in the letters</a>
+ <a href="#s5">05 Designed immune switches</a>
+ <a href="#s6">06 Boltz-1, open to all</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Two teams, one code for switching genes on</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41588-026-02865-8">Nature Genetics, 22 December 2026 &middot; doi:10.1038/s41588-026-02865-8</a> and <a href="https://doi.org/10.1038/s41588-026-02863-w">doi:10.1038/s41588-026-02863-w</a></p>
+ <p>Before a gene can do anything, the cell has to start copying it from DNA into RNA. Where does the copying begin, and how often? The answer is partly written in the DNA around the starting point, but nobody has been able to read it fluently.</p>
+ <p>Two teams have now published neural networks that help. <a href="https://doi.org/10.1038/s41588-026-02865-8">CLIPNET</a>, from Cornell University, and <a href="https://doi.org/10.1038/s41588-026-02863-w">ProCapNet</a>, led from Stanford University, both learned to predict starting points down to the single DNA letter. Then the researchers looked inside the models to see what they had learned. Both found a similar division of labour. Some short DNA patterns mainly decide <em>where</em> copying starts, and others mainly decide <em>how much</em> of it happens. ProCapNet also suggests that this local code is largely shared between cell types. What makes a liver cell different from a nerve cell probably depends on wider context, such as how the DNA is packed.</p>
+ <p class="why"><b>Why it matters.</b> Many DNA differences between people sit outside genes, in the stretches that control them. Knowing the rules of those stretches is a step towards knowing which differences matter. Two teams reaching a similar answer makes it easier to trust.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>The exam decides the winner</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1002/advs.79375">Advanced Science, 20 December 2026 &middot; doi:10.1002/advs.79375</a></p>
+ <p>Single-cell foundation models are AI systems trained on gene activity from millions of individual cells. They are meant to be all-purpose tools, for example for naming the type of a new cell. But are they better than simpler methods?</p>
+ <p>Researchers at the University of Hawaii <a href="https://doi.org/10.1002/advs.79375">put that to a careful test</a> with 125,000 cells from the blood, skin and lungs of 108 donors. Two well-known models, Geneformer and scGPT, did not beat a well-set-up simple method on a standard score. They were used as they come, without extra training for the task. The ranking of a third model, UCE, depended on how the test was run. And simply changing the settings of the simple method moved its score by 8 to 18 percentage points. That is as much as the AI models differed from each other. The authors also warn that these models are often tested on the same public collections they learned from.</p>
+ <p class="why"><b>Why it matters.</b> “Our model beats the standard method” can depend on how well the standard method was set up. The authors put it neatly: a benchmark result is a statement about its configuration.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>A blind spot for a one-letter change</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1021/acs.jpcb.6c05678">The Journal of Physical Chemistry B, 23 December 2026 &middot; doi:10.1021/acs.jpcb.6c05678</a></p>
+ <p>Proteins usually keep oily building blocks on the inside, away from water. Swap one of those for a building block that carries an electric charge, and the protein should become uncomfortable. Does AI notice?</p>
+ <p>Two researchers at the University of Virginia <a href="https://doi.org/10.1021/acs.jpcb.6c05678">tried exactly this</a> with a small piece of a human protein called U1A. AlphaFold 3, the well-known structure predictor, drew almost identical pictures of the normal and altered versions. The older AlphaFold 2 was asked for 400 predictions and also showed no clear difference. Simulations based on physics told another story. In them, the altered protein lost some of its structure near the change and let more water in. This is one small protein, and the comparison is between computer methods, so it does not show how often the problem occurs.</p>
+ <p class="why"><b>Why it matters.</b> A neat predicted picture does not mean a genetic change is harmless. These tools are very good at the usual shape of a protein, but they may miss the strain that a single change adds.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Some RNA shapes are written in the letters</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1371/journal.pcbi.1015033">PLOS Computational Biology, 23 December 2026 &middot; doi:10.1371/journal.pcbi.1015033</a></p>
+ <p>RNA folds up when its letters pair with each other. Most pairs follow the textbook rules. Some do not, and these odd pairs help hold complicated shapes together. Can you predict them just by reading the letters?</p>
+ <p>Two researchers in Poznan, Poland, <a href="https://doi.org/10.1371/journal.pcbi.1015033">trained a deep learning model to find out</a>. The answer is: it depends on the shape. For several common RNA shapes the letters gave only weak clues, which suggests that the rest of the molecule matters. One shape, the sarcin-ricin motif, was a clear exception. Here the model could find the odd pairs, and the exact way they touch, from the sequence alone. It scored 0.80 on a scale where 1 is perfect.</p>
+ <p class="why"><b>Why it matters.</b> It is useful to know when a question can be answered from sequence and when it cannot. That tells researchers where to spend effort on better models, and where they need more information.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Small designed proteins that work like the real thing</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1021/acs.nanolett.6c04434">Nano Letters, 21 December 2026 &middot; doi:10.1021/acs.nanolett.6c04434</a></p>
+ <p>Immune cells called T cells switch on when proteins on their surface are touched in the right way. Medicines can act on the same switches, often using antibodies, which are large and slow to develop.</p>
+ <p>A team at Durham University <a href="https://doi.org/10.1021/acs.nanolett.6c04434">combined deep learning with hands-on design</a> to make small, sturdy proteins that grip two of these switches, called CD28 and LFA-1. In lab tests, one CD28 design held on about as strongly as the body's own partners do. It also switched the signal on in a reporter-cell assay, a test in which engineered cells report when they are activated. The LFA-1 designs attached at the natural docking site, without the magnesium that the natural partner needs. This is early laboratory work, not a treatment.</p>
+ <p class="why"><b>Why it matters.</b> Sticking to a target is only half the job. Here, a designed protein also made something happen, and that is what a treatment would need to do.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>An open rival to AlphaFold 3 passes peer review</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03389-z">Nature Methods, 21 December 2026 &middot; doi:10.1038/s41592-026-03389-z</a></p>
+ <p>Cells run on molecules that touch: proteins with proteins, proteins with DNA, proteins with drugs. Predicting how they fit together is one of the most useful things AI does in biology. But tools that are closed or restricted are hard for everyone to use and check.</p>
+ <p><a href="https://doi.org/10.1038/s41592-026-03389-z">Boltz-1</a>, led from MIT, is now a peer-reviewed paper. The authors report that it approaches the accuracy of AlphaFold 3, and matches it in many cases. It also has a “steering” step that corrects predictions which break basic physical rules, and users can point it at the part of a protein they care about. The code, the trained model and the data are all free, under a licence that allows almost any use.</p>
+ <p class="why"><b>Why it matters.</b> Open tools let a small lab do the same work as a large company. They also let outsiders look for mistakes, and as today's third story shows, there are still some to find.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>The letters say a lot, but not everything</h3>
+ <p>Local DNA patterns can mark where copying starts. One RNA shape can be read straight from its sequence, while others cannot. A structure predictor can know a protein's usual shape and still miss the effect of one changed letter.</p>
+ <h3>Opening up the models pays off</h3>
+ <p>The gene-start models taught us something because people looked inside them. Open tools and careful tests do the same job for the whole field.</p>
+ <p>The caveats: peer review is a check, not a guarantee. The AlphaFold test covers one small protein. The designed immune proteins have been tested only in the laboratory. The accuracy reported for Boltz-1 comes from the team that built it.</p>
+ <p><strong>What would you most like AI to read from a DNA sequence?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper appeared online. Records located via PubMed. All items are based on their published abstracts; item 02 also draws on its open-access full text.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation (CLIPNET)</td><td><a href="https://doi.org/10.1038/s41588-026-02865-8">Nature Genetics, 10.1038/s41588-026-02865-8</a></td><td>22 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>01</td><td>Dissecting the cis-regulatory syntax of transcription initiation with deep learning (ProCapNet)</td><td><a href="https://doi.org/10.1038/s41588-026-02863-w">Nature Genetics, 10.1038/s41588-026-02863-w</a></td><td>22 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>Study provenance and evaluation sensitivity in single-cell foundation model benchmarks</td><td><a href="https://doi.org/10.1002/advs.79375">Advanced Science, 10.1002/advs.79375</a></td><td>20 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>Uncovering mutation-sensitive ensemble responses in U1A: AlphaFold 3 versus discrete molecular dynamics</td><td><a href="https://doi.org/10.1021/acs.jpcb.6c05678">The Journal of Physical Chemistry B, 10.1021/acs.jpcb.6c05678</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>Sequence-based predictability of non-canonical RNA interactions is highly motif-specific</td><td><a href="https://doi.org/10.1371/journal.pcbi.1015033">PLOS Computational Biology, 10.1371/journal.pcbi.1015033</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>Ligand-mimetic de novo protein binders recapitulate native immune receptor recognition and signaling</td><td><a href="https://doi.org/10.1021/acs.nanolett.6c04434">Nano Letters, 10.1021/acs.nanolett.6c04434</a></td><td>21 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>06</td><td>Boltz-1: democratizing biomolecular interaction modeling</td><td><a href="https://doi.org/10.1038/s41592-026-03389-z">Nature Methods, 10.1038/s41592-026-03389-z</a></td><td>21 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one question: how much can AI learn just by reading the letters of life?</p>
+  <ol>
+   <li>Two teams built AI models that predict where cells start copying a gene, down to the single DNA letter. Both found that some patterns set the place and others set the amount (<em>Nature Genetics</em>).</li>
+   <li>Two well-known single-cell AI models, used without extra training, did not beat a well-set-up simple method. Test settings mattered as much as the model (<em>Advanced Science</em>).</li>
+   <li>AlphaFold 3 drew nearly the same picture for a normal protein and an altered one. Physics simulations showed a difference (<em>The Journal of Physical Chemistry B</em>).</li>
+   <li>Some RNA shapes can be read from the letters alone. Many cannot (<em>PLOS Computational Biology</em>).</li>
+   <li>A small AI-assisted protein design gripped an immune switch and turned it on in a lab test (<em>Nano Letters</em>).</li>
+   <li>Boltz-1, a free and open rival to AlphaFold 3, is now peer-reviewed (<em>Nature Methods</em>).</li>
+  </ol>
+  <p>The thread: sequence says a lot, but context and careful testing still matter.</p>
+  <p>What would you most like AI to read from a DNA sequence?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 24 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
