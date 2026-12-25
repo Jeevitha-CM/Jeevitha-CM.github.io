@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filling in the blanks: when AI adds knowledge, and when it makes it up | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 23 and 24 December 2026: made-up references in science papers, 3D models of virus and human proteins, designed proteins that steer mineral growth, simulated drug targets, CRISPR off switches and cleaner single-cell data. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">25 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Filling in the blanks: when AI adds knowledge, and when it makes it up</h1>
+   <p>Biology is full of blank spaces: viruses whose grip nobody has seen, proteins whose movements nobody has watched. AI is good at filling blanks. That is its great strength, and also its great weakness.</p>
+   <p>Today's stories show both sides. AI-made predictions led to new finds that laboratories could check. Meanwhile, chatbots slipped references to work that was never written into science papers. Three items are peer-reviewed and three are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a grid of tiles with gaps. Three gaps are filled with ticked tiles, one is still empty, and one holds a dashed tile with a question mark</title>
+    <g font-family="Newsreader,Georgia,serif" font-weight="700" text-anchor="middle"><rect x="44" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="104" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="164" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="224" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.86"/><rect x="284" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.86"/><rect x="344" y="44" width="52" height="52" rx="4" fill="#ff5a8c"/><path d="M358 71l9 9 16-19" fill="none" stroke="#141414" stroke-width="4"/><rect x="404" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="464" y="44" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="44" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="104" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="164" y="104" width="52" height="52" rx="4" fill="none" stroke="#ff5a8c" stroke-width="2.5" stroke-dasharray="6 6" class="pulse"/><text x="190" y="140" font-size="30" fill="#ff5a8c">?</text><rect x="224" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.86"/><rect x="284" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="344" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="404" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="464" y="104" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="44" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="104" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="164" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="224" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="284" y="164" width="52" height="52" rx="4" fill="#ff5a8c"/><path d="M298 191l9 9 16-19" fill="none" stroke="#141414" stroke-width="4"/><rect x="344" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="404" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.5"/><rect x="464" y="164" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="44" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="104" y="224" width="52" height="52" rx="4" fill="#ff5a8c"/><path d="M118 251l9 9 16-19" fill="none" stroke="#141414" stroke-width="4"/><rect x="164" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="224" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.62"/><rect x="284" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="344" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/><rect x="404" y="224" width="52" height="52" rx="4" fill="none" stroke="#6d6a64" stroke-width="1.5"/><rect x="464" y="224" width="52" height="52" rx="4" fill="#f3f1ec" opacity="0.74"/></g>
+    <g font-family="Newsreader,Georgia,serif" font-size="18" fill="#f3f1ec"><rect x="44" y="306" width="18" height="18" rx="3" fill="#ff5a8c"/><text x="72" y="321">filled in, then checked</text><rect x="300" y="306" width="18" height="18" rx="3" fill="none" stroke="#ff5a8c" stroke-width="2" stroke-dasharray="4 3"/><text x="328" y="321">filled in, never checked</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. A blank can be filled with a tested answer or with a guess, and from a distance the two look alike.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Made-up references</a>
+ <a href="#s2">02 How viruses grip us</a>
+ <a href="#s3">03 Proteins that grow minerals</a>
+ <a href="#s4">04 Drug targets in motion</a>
+ <a href="#s5">05 Off switches for CRISPR</a>
+ <a href="#s6">06 Cleaning up shared data</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>More than 100,000 references to papers that do not exist</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41586-026-11457-9">Nature, 23 December 2026 &middot; doi:10.1038/s41586-026-11457-9</a></p>
+ <p>Scientists back up their claims by pointing to earlier papers. Chatbots can write references that look perfect but lead nowhere. How often do these slip into real science?</p>
+ <p>A team led from Cornell University <a href="https://doi.org/10.1038/s41586-026-11457-9">checked 5.5 million papers</a> from four large collections, including bioRxiv and PubMed Central, two of the main libraries of biology and medicine. References to papers that do not exist rose sharply once chatbots became popular. The team estimates more than 100,000 of them in 2025 alone. They are spread thinly across many papers, and are most common in fields that took up AI quickly. Preprint checks, peer review and journal editors caught only a fraction. The number is an estimate, not a count of proven cases. An <a href="https://arxiv.org/abs/2605.07723">earlier version, a preprint from May</a>, covered 2.5 million papers and put the figure at 146,932.</p>
+ <p class="why"><b>Why it matters.</b> Science works because anyone can follow a claim back to its source. A reference that leads nowhere breaks that chain, and the next reader, or the next AI, may copy it. Clicking the link is still worth the time.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>A 3D atlas of how viruses grip human proteins</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41592-026-03350-0">Nature Methods, 23 December 2026 &middot; doi:10.1038/s41592-026-03350-0</a></p>
+ <p>To infect us, viruses must take hold of our own proteins. Laboratories have confirmed thousands of these contacts. But for 99% of them, nobody had a picture of how the two sides fit together.</p>
+ <p>Researchers from Cornell University, the University of Pittsburgh and other centres <a href="https://doi.org/10.1038/s41592-026-03350-0">used an AlphaFold tool to predict 11,666 of these pairings</a>, across 33 families of viruses. The results are in a <a href="https://3d-viralhuman.yulab.org">public online resource</a>. They also led to new clues. High-risk and low-risk types of human papillomavirus, the virus behind most cervical cancer, differed in how one viral protein binds a human partner. That helped the team sort types nobody had classified. They also describe a new way in which the cold sore virus may quiet an immune alarm. Most of the atlas is prediction, not direct observation.</p>
+ <p class="why"><b>Why it matters.</b> Knowing where a virus holds on suggests where a medicine might get in the way. An atlas like this gives laboratories thousands of specific ideas to test.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Designed proteins that tell minerals how to grow</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1126/science.aef4193">Science, 24 December 2026 &middot; doi:10.1126/science.aef4193</a></p>
+ <p>Living things are skilled builders with minerals. Shells, bones and teeth all grow with proteins as a guide. Could we design proteins that guide materials nature never makes this way?</p>
+ <p>A team at the University of Washington's Institute for Protein Design <a href="https://doi.org/10.1126/science.aef4193">designed new proteins on a computer and screened them in the lab</a>. Two of the designed surfaces encouraged hematite, an iron mineral, under conditions that normally give a different one, magnetite. Three others helped start crystals of zinc oxide, a material used in electronics, where older protein fragments had failed. The team also built a tiny protein cage lined with these surfaces, and microscope images suggest that zinc oxide was growing inside it. Some designs, including the cages, were made with the AI tools RFdiffusion and ProteinMPNN, according to the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12636617">open-access preprint version</a>.</p>
+ <p class="why"><b>Why it matters.</b> Protein design has mostly been about medicines. This work points to another use: proteins as tiny moulds for new materials. It is early research, and no product was made.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Moving pictures of 402 drug-target proteins</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1">bioRxiv, 23 December 2026 &middot; doi:10.64898/2026.12.16.774457</a></p>
+ <p>Many medicines work on a family of proteins called GPCRs. They sit on the surface of our cells and pass messages inside. Most pictures of them are still photographs, but the real proteins bend and shift all the time.</p>
+ <p>In <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1">a new preprint</a>, an international team led from Barcelona started with several AI-predicted shapes for each protein, then used very large computer simulations to set them moving. The result covers 402 receptors, including 92 whose natural partner is unknown, and holds more than 12 million snapshots. The moving versions sometimes open small pockets that the still pictures do not show. When the team searched those pockets, they report finding strongly binding molecules that a search of the known structures had missed. They also worked out one receptor's structure by experiment, and its key features matched the simulations. All the data are free.</p>
+ <p class="why"><b>Why it matters.</b> A drug needs somewhere to fit. If still pictures hide some of the pockets, moving ones could reveal new starting points for medicines. Other scientists have not yet formally reviewed the work.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>New off switches for CRISPR</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1">bioRxiv, 24 December 2026 &middot; doi:10.64898/2026.12.22.776244</a></p>
+ <p>CRISPR, the famous gene-editing tool, began as a defence that bacteria use against viruses. Viruses fought back with “anti-CRISPR” proteins that switch it off. These are hard to find, because they are rare, change quickly and seldom look alike.</p>
+ <p>Researchers <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1">built a search method</a> on AI models that had already learned the patterns of protein sequences, and combined it with information about protein shape. From a very large set of genomes they picked 30 candidates to test against Cas9, the most widely used CRISPR cutter. Seven of them worked, and they include two families nobody had described before. One was stronger than AcrIIA4, a commonly used off switch, in the same test in bacteria. This is a preprint, and the results come from bacteria, not human cells.</p>
+ <p class="why"><b>Why it matters.</b> Gene editing needs a brake as well as an accelerator. And seven out of 30 is a useful reminder: even a good AI search is wrong more often than right here, so the lab test decides.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Cleaning up biology's shared cell data</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774425v1">bioRxiv, 23 December 2026 &middot; doi:10.64898/2026.12.16.774425</a></p>
+ <p>Scientists can now measure gene activity one cell at a time, and much of that data is public. Reusing it is harder than it sounds. Files are organised in different ways, and loose RNA from broken cells can drift into the wrong sample, like background noise on a recording.</p>
+ <p>A team led from Kyoto University has made <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774425v1">UniScFlow</a>, software that works out how a raw data file is organised and processes it with one command. In a test on 130 projects it had not been tuned on, the authors report that it handled every one correctly. They then combined data from 1.26 million mouse brain cells to study ageing. Removing the background RNA made 18% of the apparent links between genes and ageing disappear. The team has also released processed data for 73 million cells from 1,962 projects. The paper is a preprint.</p>
+ <p class="why"><b>Why it matters.</b> AI models of the cell learn from shared data like this. If nearly one in five signals can vanish after cleaning, then cleaning is part of the science, not housekeeping.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>A guess becomes knowledge when someone checks it</h3>
+ <p>The CRISPR search gave 30 guesses, and the lab kept seven. The drug-target team tested its simulations against a structure found by experiment. The made-up references are what happens when that step is skipped.</p>
+ <h3>Shared resources are the quiet winners</h3>
+ <p>A virus atlas, a library of moving proteins and a large set of cleaned cell data are all free to use. Their value will depend on what others do with them.</p>
+ <p>The caveats: items 04, 05 and 06 are preprints, so their claims may change after review. The virus atlas is mostly prediction. The number of made-up references is an estimate.</p>
+ <p><strong>Do you check the references an AI gives you?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint version appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts; items 01 and 03 also draw on earlier open versions of the papers, linked in the text.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Large language model use distorts the scientific record with hallucinated citations</td><td><a href="https://doi.org/10.1038/s41586-026-11457-9">Nature, 10.1038/s41586-026-11457-9</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>01</td><td>LLM hallucinations in the wild: large-scale evidence from non-existent citations (earlier version)</td><td><a href="https://arxiv.org/abs/2605.07723">arXiv, 2605.07723</a></td><td>8 May</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Comprehensive atomic-scale 3D viral-host protein interactomes dissect key mechanisms of viral pathogenesis</td><td><a href="https://doi.org/10.1038/s41592-026-03350-0">Nature Methods, 10.1038/s41592-026-03350-0</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>Programmed mineralization of metal oxides by de novo-designed protein templates</td><td><a href="https://doi.org/10.1126/science.aef4193">Science, 10.1126/science.aef4193</a></td><td>24 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1">bioRxiv, 10.64898/2026.12.16.774457</a></td><td>23 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1">bioRxiv, 10.64898/2026.12.22.776244</a></td><td>24 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>UniScFlow interprets raw reads to enable ambient-RNA-corrected cross-study atlases from public single-cell RNA-seq</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774425v1">bioRxiv, 10.64898/2026.12.16.774425</a></td><td>23 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one question: when AI fills in a blank, who checks the answer?</p>
+  <ol>
+   <li>More than 100,000 references to papers that do not exist probably entered science papers in 2025, one study estimates. Reviewers and editors caught only a fraction (<em>Nature</em>).</li>
+   <li>AI predicted 3D models of 11,666 pairings between virus and human proteins, across 33 virus families (<em>Nature Methods</em>).</li>
+   <li>Computer-designed proteins steered which minerals grew, including zinc oxide, a material used in electronics (<em>Science</em>).</li>
+   <li>402 drug-target proteins were set in motion by simulation, which revealed pockets that still pictures miss (<em>bioRxiv preprint</em>).</li>
+   <li>An AI search for CRISPR off switches gave 30 candidates. Seven worked in lab tests (<em>bioRxiv preprint</em>).</li>
+   <li>Cleaning background noise from ageing mouse brain data made 18% of the apparent signals disappear (<em>bioRxiv preprint</em>).</li>
+  </ol>
+  <p>The thread: a guess becomes knowledge only when someone checks it.</p>
+  <p>Do you check the references an AI gives you?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 25 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

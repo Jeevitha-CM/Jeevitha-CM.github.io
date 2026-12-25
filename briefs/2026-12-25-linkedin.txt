@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one question: when AI fills in a blank, who checks the answer?
+
+1. More than 100,000 references to papers that do not exist probably entered science papers in 2025, one study estimates. Reviewers and editors caught only a fraction (Nature).
+
+2. AI predicted 3D models of 11,666 pairings between virus and human proteins, across 33 virus families (Nature Methods).
+
+3. Computer-designed proteins steered which minerals grew, including zinc oxide, a material used in electronics (Science).
+
+4. 402 drug-target proteins were set in motion by simulation, which revealed pockets that still pictures miss (bioRxiv preprint).
+
+5. An AI search for CRISPR off switches gave 30 candidates. Seven worked in lab tests (bioRxiv preprint).
+
+6. Cleaning background noise from ageing mouse brain data made 18% of the apparent signals disappear (bioRxiv preprint).
+
+The thread: a guess becomes knowledge only when someone checks it.
+
+Do you check the references an AI gives you?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-25.html
+
+#AIinBiology #Genomics #ProteinDesign #CRISPR #Bioinformatics #ResearchIntegrity
