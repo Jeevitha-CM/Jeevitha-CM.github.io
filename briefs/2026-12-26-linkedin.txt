@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one idea: the right clue can beat the bigger machine.
+
+1. Small AI models beat much larger ones at predicting the chemical tags on DNA, because they were also shown how the DNA is packed (bioRxiv preprint).
+
+2. Bacteria make defence genes that appear nowhere in their genome. A new search found nearly 2,000 (Cell).
+
+3. A free, ready-made AI tool forecast Lassa fever in Nigeria with 22 to 40% less error than repeating last week's count (medRxiv preprint).
+
+4. In single-cell studies, adding more people helps more than adding more cells per person (bioRxiv preprint).
+
+5. A tool that estimates a tumour's chemistry from its gene activity pointed to a weak spot, and lab tests backed it up (Cell Reports).
+
+6. A mosquito gene drive now works with a different CRISPR cutter, though temperature changes how well (bioRxiv preprint).
+
+The thread: ask what is missing before asking for more.
+
+Where have you seen a small, well-aimed tool beat a big one?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-26.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #CRISPR #GlobalHealth

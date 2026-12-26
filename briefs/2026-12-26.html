@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The right clue beats the bigger machine | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 21 to 25 December 2026: small models for DNA tags, hidden bacterial genes, Lassa fever forecasts, statistics for single-cell studies, tumour chemistry and a mosquito gene drive. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">26 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The right clue beats the bigger machine</h1>
+   <p>It is easy to think progress in AI means bigger models and more data. Today's stories suggest something simpler: what you look at, and how you check it, can matter more than how much you have.</p>
+   <p>Small models beat large ones with one extra clue. A free tool rivals methods that need a statistician. Adding volunteers helps a cell study more than adding cells. Two items are peer-reviewed. Four are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a large wall of grey blocks on the left, and on the right a small key lined up with a keyhole</title>
+    <g fill="#f3f1ec"><rect x="40" y="52" width="32" height="32" rx="3" opacity="0.5"/><rect x="78" y="52" width="32" height="32" rx="3" opacity="0.62"/><rect x="116" y="52" width="32" height="32" rx="3" opacity="0.35"/><rect x="154" y="52" width="32" height="32" rx="3" opacity="0.78"/><rect x="192" y="52" width="32" height="32" rx="3" opacity="0.78"/><rect x="230" y="52" width="32" height="32" rx="3" opacity="0.5"/><rect x="40" y="90" width="32" height="32" rx="3" opacity="0.35"/><rect x="78" y="90" width="32" height="32" rx="3" opacity="0.35"/><rect x="116" y="90" width="32" height="32" rx="3" opacity="0.35"/><rect x="154" y="90" width="32" height="32" rx="3" opacity="0.78"/><rect x="192" y="90" width="32" height="32" rx="3" opacity="0.62"/><rect x="230" y="90" width="32" height="32" rx="3" opacity="0.35"/><rect x="40" y="128" width="32" height="32" rx="3" opacity="0.5"/><rect x="78" y="128" width="32" height="32" rx="3" opacity="0.62"/><rect x="116" y="128" width="32" height="32" rx="3" opacity="0.62"/><rect x="154" y="128" width="32" height="32" rx="3" opacity="0.5"/><rect x="192" y="128" width="32" height="32" rx="3" opacity="0.35"/><rect x="230" y="128" width="32" height="32" rx="3" opacity="0.62"/><rect x="40" y="166" width="32" height="32" rx="3" opacity="0.5"/><rect x="78" y="166" width="32" height="32" rx="3" opacity="0.35"/><rect x="116" y="166" width="32" height="32" rx="3" opacity="0.62"/><rect x="154" y="166" width="32" height="32" rx="3" opacity="0.62"/><rect x="192" y="166" width="32" height="32" rx="3" opacity="0.5"/><rect x="230" y="166" width="32" height="32" rx="3" opacity="0.5"/><rect x="40" y="204" width="32" height="32" rx="3" opacity="0.62"/><rect x="78" y="204" width="32" height="32" rx="3" opacity="0.62"/><rect x="116" y="204" width="32" height="32" rx="3" opacity="0.62"/><rect x="154" y="204" width="32" height="32" rx="3" opacity="0.35"/><rect x="192" y="204" width="32" height="32" rx="3" opacity="0.62"/><rect x="230" y="204" width="32" height="32" rx="3" opacity="0.78"/><rect x="40" y="242" width="32" height="32" rx="3" opacity="0.5"/><rect x="78" y="242" width="32" height="32" rx="3" opacity="0.5"/><rect x="116" y="242" width="32" height="32" rx="3" opacity="0.5"/><rect x="154" y="242" width="32" height="32" rx="3" opacity="0.78"/><rect x="192" y="242" width="32" height="32" rx="3" opacity="0.62"/><rect x="230" y="242" width="32" height="32" rx="3" opacity="0.35"/></g>
+    <rect x="428" y="92" width="92" height="136" rx="10" fill="none" stroke="#f3f1ec" stroke-width="3"/>
+    <circle cx="474" cy="150" r="13" fill="#ff5a8c" class="pulse"/><path d="M468 158h12l5 32h-22z" fill="#ff5a8c" class="pulse"/>
+    <g fill="none" stroke="#ff5a8c" stroke-width="7" stroke-linecap="round"><circle cx="316" cy="158" r="17"/><path d="M334 158h66M384 158v15M399 158v11"/></g>
+    <g font-family="Newsreader,Georgia,serif" font-size="18" fill="#f3f1ec" text-anchor="middle"><text x="151" y="318">a bigger machine</text><text x="410" y="318">the right clue</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. A small key can do what a big wall of blocks cannot, if it fits.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Small models, better clue</a>
+ <a href="#s2">02 Genes missing from the genome</a>
+ <a href="#s3">03 Forecasting Lassa fever</a>
+ <a href="#s4">04 More people, not more cells</a>
+ <a href="#s5">05 Guessing tumour chemistry</a>
+ <a href="#s6">06 New scissors for mosquitoes</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Small AI models beat big ones by looking in the right place</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774684v1">bioRxiv, 23 December 2026 &middot; doi:10.64898/2026.12.16.774684</a></p>
+ <p>Your skin cells and brain cells carry almost the same DNA. One thing that sets them apart is a layer of tiny chemical tags on the DNA, called methylation. Cancer disturbs these tags too. Can AI predict where they sit?</p>
+ <p>Many models try to do it from the DNA letters alone. Researchers in Hong Kong and mainland China <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774684v1">gave their model, ChromaMethyl, a second clue</a>: how the DNA is packed in the neighbourhood of each tag. The models are small, with 0.3 to 1.5 million adjustable settings. Even so, they beat letters-only models with 40 to 78 million settings across 38 types of human cell. A version of the model also worked on kinds of cancer it had not seen before. There are limits. It struggled when DNA packing was changed suddenly, when single-cell data were patchy, and with differences between patients who have the same cancer.</p>
+ <p class="why"><b>Why it matters.</b> Bigger is not always better in AI. DNA letters are nearly the same in every cell, so they cannot explain much of what makes cells differ. One well-chosen extra measurement did more than millions of extra settings.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Bacteria make defence genes that are not in their DNA</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.cell.2026.11.034">Cell, 23 December 2026 &middot; doi:10.1016/j.cell.2026.11.034</a></p>
+ <p>We usually find genes by reading a genome from end to end. Some bacteria hide a gene that this method misses. They copy a small loop of RNA round and round into DNA. The result is a new, very long gene that appears nowhere in the original genome.</p>
+ <p>Scientists already knew the trick helps bacteria resist viruses, but not how. A team at Montana State University <a href="https://doi.org/10.1016/j.cell.2026.11.034">built a search strategy that follows bacterial family trees</a> and found nearly 2,000 of these hidden genes, spread across 22 major groups of bacteria. They tested 29 in the gut bacterium <em>E. coli</em>. The proteins looked very different from one another, yet all 29 stopped growth and quickly killed the cell. Several work by upsetting the electrical charge across the cell's membrane, which goes with a collapse in its energy supply. An infected cell that shuts down this way gives the virus nowhere to multiply.</p>
+ <p class="why"><b>Why it matters.</b> A genome is not a complete parts list. Software that looks for genes only in the written DNA, including AI trained on it, can miss some of them.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>A free, ready-made AI tool forecasts Lassa fever in Nigeria</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.medrxiv.org/content/10.64898/2026.12.23.26370777v1">medRxiv, 25 December 2026 &middot; doi:10.64898/2026.12.23.26370777</a></p>
+ <p>Lassa fever is a serious viral disease that returns to Nigeria every year. A few weeks' warning would help hospitals prepare beds and staff. Forecasting normally needs a trained statistician, and many health teams do not have one.</p>
+ <p>A small team that includes researchers in Nigeria <a href="https://www.medrxiv.org/content/10.64898/2026.12.23.26370777v1">tested Chronos-3</a>, a free AI model already trained to continue number patterns. They gave it past weekly case counts and no extra training. Over 199 past weeks, it looked one to four weeks ahead. Its error was 22 to 40% lower than simply repeating last week's number, and 7 to 15% lower than a standard seasonal method, though that second gain was not statistically clear in every region. It did less well when outbreaks were fading. The test used past data, so the authors say a real-time trial should come next.</p>
+ <p class="why"><b>Why it matters.</b> Useful AI does not have to be custom-built. If the result holds up in real time, a small health team could get an early warning without licence fees or a specialist. The weak spot matters too: a forecast that misses the end of an outbreak can keep beds and staff tied up.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>More people beat more cells</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775644v1">bioRxiv, 23 December 2026 &middot; doi:10.64898/2026.12.20.775644</a></p>
+ <p>A common experiment takes cells from a few volunteers, treats half with a drug, and measures thousands of cells one by one. The paper then says something like “40% of these cells responded”. How far can we trust a number like that?</p>
+ <p>A team including Cedars-Sinai Medical Center in Los Angeles <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775644v1">built BoundCell</a>, a statistical method that gives a safe minimum instead: at least this share of cells responded. It also tells researchers when they have enough volunteers to back the claim. For the same total number of cells, spreading them across more people helped more than measuring more cells from each person. The team also split untreated cells at random, so there was no real effect to find. BoundCell raised a false alarm 0.006% of the time. Methods based on simple cut-offs did so up to 95% of the time.</p>
+ <p class="why"><b>Why it matters.</b> Ten thousand cells from three people are still only three people. AI models of the cell learn from experiments like these, so false signals in the data can become false lessons in the model.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Guessing a tumour's chemistry from its gene activity</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.celrep.2026.118517">Cell Reports, 21 December 2026 &middot; doi:10.1016/j.celrep.2026.118517</a></p>
+ <p>Tumours change how they use sugars, fats and other small molecules. Those chemicals show what a tumour is doing right now, but they are hard to measure, and large data sets are rare. Gene activity is much easier to measure, and there is plenty of it.</p>
+ <p>A team including The Institute of Cancer Research in London <a href="https://doi.org/10.1016/j.celrep.2026.118517">trained a machine-learning tool, Metabofon</a>, to estimate the chemicals from the gene activity, across several types of cancer. The estimates pointed to a weak spot. Breast cancers with a change in a gene called PIK3CA appeared to depend on making certain building blocks of DNA and RNA from scratch. The team then checked this with laboratory experiments, and it held. Metabofon is available as a web tool.</p>
+ <p class="why"><b>Why it matters.</b> An estimate is not a measurement, but it can show where to look. Here the estimate came first and the experiment followed, which is the right order. This is laboratory research, not a treatment.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>New scissors for a mosquito gene drive</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1">bioRxiv, 25 December 2026 &middot; doi:10.64898/2026.12.23.776533</a></p>
+ <p>Normally a parent passes on a given copy of a gene about half the time. A gene drive cheats, so that far more of the offspring inherit it. In theory, that could spread a trait through wild mosquitoes and shrink the numbers that carry malaria.</p>
+ <p>Most gene drives use the CRISPR cutter Cas9. A team led from Imperial College London <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1">reports the first drive of this kind in <em>Anopheles gambiae</em></a>, a major malaria mosquito in Africa, to use a different cutter, Cas12a. It targets a gene that controls whether a mosquito develops as female. The drive was passed on more often than normal inheritance allows, but how strongly depended on temperature. Females with one copy laid and hatched eggs at normal rates, which a drive needs in order to spread. This item is about gene editing, not AI, and it is an early laboratory report.</p>
+ <p class="why"><b>Why it matters.</b> Mosquitoes can evolve resistance when a drive always cuts at the same place. A second cutter opens up new places to aim for. The effect of temperature is a warning as well as a detail, because nature does not come with a thermostat. Any release would also need public consent and careful review.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Ask what is missing before asking for more</h3>
+ <p>The methylation models needed one more kind of information, not more settings. The cell studies needed more people, not more cells. The hidden bacterial genes were missed because people were reading only the written DNA.</p>
+ <h3>Cheap estimates are most useful when someone follows up</h3>
+ <p>The tumour tool's estimate was tested in the laboratory. The Lassa fever forecasts still need that step, in real time and with real hospitals.</p>
+ <p>The caveats: items 01, 03, 04 and 06 are preprints, so their claims may change after review. The Lassa fever test looked back at past data. The gene drive work is at an early stage.</p>
+ <p><strong>Where have you seen a small, well-aimed tool beat a big one?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint version appeared online. Records located via PubMed, bioRxiv and medRxiv. All items are based on their published abstracts and public article pages.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Decoding context-specific DNA methylation from local chromatin across human tissues and cancers</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774684v1">bioRxiv, 10.64898/2026.12.16.774684</a></td><td>23 Dec</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>RNA-templated gene synthesis converges on membrane depolarization for antiviral defense</td><td><a href="https://doi.org/10.1016/j.cell.2026.11.034">Cell, 10.1016/j.cell.2026.11.034</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>A free, ready-made tool forecast Lassa fever cases in Nigeria more accurately than simple statistical methods</td><td><a href="https://www.medrxiv.org/content/10.64898/2026.12.23.26370777v1">medRxiv, 10.64898/2026.12.23.26370777</a></td><td>25 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>How many donors does a single-cell perturbation study need? Guaranteed bounds on responding cell proportions</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775644v1">bioRxiv, 10.64898/2026.12.20.775644</a></td><td>23 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Metabofon infers tumor metabolomes from transcriptomic signatures to map oncogenic vulnerabilities</td><td><a href="https://doi.org/10.1016/j.celrep.2026.118517">Cell Reports, 10.1016/j.celrep.2026.118517</a></td><td>21 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>06</td><td>Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1">bioRxiv, 10.64898/2026.12.23.776533</a></td><td>25 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one idea: the right clue can beat the bigger machine.</p>
+  <ol>
+   <li>Small AI models beat much larger ones at predicting the chemical tags on DNA, because they were also shown how the DNA is packed (<em>bioRxiv preprint</em>).</li>
+   <li>Bacteria make defence genes that appear nowhere in their genome. A new search found nearly 2,000 (<em>Cell</em>).</li>
+   <li>A free, ready-made AI tool forecast Lassa fever in Nigeria with 22 to 40% less error than repeating last week's count (<em>medRxiv preprint</em>).</li>
+   <li>In single-cell studies, adding more people helps more than adding more cells per person (<em>bioRxiv preprint</em>).</li>
+   <li>A tool that estimates a tumour's chemistry from its gene activity pointed to a weak spot, and lab tests backed it up (<em>Cell Reports</em>).</li>
+   <li>A mosquito gene drive now works with a different CRISPR cutter, though temperature changes how well (<em>bioRxiv preprint</em>).</li>
+  </ol>
+  <p>The thread: ask what is missing before asking for more.</p>
+  <p>Where have you seen a small, well-aimed tool beat a big one?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 26 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
