@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is the link real, or just a good match? | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 23 to 26 December 2026: chatbots naming disease genes, Parkinson's proteins that repeat, how history can look like genetics, disease genes in immune cells, a tougher test for AI chemistry and the entry point of Langya virus. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">27 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Is the link real, or just a good match?</h1>
+   <p>Biology is full of links. This gene goes with that disease. This protein changes in that illness. Computers can now suggest thousands of them in minutes. The hard part is finding out which ones are real.</p>
+   <p>Today's six stories are about that second step. Chatbots are marked against trusted records. Old studies are read side by side. A virus is caught by adding and removing the thing it needs. Two items are peer-reviewed. Four are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: two columns of dots joined by many faint dashed lines, with one solid bright line between a single pair</title>
+    <g stroke="#f3f1ec" stroke-width="1.6" stroke-dasharray="5 7" opacity="0.45"><path d="M82 70L478 170"/><path d="M82 120L478 70"/><path d="M82 120L478 220"/><path d="M82 170L478 270"/><path d="M82 220L478 120"/><path d="M82 270L478 220"/><path d="M82 70L478 120"/><path d="M82 270L478 170"/></g>
+    <g fill="#f3f1ec"><circle cx="70" cy="70" r="8" opacity="0.8"/><circle cx="70" cy="120" r="8" opacity="0.8"/><circle cx="70" cy="220" r="8" opacity="0.8"/><circle cx="70" cy="270" r="8" opacity="0.8"/><circle cx="490" cy="70" r="8" opacity="0.8"/><circle cx="490" cy="170" r="8" opacity="0.8"/><circle cx="490" cy="220" r="8" opacity="0.8"/><circle cx="490" cy="270" r="8" opacity="0.8"/></g>
+    <path d="M70 170L490 120" stroke="#ff5a8c" stroke-width="5" class="pulse"/><g fill="#ff5a8c"><circle cx="70" cy="170" r="12"/><circle cx="490" cy="120" r="12"/></g>
+    <g font-family="Newsreader,Georgia,serif" font-size="18" text-anchor="middle"><text x="170" y="328" fill="#f3f1ec">many possible links</text><text x="400" y="328" fill="#ff5a8c">one that holds up</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Many links can be drawn between two lists. Few survive a proper check.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Chatbots on genes</a>
+ <a href="#s2">02 Parkinson’s proteins that repeat</a>
+ <a href="#s3">03 When history looks like genetics</a>
+ <a href="#s4">04 Which cell, which gene</a>
+ <a href="#s5">05 AI chemists get a tougher exam</a>
+ <a href="#s6">06 The door a new virus uses</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Chatbots link genes to diseases. About two thirds check out</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1093/jamia/ocag217">JAMIA, 26 December 2026 &middot; doi:10.1093/jamia/ocag217</a></p>
+ <p>Doctors and researchers rely on lists that connect genes to diseases and traits. Experts build these lists by hand, and new studies arrive faster than they can read them. Could a chatbot fill the gap?</p>
+ <p>A team at Vanderbilt University <a href="https://doi.org/10.1093/jamia/ocag217">asked four AI language models</a> (Claude Sonnet 4.6, DeepSeek V4 Flash, Gemini 3 Flash Preview and GPT-5.5) to name such links, then looked up all 4,196 answers in two trusted databases. Overall, 64.8% had strong or moderate support. The models did better when naming whole genes (68.8%) than when naming exact single-letter changes in DNA (54.1%). They were also weaker on rare diseases. The checking had flaws of its own. In a manual review of samples, 12% of the “supported” links turned out to be false matches, often between traits that sound alike. And 42% of the “unsupported” ones came down to mismatched names or gaps in the databases.</p>
+ <p class="why"><b>Why it matters.</b> A chatbot can suggest where to look, but about one answer in three had no good support. The more exact the question, the more the answer needs checking. The databases used for checking need care too.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Fourteen Parkinson’s studies seemed to disagree. Look again</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1">bioRxiv, 26 December 2026 &middot; doi:10.64898/2026.12.17.774723</a></p>
+ <p>Scientists look for proteins that are higher or lower in people with Parkinson’s disease, hoping for an early test. The trouble is that each study tends to report a different list.</p>
+ <p>A team led from the company Tesorai <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1">went back to 14 public studies</a> covering about 1,100 people, with samples from spinal fluid, urine, tears and brain. Taken one at a time, the studies flagged 1,709 proteins, and 1,683 of those appeared in only one study. Then the team asked a gentler question: which proteins keep moving in the same direction, even when the change is small? Their method, called DART, found 127 that did so in at least four of the comparisons. Of these, 112 were backed by two or more separate studies. To see how many could be luck, they shuffled the labels for who was ill, and estimated that about 3% of the hits were false.</p>
+ <p class="why"><b>Why it matters.</b> Small studies often miss real but modest effects, so their lists can clash even when the biology agrees. Asking “does it repeat?” can be more useful than asking “did it pass the test once?” These proteins are leads, not a test for Parkinson’s.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>How history can look like genetics</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1">bioRxiv, 25 December 2026 &middot; doi:10.64898/2026.12.22.776268</a></p>
+ <p>Some studies report that DNA differences go along with income, schooling or job status. It is tempting to conclude that genes cause part of the gap. A new mathematical study shows how the same pattern can appear when genes do nothing at all.</p>
+ <p>Rasmus Nielsen of the University of California, Berkeley, <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1">built a model world</a> in which wealth and status pass down only through society. One group conquers another and becomes the elite, and people tend to marry others of similar status. The elite group’s DNA then goes along with high status across the whole genome, simply because of who ruled whom. This false signal can last from tens of generations to more than 100. Standard corrections remove most false links to single DNA markers. But two common ways of estimating how much of a trait is inherited through genes still gave answers that were too high.</p>
+ <p class="why"><b>Why it matters.</b> Two things can travel together through history without one causing the other. This is a model, so it does not prove that any particular study is wrong. It does show that these estimates need great care before anyone uses them to explain inequality.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Finding the cell where a disease gene does its work</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1038/s41588-026-02876-5">Nature Genetics, 23 December 2026 &middot; doi:10.1038/s41588-026-02876-5</a></p>
+ <p>Large genetic studies have found many places in our DNA linked to disease. They rarely say which gene is responsible, or in which type of cell it acts. A gene may matter in one kind of immune cell and do little in the one next to it.</p>
+ <p>A team including the Garvan Institute in Sydney <a href="https://doi.org/10.1038/s41588-026-02876-5">used data from the TenK10K project</a>, which measures gene activity one cell at a time, to look at 28 types of immune cell in blood. They matched the results to 69 diseases and 31 health markers. The result is a catalogue of likely responsible genes, the cell types they act in, and whether more or less activity goes with disease. Crohn’s disease and COVID-19, for example, pointed to different subtypes of the same family of immune cells. Drugs aimed at the gene and disease pairs in the catalogue were twice as likely to win approval.</p>
+ <p class="why"><b>Why it matters.</b> Knowing the right cell helps scientists choose better drug targets. The approval figure comes from looking back at past drug programmes, so it is encouraging but no guarantee. The study covers blood cells only, so diseases that start in other tissues may be missed.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>AI chemists get a tougher exam</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1">bioRxiv, 26 December 2026 &middot; doi:10.64898/2026.12.17.774895</a></p>
+ <p>Some AI models write new molecules much as a chatbot writes sentences. They are often graded by a computer score that estimates how well a molecule fits its target protein. But chemists seldom start from nothing. They usually keep a piece that already works and build around it.</p>
+ <p>Researchers at the University of North Carolina at Chapel Hill <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1">built a test called MOCKDOCK</a> that copies this real task. It gives a model a starting piece and compares the predicted fit with real structures measured in the laboratory. They tried nine AI models on seven proteins. Results depended heavily on the starting piece. With some pieces, models often produced impossible or repeated molecules. Molecules with better computer scores were often harder to make, and had more warning signs, than those designed by people.</p>
+ <p class="why"><b>Why it matters.</b> When a model is trained to please a score, it can learn the score and not the job. A molecule that looks perfect on screen is no use if nobody can make it. Better exams push the field towards better tools.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>The door a new virus uses to get in</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1">bioRxiv, 25 December 2026 &middot; doi:10.64898/2026.12.23.776365</a></p>
+ <p>Langya virus is carried by shrews and can cause breathing illness in people. It is related to the more dangerous Nipah and Hendra viruses. To enter a cell, a virus must grab a protein on the surface, like a key in a lock. For Langya, nobody knew the lock.</p>
+ <p>An international team led from the University of York <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1">reports that it is a protein called EPCR</a>. They tested this both ways. Adding EPCR let the virus into cells, and removing it kept the virus out. The virus’s key also fits the EPCR of three kinds of shrew, and of cats. The team mapped the contact point in fine detail and aimed treatments at it, including small antibodies designed from scratch and a larger antibody that blocked infection in laboratory tests. Some related viruses cannot use human EPCR today, but as few as five changes gave them the ability to grip it.</p>
+ <p class="why"><b>Why it matters.</b> This is what strong evidence for a cause looks like: add it, remove it, and watch what happens. Knowing the lock lets scientists test vaccines and drugs, and tells them which changes to watch for in the wild. No treatment has been tested in people.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>A match is a starting point</h3>
+ <p>A chatbot's answer, a protein on a list and a DNA pattern that goes along with wealth are all matches. Each one raises a question. None of them settles it.</p>
+ <h3>Good checks come in different shapes</h3>
+ <p>You can compare with trusted records, look for the same result in separate studies, or test whether the pattern could appear with no cause behind it. Best of all, you can change one thing and see what happens, as the virus team did.</p>
+ <p>The caveats: items 02, 03, 05 and 06 are preprints, so their claims may change after review. Item 03 is a mathematical model, not a study of real families. Nothing here is medical advice or a ready treatment.</p>
+ <p><strong>What would convince you that a link is real?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint version appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation</td><td><a href="https://doi.org/10.1093/jamia/ocag217">JAMIA, 10.1093/jamia/ocag217</a></td><td>26 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>DART Reveals Reproducible Associations Across Discordant Parkinson’s Disease Proteomics Studies</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1">bioRxiv, 10.64898/2026.12.17.774723</a></td><td>26 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1">bioRxiv, 10.64898/2026.12.22.776268</a></td><td>25 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases</td><td><a href="https://doi.org/10.1038/s41588-026-02876-5">Nature Genetics, 10.1038/s41588-026-02876-5</a></td><td>23 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1">bioRxiv, 10.64898/2026.12.17.774895</a></td><td>26 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1">bioRxiv, 10.64898/2026.12.23.776365</a></td><td>25 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, and one question: is the link real, or just a good match?</p>
+  <ol>
+   <li>Four AI chatbots named links between genes and traits. About 65% had good support in trusted databases (<em>JAMIA</em>).</li>
+   <li>Fourteen Parkinson’s studies seemed to disagree, but 127 proteins kept moving in the same direction (<em>bioRxiv preprint</em>).</li>
+   <li>A mathematical model shows how conquest and marriage patterns can make social status look genetic when it is not (<em>bioRxiv preprint</em>).</li>
+   <li>A new catalogue shows which immune cells disease genes are likely to act in (<em>Nature Genetics</em>).</li>
+   <li>AI models that invent molecules got a tougher exam. High scores often came with molecules that are harder to make (<em>bioRxiv preprint</em>).</li>
+   <li>Scientists report the protein that Langya virus uses to enter cells, a target for future treatments (<em>bioRxiv preprint</em>).</li>
+  </ol>
+  <p>The thread: a match is where the work starts, not where it ends.</p>
+  <p>What would convince you that a link is real?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 27 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

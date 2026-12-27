@@ -1,0 +1,21 @@
+Six things from AI × biology this week, and one question: is the link real, or just a good match?
+
+1. Four AI chatbots named links between genes and traits. About 65% had good support in trusted databases (JAMIA).
+
+2. Fourteen Parkinson’s studies seemed to disagree, but 127 proteins kept moving in the same direction (bioRxiv preprint).
+
+3. A mathematical model shows how conquest and marriage patterns can make social status look genetic when it is not (bioRxiv preprint).
+
+4. A new catalogue shows which immune cells disease genes are likely to act in (Nature Genetics).
+
+5. AI models that invent molecules got a tougher exam. High scores often came with molecules that are harder to make (bioRxiv preprint).
+
+6. Scientists report the protein that Langya virus uses to enter cells, a target for future treatments (bioRxiv preprint).
+
+The thread: a match is where the work starts, not where it ends.
+
+What would convince you that a link is real?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-27.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #DrugDiscovery
