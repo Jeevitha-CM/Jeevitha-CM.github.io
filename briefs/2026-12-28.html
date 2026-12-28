@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The hidden half of living things | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 25 and 26 December 2026: AI that traces plant roots through soil, a model that suggests faster enzymes, forty years of a lettuce disease read in its DNA, which kelp forests can take the heat, sex chromosomes across 500 million years, and five AI models marked against one freshly solved protein. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">28 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The hidden half of living things</h1>
+   <p>A lot of biology happens out of sight. Roots grow in the dark. A microbe keeps old genes in reserve for years. A shrinking seaweed forest loses genetic variety that nobody can see.</p>
+   <p>Today's six stories are about bringing hidden things into view, with AI, with DNA reading, and with careful checks against the real thing. Two items are peer-reviewed. Four are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a small plant above a soil line, with a much larger network of roots below it, one root path shown in a bright colour</title>
+    <g stroke="#f3f1ec" fill="none" stroke-linecap="round">
+     <path d="M280 120V62" stroke-width="4"/><path d="M280 92C258 90 244 76 240 56C262 58 276 72 280 92Z" stroke-width="2.5"/><path d="M280 78C300 76 314 62 318 42C298 44 284 58 280 78Z" stroke-width="2.5"/>
+     <path d="M40 120H520" stroke-width="2" stroke-dasharray="5 7" opacity="0.6"/>
+     <g stroke-width="2.6" opacity="0.6"><path d="M280 120C278 170 284 220 276 300"/><path d="M280 140C240 160 190 168 130 214"/><path d="M212 169C196 200 190 230 184 276"/><path d="M160 192C130 192 104 196 78 206"/><path d="M279 190C254 214 238 246 232 292"/><path d="M400 180C432 184 462 182 492 194"/><path d="M340 151C336 190 336 216 326 262"/></g>
+    </g>
+    <g stroke="#ff5a8c" fill="none" stroke-linecap="round" class="pulse"><path d="M280 136C330 146 372 158 404 184C432 208 440 240 446 286" stroke-width="5"/></g>
+    <circle cx="446" cy="286" r="8" fill="#ff5a8c"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="18"><text x="44" y="106" fill="#f3f1ec">what we see</text><text x="44" y="338" fill="#ff5a8c">what we are learning to see</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Much of a plant, and much of biology, sits below the surface.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Seeing roots</a>
+ <a href="#s2">02 Better enzymes</a>
+ <a href="#s3">03 Lettuce’s old enemy</a>
+ <a href="#s4">04 Kelp in warm seas</a>
+ <a href="#s5">05 X, Y, Z and W</a>
+ <a href="#s6">06 Five AIs, one protein</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>AI draws a plant’s roots without digging it up</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1">bioRxiv, 26 December 2026 &middot; doi:10.64898/2026.12.17.774796</a></p>
+ <p>Roots decide how well a plant finds water and food. They are also very hard to study. Digging a plant up breaks the shape you wanted to see. A magnetic resonance (MRI) scanner, the kind hospitals use, can look through soil. Scanners with weaker magnets are easier to use in more places, but their pictures are less sharp.</p>
+ <p>A team led from the National University of Singapore built <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1">DeepRoot</a>, an AI tool that sharpens these scans and then traces the roots in 3D. It found more branches than a strong existing method. For the same plants, its branch counts and lengths rose and fell with the measurements taken at harvest. The scans also showed patterns linked to growing conditions. When water was short, the type of soil went along with how densely the roots filled the space.</p>
+ <p class="why"><b>Why it matters.</b> Breeders want crops that cope with drought, and much of that story is underground. A scan that leaves the plant alive can be repeated as it grows. This is an early study, and sharpened images always need checking against real roots.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Teaching AI which enzyme changes speed things up</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.ymben.2026.102605">Metabolic Engineering, 26 December 2026 &middot; doi:10.1016/j.ymben.2026.102605</a></p>
+ <p>Enzymes are proteins that speed up chemical reactions. Changing one building block can make an enzyme faster, but most changes do nothing or cause harm.</p>
+ <p>A team at POSTECH in South Korea reports <a href="https://doi.org/10.1016/j.ymben.2026.102605">DeepSCANEER</a>, a model that learns from how related enzymes have changed through evolution. It then suggests changes likely to raise activity. Checked against 10 earlier studies, it picked out highly active versions that older models missed. The team also ran a computer rehearsal of the usual lab cycle: suggest, test, learn, repeat. Starting with no data on the enzyme, it did better than random picking and kept finding new good versions. The tool is free to use online.</p>
+ <p class="why"><b>Why it matters.</b> Better first guesses mean fewer wasted experiments. The repeated cycle here was a simulation, so the next question is how well it works when each round is a real laboratory test.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Forty years of a lettuce disease, read in its DNA</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.25.776141v1">bioRxiv, 26 December 2026 &middot; doi:10.64898/2026.12.25.776141</a></p>
+ <p>Downy mildew is a serious disease of lettuce around the world. Breeders add resistance genes to protect the crop. Many have quickly stopped working.</p>
+ <p>To learn how, a team led from the University of California, Davis <a href="https://www.biorxiv.org/content/10.64898/2026.12.25.776141v1">combined four decades of records</a> on more than 10,000 samples of the microbe with the full DNA of about 200. When a new resistance gene was planted widely, forms of the microbe that could beat it often became more common. Most of the genetic variety seen in the United States decades ago is still there today. The microbe also has several ways to reshuffle its DNA without sex. Some samples even carried two different kinds of nucleus, the part of a cell that holds DNA, in the same organism.</p>
+ <p class="why"><b>Why it matters.</b> The microbe does not need to invent an answer each time. Much of what it needs is already in store. Watching its DNA could help breeders choose which resistance genes to use, and when.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Which kelp forests can take the heat?</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776223v1">bioRxiv, 25 December 2026 &middot; doi:10.64898/2026.12.23.776223</a></p>
+ <p>Giant kelp is a seaweed that forms underwater forests. In southeast Australia those forests have collapsed. People want to replant them, but nobody had a full genetic picture of what is left.</p>
+ <p>Researchers led from CSIRO, Australia’s national science agency, <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776223v1">read the genomes of 632 giant kelp</a> from across the Australian range and compared them with 363 from the eastern Pacific. Australian groups rarely mix, and the most inbred ones are in Tasmania. Kelp from southeast Tasmania coped worst in heat tests, and the same area is forecast to face the biggest mismatch between its genes and the future climate. Two places in the genome were strongly linked to heat tolerance, and 26 more were weakly linked.</p>
+ <p class="why"><b>Why it matters.</b> The most diverse groups are not always the toughest ones. The authors say restoration should balance genetic health against climate risk when choosing which kelp to plant. Links to heat tolerance are clues, not proof of cause.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Sex chromosomes across 500 million years</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1">bioRxiv, 26 December 2026 &middot; doi:10.64898/2026.12.23.776442</a></p>
+ <p>In humans, sex usually goes with X and Y chromosomes. Birds use a different pair, called Z and W. Other animals have their own systems.</p>
+ <p>A team led from Arizona State University, working with the Vertebrate Genomes Project, <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1">compared sex chromosomes across animals with backbones</a>. They describe it as the largest such set so far, spanning about 500 million years of evolution. They found 11 systems that appear to be new to science. The chromosome found in only one sex (Y or W) is usually smaller than its partner, but the size gap varies widely between animal groups. An earlier idea, that a smaller Y or W goes with more repeated DNA, did not hold up.</p>
+ <p class="why"><b>Why it matters.</b> Sex chromosomes are full of repeats, so they remain hard to piece together and are easy to get wrong. The authors give practical advice for including them properly in future studies of animal genomes.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Five AI models face a freshly solved protein</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1002/prot.70205">Proteins, 26 December 2026 &middot; doi:10.1002/prot.70205</a></p>
+ <p>The bacterium <em>E. coli</em> cannot live without a protein called YdcD, yet nobody knew its shape or its job. Researchers in Japan <a href="https://doi.org/10.1002/prot.70205">have now solved its structure</a> using X-rays and crystals. That gave them an answer key to mark AI predictions against.</p>
+ <p>All five AI models they tried got the overall shape right. They differed in the loops and at the ends. AlphaFold 3 came closest. Then came a harder test: could each prediction serve as the starting guess for solving the real X-ray data? The full models from AlphaFold 2 and AlphaFold 3 worked. Those from ESMFold, OmegaFold and RoseTTAFold2 did not, though some worked once their least certain parts were cut away.</p>
+ <p class="why"><b>Why it matters.</b> A prediction can look right and still not be good enough for the job. The AI’s own confidence scores helped to show which parts to trust. This is a single protein, and what it does in the cell is still unknown.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Hidden variety matters</h3>
+ <p>The lettuce microbe is hard to beat because it keeps so much variety in reserve. Some kelp forests are at risk because they have lost theirs. Reading DNA makes that difference visible in time to act on it.</p>
+ <h3>AI helps us look, and something real must check</h3>
+ <p>DeepRoot was compared with harvested plants. Five protein models were marked against a real crystal. The enzyme tool was checked against earlier experiments. In each case, the check is what makes the prediction useful.</p>
+ <p>The caveats: items 01, 03, 04 and 05 are preprints, so their claims may change after review. Item 06 covers one protein. The repeated cycle in item 02 was simulated.</p>
+ <p><strong>What hidden part of nature would you most like to see?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint version appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1">bioRxiv, 10.64898/2026.12.17.774796</a></td><td>26 Dec</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Engineering highly active enzymes with a transformer-based deep learning (DeepSCANEER)</td><td><a href="https://doi.org/10.1016/j.ymben.2026.102605">Metabolic Engineering, 10.1016/j.ymben.2026.102605</a></td><td>26 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>Four decades of virulence phenotypes and genomes reveal the evolutionary processes that shape resistance-breaking variants of the lettuce downy mildew pathogen Bremia lactucae</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.25.776141v1">bioRxiv, 10.64898/2026.12.25.776141</a></td><td>26 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Australia’s endangered giant kelp forests face genetic erosion and rising climate exposure</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776223v1">bioRxiv, 10.64898/2026.12.23.776223</a></td><td>25 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>Sex chromosome variation across 500 million years of vertebrate evolution</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1">bioRxiv, 10.64898/2026.12.23.776442</a></td><td>26 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models</td><td><a href="https://doi.org/10.1002/prot.70205">Proteins, 10.1002/prot.70205</a></td><td>26 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, all about seeing what is usually hidden.</p>
+  <ol>
+   <li>An AI tool called DeepRoot traces plant roots in 3D through soil, with no digging (<em>bioRxiv preprint</em>).</li>
+   <li>DeepSCANEER suggests changes that could make enzymes faster, and found good ones that older models missed (<em>Metabolic Engineering</em>).</li>
+   <li>Forty years of records show how a lettuce disease keeps beating new resistance genes: it holds plenty of variety in reserve (<em>bioRxiv preprint</em>).</li>
+   <li>The genomes of 632 giant kelp show which Australian forests are inbred and which struggle with heat (<em>bioRxiv preprint</em>).</li>
+   <li>A survey across 500 million years of evolution found 11 sex chromosome systems that appear to be new (<em>bioRxiv preprint</em>).</li>
+   <li>Five AI models faced a freshly solved protein. All got the overall shape, but only two were good enough, uncut, to help solve the real data (<em>Proteins</em>).</li>
+  </ol>
+  <p>The thread: AI helps us look, and something real must check.</p>
+  <p>What hidden part of nature would you most like to see?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 28 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

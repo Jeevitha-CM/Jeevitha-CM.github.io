@@ -1,0 +1,21 @@
+Six things from AI × biology this week, all about seeing what is usually hidden.
+
+1. An AI tool called DeepRoot traces plant roots in 3D through soil, with no digging (bioRxiv preprint).
+
+2. DeepSCANEER suggests changes that could make enzymes faster, and found good ones that older models missed (Metabolic Engineering).
+
+3. Forty years of records show how a lettuce disease keeps beating new resistance genes: it holds plenty of variety in reserve (bioRxiv preprint).
+
+4. The genomes of 632 giant kelp show which Australian forests are inbred and which struggle with heat (bioRxiv preprint).
+
+5. A survey across 500 million years of evolution found 11 sex chromosome systems that appear to be new (bioRxiv preprint).
+
+6. Five AI models faced a freshly solved protein. All got the overall shape, but only two were good enough, uncut, to help solve the real data (Proteins).
+
+The thread: AI helps us look, and something real must check.
+
+What hidden part of nature would you most like to see?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-28.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #PlantScience
