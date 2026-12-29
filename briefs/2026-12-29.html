@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pointing things in the right direction | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments posted or published on 28 December 2026: why reading DNA with AI starts with knowing where to look, a protein model corrected by real experiments, an AI-assisted molecule that hits a childhood cancer in two places, sea turtles settling new beaches, a quick sorter for bird flu viruses, and gut bacteria built to stop themselves. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">29 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Pointing things in the right direction</h1>
+   <p>More data and bigger computers do not always bring better answers. Often the gain comes from aiming well: at the right stretch of DNA, at the right weak spot in a tumour, or at real measurements instead of guesses.</p>
+   <p>Today's six stories are about aim, and about systems that correct themselves. Two items are peer-reviewed. Four are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a long row of faint upright marks with one small group picked out in a bright colour under a lens, and an arrow pointing to it</title>
+    <g stroke="#f3f1ec" stroke-width="3" stroke-linecap="round" opacity="0.45"><path d="M40 170V230"/><path d="M61 158V242"/><path d="M82 176V224"/><path d="M103 152V248"/><path d="M124 165V235"/><path d="M145 173V227"/><path d="M166 155V245"/><path d="M187 168V232"/><path d="M208 161V239"/><path d="M229 175V225"/><path d="M250 154V246"/><path d="M271 171V229"/><path d="M292 163V237"/><path d="M313 156V244"/><path d="M418 172V228"/><path d="M439 164V236"/><path d="M460 157V243"/><path d="M481 169V231"/><path d="M502 162V238"/><path d="M523 175V225"/></g>
+    <g stroke="#ff5a8c" stroke-width="6" stroke-linecap="round" class="pulse"><path d="M334 174V226"/><path d="M355 160V240"/><path d="M376 167V233"/><path d="M397 153V247"/></g>
+    <g fill="none" stroke="#f3f1ec" stroke-linecap="round" stroke-linejoin="round"><circle cx="365" cy="200" r="66" stroke-width="4"/><path d="M412 247L456 291" stroke-width="9"/><path d="M190 84C240 70 286 88 316 130" stroke-width="2.5"/><path d="M318 112L317 132L298 126" stroke-width="2.5"/></g>
+    <g font-family="Newsreader,Georgia,serif" font-size="18"><text x="40" y="90" fill="#ff5a8c">look here first</text><text x="40" y="290" fill="#f3f1ec">everything we could look at</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Choosing where to look can matter as much as how hard you look.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Where to look in DNA</a>
+ <a href="#s2">02 A model meets the lab</a>
+ <a href="#s3">03 One molecule, two hits</a>
+ <a href="#s4">04 Turtles on new beaches</a>
+ <a href="#s5">05 Sorting bird flu</a>
+ <a href="#s6">06 Bacteria that stop</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>AI reads DNA better when it is told where to look</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1">bioRxiv, 28 December 2026 &middot; doi:10.64898/2026.12.23.776461</a></p>
+ <p>A human genome has millions of places where people differ. For any one trait, most of them do not matter. That is a problem for AI. With so much noise, deep learning has struggled to beat much simpler statistics.</p>
+ <p>A team led from the Institute of Science and Technology Austria <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1">tried a two-step approach</a>. First, a fast, simple model scans the whole genome and marks the regions that seem to matter. Then a second model studies only those regions, in full detail. They tested it on the levels of 2,922 blood proteins in 39,125 people from the UK Biobank, a large health study. The first step shrank the data more than 1,100 times. After that, even the simple model did 6.9% better than a recent deep learning method. Two machine learning models did better still, with reported gains of 13.6% and 21.0%.</p>
+ <p class="why"><b>Why it matters.</b> The advance came from choosing the right data, not from a bigger model. The method was tested on blood proteins, so whether it helps as much with diseases is a separate question.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>A protein model that learned from experiments, then corrected its teacher</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775753v1">bioRxiv, 28 December 2026 &middot; doi:10.64898/2026.12.21.775753</a></p>
+ <p>Proteins are not still. They shift between shapes, and the mix changes with heat, acidity and salt. Scientists simulate this motion using a set of physics rules called a force field. The rules are approximate. AI models trained on those simulations pick up the same mistakes.</p>
+ <p><a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775753v1">Antaeus</a>, from a team led at Nanyang Technological University in Singapore, starts the same way. It is then adjusted to match nine kinds of real laboratory data. On 13,135 public measurements of proteins kept out of its training, the authors report that it was more accurate than four modern force fields, including the one that taught it. It also beat two other AI models. The team then fed its lessons back into the force field, and simulations of proteins it had not seen improved.</p>
+ <p class="why"><b>Why it matters.</b> The student ended up helping the teacher, because it also learned from real measurements. The gains stopped after six rounds, which the authors put down to the basic form of the physics rules. That shows where better physics is needed.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>One small molecule, two hits on a childhood cancer</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2619445124">PNAS, 28 December 2026 &middot; doi:10.1073/pnas.2619445124</a></p>
+ <p>Neuroblastoma is a cancer of young children. Many of the most dangerous cases are driven by extra copies of a gene called MYCN, and good targeted drugs are still lacking.</p>
+ <p>Researchers led from ShanghaiTech University used AI to propose new molecules and to predict how tightly each would bind. They then tested candidates in the lab. The result is <a href="https://doi.org/10.1073/pnas.2619445124">KMS01</a>, which does two jobs. It blocks one protein, WDR5, that helps MYCN switch genes on. It also acts like glue, sticking a second protein, RBM39, to the cell’s own waste-disposal system so that it is destroyed. The molecule strongly held back human tumours grown in mice, and the authors report that the animals tolerated it well.</p>
+ <p class="why"><b>Why it matters.</b> Cancers can often dodge a drug that has a single target. Here, cells that escaped one of the two effects became only partly resistant. This is still animal work. Nothing here shows that it is safe or effective in children.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>DNA shows sea turtles settling new beaches</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2623609124">PNAS, 28 December 2026 &middot; doi:10.1073/pnas.2623609124</a></p>
+ <p>Loggerhead sea turtles usually return to nest near where they were born. As the sea warms, some are nesting further west in the Mediterranean, including on the eastern coast of Spain.</p>
+ <p>A team led from the University of Barcelona <a href="https://doi.org/10.1073/pnas.2623609124">followed this for 23 years</a>. They monitored 69 nests and took samples from 330 hatchlings and 13 mothers. By reading family links in the DNA, they could count parents nobody had seen: at least 38 females and 43 males. Most came from the eastern Mediterranean, especially Greece. Only two nests traced back to the Atlantic. About half of the nests, 52.6%, showed a mix of ancestries. Some females came back to nest again, a sign that a new nesting area is starting.</p>
+ <p class="why"><b>Why it matters.</b> It is rare to watch an animal move into a new home as it happens. DNA turns a few nests into a family record. That can help predict how other long-lived animals may respond to a warmer world, and which beaches may need protecting.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>A quick sorter for bird flu viruses</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.775754v1">bioRxiv, 28 December 2026 &middot; doi:10.64898/2026.12.23.775754</a></p>
+ <p>Flu viruses carry their genes in separate pieces. When two of them infect the same bird, they can swap pieces and create a new combination. Tracking these combinations shows which forms of the virus are spreading. In a large outbreak, working that out can be slow.</p>
+ <p>Scientists at Italy’s Istituto Zooprofilattico Sperimentale delle Venezie, an animal health institute, have released <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.775754v1">Genin2</a>. It is a free program that uses machine learning to name the combination almost at once from the virus’s genetic sequence. It covers the main European types of one widespread H5 group, known as 2.3.4.4b, seen between 2020 and 2026. The authors describe it as very precise, but their summary gives no accuracy figure.</p>
+ <p class="why"><b>Why it matters.</b> This virus group can also infect people, so speed counts. A shared, free tool lets different laboratories use the same names for the same virus. It is built for European types, so it should not be assumed to work elsewhere.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Gut bacteria built to know when to stop</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1">bioRxiv, 28 December 2026 &middot; doi:10.64898/2026.12.23.776386</a></p>
+ <p>Some researchers hope to use living bacteria as medicine. One worry is control. Engineered bacteria can leak their product when it is not needed, or stop working after a while.</p>
+ <p>A team at the Technion in Israel <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1">built a pair of <em>E. coli</em> strains</a> that work together. One senses heme, a part of blood that signals bleeding in the gut. It then tells the other to make butyrate, a calming substance that runs low in inflammatory bowel disease. The new part is a brake: butyrate itself turns down its own production. With no signal present, the pair made too little butyrate to measure reliably, while a version without the brake leaked. The pair kept working for at least 72 hours. Without the brake, output fell by up to 80% after 48 hours.</p>
+ <p class="why"><b>Why it matters.</b> A thermostat works the same way, using its own result to decide when to stop. The trade-off is a smaller amount: about six to seven times less butyrate at 48 hours. These were laboratory tests, not tests in animals or people.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Aim first, then compute</h3>
+ <p>The DNA study gained by throwing most of its data away before the clever part began. The cancer molecule was designed around two chosen weak spots. In both, deciding what to focus on did much of the work.</p>
+ <h3>Good systems listen and adjust</h3>
+ <p>Antaeus improved by listening to laboratory measurements. The paired bacteria improved by listening to their own output. Feedback is an old idea, and it still works.</p>
+ <p>The caveats: items 01, 02, 05 and 06 are preprints, so their claims may change after review. Item 03 was tested in cells and mice, and item 06 only in the laboratory.</p>
+ <p><strong>Where would you point AI first?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Sparse variable selection unlocks machine learning for high-dimensional genomic data</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1">bioRxiv, 10.64898/2026.12.23.776461</a></td><td>28 Dec</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Antaeus: Experiment-trained protein ensembles surpass and repair their force field</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775753v1">bioRxiv, 10.64898/2026.12.21.775753</a></td><td>28 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma</td><td><a href="https://doi.org/10.1073/pnas.2619445124">PNAS, 10.1073/pnas.2619445124</a></td><td>28 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>From sporadic nesting to population establishment in sea turtles under global warming</td><td><a href="https://doi.org/10.1073/pnas.2623609124">PNAS, 10.1073/pnas.2623609124</a></td><td>28 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>Genin2: rapid genotyping tool for European avian influenza A(H5) viruses of clade 2.3.4.4b</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.775754v1">bioRxiv, 10.64898/2026.12.23.775754</a></td><td>28 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1">bioRxiv, 10.64898/2026.12.23.776386</a></td><td>28 Dec</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, all about pointing things in the right direction.</p>
+  <ol>
+   <li>AI reads DNA better when a simple model first tells it where to look. Tested on 2,922 blood proteins in 39,125 people (<em>bioRxiv preprint</em>).</li>
+   <li>Antaeus, a model of moving proteins, learned from real lab data and then helped fix the physics rules that first trained it (<em>bioRxiv preprint</em>).</li>
+   <li>AI helped find KMS01, one molecule that hits neuroblastoma, a childhood cancer, in two ways. So far it has been tested in cells and mice (<em>PNAS</em>).</li>
+   <li>DNA from 69 nests shows loggerhead turtles settling in the western Mediterranean. Most of the parents came from the east, especially Greece (<em>PNAS</em>).</li>
+   <li>Genin2, a free tool, uses machine learning to sort European H5 bird flu viruses into types almost at once (<em>bioRxiv preprint</em>).</li>
+   <li>Two engineered bacteria sense a sign of gut bleeding, make a calming substance, and stop themselves from making too much. Lab tests only (<em>bioRxiv preprint</em>).</li>
+  </ol>
+  <p>The thread: a good result often starts with good aim, and with a check that says when to correct course.</p>
+  <p>Where would you point AI first?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 29 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

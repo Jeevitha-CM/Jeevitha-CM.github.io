@@ -1,0 +1,21 @@
+Six things from AI × biology this week, all about pointing things in the right direction.
+
+1. AI reads DNA better when a simple model first tells it where to look. Tested on 2,922 blood proteins in 39,125 people (bioRxiv preprint).
+
+2. Antaeus, a model of moving proteins, learned from real lab data and then helped fix the physics rules that first trained it (bioRxiv preprint).
+
+3. AI helped find KMS01, one molecule that hits neuroblastoma, a childhood cancer, in two ways. So far it has been tested in cells and mice (PNAS).
+
+4. DNA from 69 nests shows loggerhead turtles settling in the western Mediterranean. Most of the parents came from the east, especially Greece (PNAS).
+
+5. Genin2, a free tool, uses machine learning to sort European H5 bird flu viruses into types almost at once (bioRxiv preprint).
+
+6. Two engineered bacteria sense a sign of gut bleeding, make a calming substance, and stop themselves from making too much. Lab tests only (bioRxiv preprint).
+
+The thread: a good result often starts with good aim, and with a check that says when to correct course.
+
+Where would you point AI first?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-29.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #Conservation
