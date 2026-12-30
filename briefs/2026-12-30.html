@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check it before you trust it | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 25 to 29 December 2026: a gene-silencing tool that quietly dims the neighbours, a way to spend human checking time where AI is most likely wrong, a protein map of five human tissues, a tuberculosis drug search that failed its own tests and said so, mosquito resistance genes that do and do not repeat, and worms that throw away part of their DNA. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">30 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>Check it before you trust it</h1>
+   <p>Science runs on shortcuts. We measure one thing to stand in for another, trust a tool to hit only its target, and let a computer do the first round of sorting. Shortcuts are useful, as long as somebody checks them.</p>
+   <p>Today’s six stories are about that check. Three items are peer-reviewed. Three are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: a row of lamps on one wire, the middle lamp switched off and the lamps beside it dimmed</title>
+    <path d="M12 190H548" stroke="#f3f1ec" stroke-width="3" opacity="0.5"/>
+    <g stroke="#f3f1ec" stroke-width="2"><circle cx="50" cy="190" r="25" fill="#e8e6e1"/><circle cx="126" cy="190" r="25" fill="#b9b7b2"/><circle cx="202" cy="190" r="25" fill="#5f5e5b"/><circle cx="358" cy="190" r="25" fill="#5f5e5b"/><circle cx="434" cy="190" r="25" fill="#b9b7b2"/><circle cx="510" cy="190" r="25" fill="#e8e6e1"/></g>
+    <circle cx="280" cy="190" r="29" fill="#0f0f10" stroke="#ff5a8c" stroke-width="5" class="pulse"/>
+    <path d="M280 106V148M271 138L280 150L289 138" fill="none" stroke="#ff5a8c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M202 228V250H358V228" fill="none" stroke="#f3f1ec" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="19" text-anchor="middle"><text x="280" y="90" fill="#ff5a8c">the one we meant to switch off</text><text x="280" y="282" fill="#f3f1ec">the neighbours that dimmed too</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. A tool can hit its target and still touch what sits beside it.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Dimmed neighbours</a>
+ <a href="#s2">02 Checking AI’s work</a>
+ <a href="#s3">03 A map of proteins</a>
+ <a href="#s4">04 An honest dead end</a>
+ <a href="#s5">05 Mosquito genes</a>
+ <a href="#s6">06 Worms that cut DNA</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>Switching off one gene often dims the ones next door</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1">bioRxiv, 29 December 2026 &middot; doi:10.64898/2026.12.23.776411</a></p>
+ <p>To learn what a gene does, scientists often turn it down and watch what changes. A popular tool for this is CRISPR interference, or CRISPRi. It parks a blocking protein on the DNA near the start of a gene. Labs use it to test thousands of genes at once.</p>
+ <p>A team led from the CORI institute in Graz, Austria, <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1">went back to eight public datasets</a> and looked at the genes sitting beside each target. They were turned down too. For neighbours less than 1,000 DNA letters away, activity fell by 33% to 68% on average, depending on the dataset. At 10,000 to 20,000 letters away, it still fell by 6% to 12%. The team then checked 16 lists of “important” genes from these experiments. On average, 46.2% of the entries on a list had at least one warning sign that a neighbour could be confusing the result.</p>
+ <p class="why"><b>Why it matters.</b> A warning sign is not proof of a mistake, and the authors say so. But experiments like these help guide drug research and are used to train AI models of cells. If credit goes to the wrong gene, the error travels. The team offers a way to flag the results most at risk.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>If you can only check half of the AI’s work, which half?</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1">bioRxiv, 29 December 2026 &middot; doi:10.64898/2026.12.15.774295</a></p>
+ <p>AI chatbots can read hundreds of papers quickly, but they make mistakes. Checking every answer cancels out the time saved. Checking none is careless.</p>
+ <p>Researchers led from Columbia University <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1">tested a middle path</a>: rank the AI’s answers by how likely they are to be wrong, and send people to the riskiest ones first. They tried 10 AI models on the steps of one research review about long COVID. In one test, GPT-5 sorted 300 paper summaries into “keep” or “drop”. The team lined them up from the AI’s least confident answer to its most confident. The first 164, a little over half, contained 35 of the 38 answers that disagreed with human reviewers.</p>
+ <p class="why"><b>Why it matters.</b> Human attention is limited, so it helps to know where to spend it. Three disagreements would still have slipped through. This was one review on one topic, and the team did not time the reviewers, so the saving is an estimate.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>A gene’s message is a poor guide to its protein</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.cell.2026.12.001">Cell, 28 December 2026 &middot; doi:10.1016/j.cell.2026.12.001</a></p>
+ <p>Genes carry instructions. Cells copy them into messages called RNA, then use the messages to build proteins, which do most of the work. RNA is easier to measure, so it often stands in for protein.</p>
+ <p>A team led from Stanford University <a href="https://doi.org/10.1016/j.cell.2026.12.001">measured the proteins directly</a>: more than 10,000 of them, in 720 samples from five human tissues. Within a tissue, differences between people in RNA matched differences in protein only weakly. The team also found nearly 2,000 links between a person’s DNA and the level of a protein made from a nearby gene. Many of those links appeared in several tissues. Differences between the sexes depended heavily on the tissue, while changes with age were more widely shared.</p>
+ <p class="why"><b>Why it matters.</b> Blood is another common stand-in, because it is easy to collect. For DNA differences that act on proteins from distant genes, results from blood carried over to tissues much less well. Studies that rely on blood or RNA alone may miss what is happening inside an organ.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>A drug search that failed its own tests, and said so</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.compbiolchem.2026.109682">Computational Biology and Chemistry, 25 December 2026 &middot; doi:10.1016/j.compbiolchem.2026.109682</a></p>
+ <p>Many papers use computers to pick possible drugs from a library of natural chemicals. A model scores each one, and software then checks how it might fit its target. The steps look convincing. They are not always tested.</p>
+ <p>Researchers in Vietnam <a href="https://doi.org/10.1016/j.compbiolchem.2026.109682">ran this kind of search for tuberculosis</a> and added a check at every stage. The checks failed in useful ways. All 236 chemicals were too different from the ones the model had learned from, so its scores meant little. The fitting software placed a known drug-like molecule almost perfectly when a natural helper molecule was left in the target. With the helper removed, which the authors describe as common practice, it put the molecule in the wrong place. The team concluded that its top picks should not be put forward as drug candidates.</p>
+ <p class="why"><b>Why it matters.</b> A “no” with reasons can save other labs time and money. The paper names four ways this kind of search can go wrong and gives a test for each one.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>Which mosquito resistance genes show up twice?</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775556v1">bioRxiv, 29 December 2026 &middot; doi:10.64898/2026.12.20.775556</a></p>
+ <p>Mosquitoes that spread dengue and malaria are becoming harder to kill with insecticides. Many studies have listed genes that may explain why, often hundreds at a time.</p>
+ <p>Two researchers, with the lead at the University of the Punjab in Lahore, <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775556v1">re-analysed 18 public studies</a> in the same way to see which genes keep coming back. In the dengue mosquito <em>Aedes aegypti</em>, 28 genes changed in the same direction in at least five of 11 studies. Chance alone would give about three. Some belong to a family known for breaking down chemicals. In the malaria mosquito <em>Anopheles gambiae</em>, repeats were no more common than chance. Beyond that small core, the studies barely agreed, and a stricter method found no reliable genes in either species. The authors also made five predictions in advance and tested them on new data. All five failed.</p>
+ <p class="why"><b>Why it matters.</b> A gene that appears in one study may be a clue, or a coincidence. Lists like these can shape how resistance is tracked. The authors suggest trusting genes that repeat, in the same direction, across separate studies.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>Some worms throw away part of their own DNA</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2624189124">PNAS, 29 December 2026 &middot; doi:10.1073/pnas.2624189124</a></p>
+ <p>We usually learn that every cell in a body carries the same DNA. That is a good rule, but it has exceptions.</p>
+ <p>A team including the Wellcome Sanger Institute in the UK and the University of Tokyo <a href="https://doi.org/10.1073/pnas.2624189124">found one in three species of tiny worm</a>. Early in the embryo’s life, the cells that will build the body cut out several precise stretches of DNA and lose them, along with the genes they hold. Some of those genes are known to matter for making eggs and sperm in a related worm. By comparing species, the team worked out that the shared ancestor of the whole worm group did this too. The habit was later lost in the branch that includes <em>C. elegans</em>, one of the most studied animals in biology.</p>
+ <p class="why"><b>Why it matters.</b> The best-known member of a family is not always typical of it. Because <em>C. elegans</em> does not do this, the behaviour was easy to miss in its relatives. The authors argue that it is far more widespread in nature than people thought.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+<h3>Stand-ins need testing</h3>
+ <p>RNA stands in for protein, blood stands in for organs, and one famous worm stands in for its relatives. Each is useful, and each has limits that only show up when someone looks at the real thing.</p>
+ <h3>Repeating beats impressing</h3>
+ <p>The mosquito study kept the genes that came back again and again. The tuberculosis team tested every step and accepted a “no”. The AI study asked where checking pays off most. None of this is glamorous, and all of it makes results easier to believe.</p>
+ <p>The caveats: items 01, 02 and 05 are preprints, so their claims may change after review. Item 04 was done entirely on computers.</p>
+ <p><strong>What is one result you would want to see checked twice?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Systematic collateral repression challenges gene-level interpretation of CRISPRi screens</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1">bioRxiv, 10.64898/2026.12.23.776411</a></td><td>29 Dec</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Correctness signals enable scalable human verification for AI-driven science</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1">bioRxiv, 10.64898/2026.12.15.774295</a></td><td>29 Dec</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>A multi-tissue map reveals shared and context-dependent associations with human protein abundance</td><td><a href="https://doi.org/10.1016/j.cell.2026.12.001">Cell, 10.1016/j.cell.2026.12.001</a></td><td>28 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>04</td><td>Integrated machine learning, molecular docking, ADMET profiling, and molecular dynamics for the identification of potential InhA inhibitors from NPDBEjeCol database</td><td><a href="https://doi.org/10.1016/j.compbiolchem.2026.109682">Computational Biology and Chemistry, 10.1016/j.compbiolchem.2026.109682</a></td><td>25 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>Cross-study meta-analysis of 21 RNA-seq datasets identifies a small recurrent gene core, including CYP9 cytochrome P450s, within largely study-specific insecticide resistance transcriptomes of Aedes and Anopheles mosquitoes</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775556v1">bioRxiv, 10.64898/2026.12.20.775556</a></td><td>29 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>Programmed DNA elimination was present in the last common ancestor of Caenorhabditis nematodes</td><td><a href="https://doi.org/10.1073/pnas.2624189124">PNAS, 10.1073/pnas.2624189124</a></td><td>29 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology this week, all about checking before trusting.</p>
+  <ol>
+   <li>CRISPRi, a popular tool for turning genes down, often dims the genes next door as well. That could confuse which gene gets the credit (<em>bioRxiv preprint</em>).</li>
+   <li>Can’t check everything an AI does? Start with the answers it is least sure about. In one test, checking 164 of 300 answers caught 35 of 38 disagreements with human reviewers (<em>bioRxiv preprint</em>).</li>
+   <li>A map of more than 10,000 proteins in five human tissues shows that a gene’s RNA message is often a poor guide to its protein (<em>Cell</em>).</li>
+   <li>A computer search for tuberculosis drugs tested itself at every step, failed, and said so. It also shows others what to check (<em>Computational Biology and Chemistry</em>).</li>
+   <li>Of hundreds of suspected insecticide resistance genes, 28 kept coming back in studies of the dengue mosquito. In a malaria mosquito, repeats were no better than chance (<em>bioRxiv preprint</em>).</li>
+   <li>Some tiny worms cut out and lose part of their DNA as they start to build a body. Their famous cousin <em>C. elegans</em> does not (<em>PNAS</em>).</li>
+  </ol>
+  <p>The thread: shortcuts are fine, as long as someone tests them.</p>
+  <p>What is one result you would want to see checked twice?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 30 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>

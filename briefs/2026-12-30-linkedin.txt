@@ -1,0 +1,21 @@
+Six things from AI × biology this week, all about checking before trusting.
+
+1. CRISPRi, a popular tool for turning genes down, often dims the genes next door as well. That could confuse which gene gets the credit (bioRxiv preprint).
+
+2. Can’t check everything an AI does? Start with the answers it is least sure about. In one test, checking 164 of 300 answers caught 35 of 38 disagreements with human reviewers (bioRxiv preprint).
+
+3. A map of more than 10,000 proteins in five human tissues shows that a gene’s RNA message is often a poor guide to its protein (Cell).
+
+4. A computer search for tuberculosis drugs tested itself at every step, failed, and said so. It also shows others what to check (Computational Biology and Chemistry).
+
+5. Of hundreds of suspected insecticide resistance genes, 28 kept coming back in studies of the dengue mosquito. In a malaria mosquito, repeats were no better than chance (bioRxiv preprint).
+
+6. Some tiny worms cut out and lose part of their DNA as they start to build a body. Their famous cousin C. elegans does not (PNAS).
+
+The thread: shortcuts are fine, as long as someone tests them.
+
+What is one result you would want to see checked twice?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-30.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #OpenScience
