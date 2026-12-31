@@ -1,0 +1,21 @@
+Six things from AI × biology to close the year, all about finding what was missing.
+
+1. AI pointed to a missing partner for a protein that sperm need for fertilisation, and lab work confirmed that the two fit together (PNAS).
+
+2. A public ALS collection now holds full DNA from 4,746 donors. A likely genetic cause was found in 15.6% of cases, so much is still unexplained (Cell).
+
+3. Small AI models are getting better at routine biology data tasks. The typical pass rate went from 14.5% to 81.3% between 2025 and 2026 releases (bioRxiv preprint).
+
+4. Given raw DNA and a list of species, two general chatbots chose correctly 84.1% and 46.7% of the time. Their wrong answers were often close relatives (bioRxiv preprint).
+
+5. A far more complete pig genome revealed 28 trait-linked places that earlier work had missed, including a new gene that may affect how sperm swim (bioRxiv preprint).
+
+6. How do cells keep just one X chromosome switched on? A mathematical model with three parts can explain every known pattern (PNAS).
+
+The thread: AI can say where to look, and careful testing shows what is really there.
+
+Which missing piece would you most like science to find in 2027?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2026-12-31.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #OpenScience

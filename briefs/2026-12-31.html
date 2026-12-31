@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pieces we had not found yet | December 2026</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments posted or published on 30 December 2026: AI helps find a missing partner on the surface of sperm, an open DNA library for ALS, small AI models that can handle routine lab data, chatbots that guess a species from raw DNA, a pig genome with the gaps filled in, and a model of how cells choose which X chromosome stays on. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">31 December 2026 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>The pieces we had not found yet</h1>
+   <p>A lot of science is finding what was missing: the partner a protein works with, the pages left out of a genome, the reason a disease begins. Today, on the last day of the year, six stories about filling in those gaps.</p>
+   <p>Three items are peer-reviewed. Three are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: two rounded shapes about to fit together, a knob on one matching a notch in the other, with unmatched shapes faint in the background</title>
+    <g fill="none" stroke="#f3f1ec" stroke-width="2" opacity="0.28"><rect x="24" y="24" width="62" height="42" rx="12"/><circle cx="150" cy="48" r="22"/><path d="M232 68L262 24L292 68Z"/><rect x="350" y="26" width="42" height="42" rx="6"/><circle cx="462" cy="48" r="22"/><path d="M508 68L528 28L548 68Z"/></g>
+    <path d="M70 122H220V166A29 29 0 0 0 220 224V268H70A20 20 0 0 1 50 248V142A20 20 0 0 1 70 122Z" fill="#e8e6e1"/>
+    <path d="M340 122H490A20 20 0 0 1 510 142V248A20 20 0 0 1 490 268H340V224A29 29 0 0 1 340 166Z" fill="none" stroke="#ff5a8c" stroke-width="5" stroke-linejoin="round" class="pulse"/>
+    <path d="M296 195H238M250 184L238 195L250 206" fill="none" stroke="#ff5a8c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="19" text-anchor="middle"><text x="135" y="306" fill="#f3f1ec">the piece we knew</text><text x="425" y="306" fill="#ff5a8c">the piece that fits</text><text x="280" y="100" fill="#a9a69f">shapes that do not fit</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. Finding a partner means trying many shapes and testing the one that fits.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 Finding a partner</a>
+ <a href="#s2">02 An ALS library</a>
+ <a href="#s3">03 Small AI, real tasks</a>
+ <a href="#s4">04 Guess the species</a>
+ <a href="#s5">05 The pig, completed</a>
+ <a href="#s6">06 How cells count</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>AI helps find a missing partner on the surface of sperm</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2618968124">PNAS, 30 December 2026 &middot; doi:10.1073/pnas.2618968124</a></p>
+ <p>For a sperm to join with an egg, certain proteins on its surface have to do their jobs. One of them, called TMEM95, is essential in mammals. How it helped was largely a mystery.</p>
+ <p>A team led from Yale University suspected it had a partner. They <a href="https://doi.org/10.1073/pnas.2618968124">used AlphaFold3</a>, an AI tool that predicts how proteins fit together, to test it against a library of proteins made in the testis. One stood out: FIMP, which was already known to be essential for fertilisation. The team then checked the match in the lab. The two proteins bound tightly, and a powerful electron microscope showed exactly how they touch. An antibody that covers the meeting point on TMEM95 reduced the joining of mouse sperm with eggs.</p>
+ <p class="why"><b>Why it matters.</b> This is AI used well: it narrowed the search, and experiments settled the answer. A clearer picture of fertilisation may one day help research on infertility or contraception. That is a long way off, and the egg test was done in mice.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Thousands of genomes, open to anyone studying ALS</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1016/j.cell.2026.11.039">Cell, 30 December 2026 &middot; doi:10.1016/j.cell.2026.11.039</a></p>
+ <p>ALS, also called motor neurone disease, slowly takes away the ability to move. It differs a lot from person to person, in its genes and in its symptoms, which makes treatments hard to develop.</p>
+ <p>The New York Genome Center’s ALS consortium has now <a href="https://doi.org/10.1016/j.cell.2026.11.039">described its full collection</a>. It holds complete DNA sequences from 4,746 donors. It also holds 2,574 samples showing which genes were active in eight regions of the brain and spinal cord, from 695 donors. The team found a likely disease-causing DNA change in 15.6% of the ALS cases. In the spinal cord, the gene activity pointed to disturbed immune cells.</p>
+ <p class="why"><b>Why it matters.</b> In most cases, no likely cause was found in the DNA. That is a reason to keep looking, and more people can now look: the authors say all the data are publicly available straight away.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>Small AI models are catching up on routine lab data work</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1">bioRxiv, 30 December 2026 &middot; doi:10.64898/2026.12.20.775510</a></p>
+ <p>Modern biology produces huge files, and much of the work is routine: convert this, count that, run a standard test. Could an AI model do it, even one small enough to run on your own computer?</p>
+ <p>Researchers in Brno, Czechia, built <a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1">BioTerm-Bench</a>, a set of 55 such tasks with answers that are checked automatically. Among smaller models, the typical pass rate rose from 14.5% for those released in 2025 to 81.3% for those released in 2026. One model on a laptop finished 48 of the 55 tasks, with a second try allowed for the ones it failed. Harder jobs, such as working out a genome’s properties from raw DNA fragments, still tripped up the strongest models.</p>
+ <p class="why"><b>Why it matters.</b> Private health data often has to stay inside a secure system with no internet connection. A model that runs locally could help there. But a pass rate of 81% also means failures, so someone still has to check the work.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Can a chatbot tell a species from its raw DNA?</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1">bioRxiv, 30 December 2026 &middot; doi:10.64898/2026.12.28.777121</a></p>
+ <p>General chatbots learn mostly from text. DNA is also written in letters, just four of them, but it looks like nonsense to a human reader.</p>
+ <p>Two researchers <a href="https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1">made a test called DNA-1000</a>. It has 1,000 gene sequences from 50 species across all three great branches of life. The AI sees one sequence and a list of possible species, and has to choose. Of the two models tested, Opus 5.6 was right 84.1% of the time and Astra 6.3 was right 46.7% of the time. When they were wrong, they tended to pick a close relative of the right species.</p>
+ <p class="why"><b>Why it matters.</b> Choosing a close relative suggests the models pick up real traces of evolution. It does not show that they understand DNA. These were common genes shared by many species, and models may have met similar sequences in training. The paper’s summary does not say how that was ruled out.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>The pig genome gets its missing pages</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1">bioRxiv, 30 December 2026 &middot; doi:10.64898/2026.12.26.776853</a></p>
+ <p>A genome is often called finished long before it is. Stretches where the same letters repeat over and over are hard to put in order, so they get left out.</p>
+ <p>A team led from Jiangxi Agricultural University in China <a href="https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1">has filled those gaps for the pig</a>, covering both the copy from the mother and the copy from the father. They describe it as the first genome this complete for a mammal outside the primates. They then looked for links between DNA and as many as 300 traits in 2,197 pigs. They found 28 places in the genome that earlier work had missed. One holds a new gene, <em>ADAM6-2</em>, which may affect how well sperm swim. The team estimates that it appeared about 0.96 million years ago.</p>
+ <p class="why"><b>Why it matters.</b> You cannot find a gene in a region nobody has read. Filling the gaps helps animal breeders, and pigs are also widely used in medical research. The link between the new gene and sperm is a strong lead, not yet proof.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>How does a cell count its X chromosomes?</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1073/pnas.2530706124">PNAS, 30 December 2026 &middot; doi:10.1073/pnas.2530706124</a></p>
+ <p>Most female mammals have two X chromosomes in each cell, and most males have one. To balance things, cells with two switch one off. Cells with extra X chromosomes usually switch off all but one. So a cell seems to count, though nobody is sure how.</p>
+ <p>Researchers at the University of North Carolina and Duke University <a href="https://doi.org/10.1073/pnas.2530706124">built a mathematical model</a> with just three parts: a molecule that silences the X, something on the X that boosts that molecule, and a helper protein made from another chromosome. In the model, the X chromosomes start out equal. Small random differences then tip the balance and grow, until one X is left on. Those three parts were enough to match every known counting pattern.</p>
+ <p class="why"><b>Why it matters.</b> A simple model that fits is not proof that cells work this way. But it gives researchers a clear idea to test, and it shows how chance and feedback can produce a reliable result without anything “counting” at all.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+<h3>AI is a good scout</h3>
+ <p>In the fertilisation study, AI said where to look and the lab found out whether it was right. The tests of small models and chatbots tell a similar story. They are quick and often correct, and they still need checking.</p>
+ <h3>Complete records pay off</h3>
+ <p>The pig genome gave up new clues once its gaps were closed. The ALS collection puts thousands of genomes where anyone can study them. Careful, shared records let other people find what the first team did not.</p>
+ <p>The caveats: items 03, 04 and 05 are preprints, so their claims may change after review. Item 06 is a mathematical model, not an experiment.</p>
+ <p><strong>Which missing piece would you most like science to find in 2027?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">All dates are 2026 and show when each paper or preprint appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Structure and inhibition of the sperm TMEM95-FIMP complex in mammalian fertilization</td><td><a href="https://doi.org/10.1073/pnas.2618968124">PNAS, 10.1073/pnas.2618968124</a></td><td>30 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>02</td><td>A multi-tissue genomic resource for amyotrophic lateral sclerosis</td><td><a href="https://doi.org/10.1016/j.cell.2026.11.039">Cell, 10.1016/j.cell.2026.11.039</a></td><td>30 Dec</td><td>Peer-reviewed</td></tr>
+   <tr><td>03</td><td>BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1">bioRxiv, 10.64898/2026.12.20.775510</a></td><td>30 Dec</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>How Do Language Models Generalize from Raw DNA?</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1">bioRxiv, 10.64898/2026.12.28.777121</a></td><td>30 Dec</td><td>Preprint</td></tr>
+   <tr><td>05</td><td>A complete near-perfect diploid pig genome illuminates the function and evolution of previously inaccessible regions</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1">bioRxiv, 10.64898/2026.12.26.776853</a></td><td>30 Dec</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>A three-factor model can explain symmetry breaking and the n - 1 rule during X chromosome inactivation</td><td><a href="https://doi.org/10.1073/pnas.2530706124">PNAS, 10.1073/pnas.2530706124</a></td><td>30 Dec</td><td>Peer-reviewed</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology to close the year, all about finding what was missing.</p>
+  <ol>
+   <li>AI pointed to a missing partner for a protein that sperm need for fertilisation, and lab work confirmed that the two fit together (<em>PNAS</em>).</li>
+   <li>A public ALS collection now holds full DNA from 4,746 donors. A likely genetic cause was found in 15.6% of cases, so much is still unexplained (<em>Cell</em>).</li>
+   <li>Small AI models are getting better at routine biology data tasks. The typical pass rate went from 14.5% to 81.3% between 2025 and 2026 releases (<em>bioRxiv preprint</em>).</li>
+   <li>Given raw DNA and a list of species, two general chatbots chose correctly 84.1% and 46.7% of the time. Their wrong answers were often close relatives (<em>bioRxiv preprint</em>).</li>
+   <li>A far more complete pig genome revealed 28 trait-linked places that earlier work had missed, including a new gene that may affect how sperm swim (<em>bioRxiv preprint</em>).</li>
+   <li>How do cells keep just one X chromosome switched on? A mathematical model with three parts can explain every known pattern (<em>PNAS</em>).</li>
+  </ol>
+  <p>The thread: AI can say where to look, and careful testing shows what is really there.</p>
+  <p>Which missing piece would you most like science to find in 2027?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 31 December 2026. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
