@@ -1,0 +1,21 @@
+Six things from AI × biology to start the year. Four of them are a clear and useful “no”.
+
+1. An expert add-on for prostate cancer research did not clearly improve any of the four AI models it was tested on (bioRxiv preprint).
+
+2. AI-designed proteins are oddly acidic, but the failed designs are just as acidic as the successful ones. It looks like a habit of the software, not a secret of success (bioRxiv preprint).
+
+3. Gene patterns from space mice were said to spot age-related muscle loss in people. In a stricter test, the score was close to a coin toss (bioRxiv preprint).
+
+4. In 23,265 malaria mosquitoes from 17 African countries, there was no sign that the main target of ivermectin is evolving resistance (bioRxiv preprint).
+
+5. A common version of the GLP-1 receptor, the target of the new weight-loss drugs, may have been favoured about 45,000 to 38,000 years ago (bioRxiv preprint).
+
+6. A DNA repair variant more common in centenarians helped cells fix damage and helped old mice stay healthy (Nucleic Acids Research, peer-reviewed).
+
+The thread: a fair test that ends in “no” saves everyone time, and makes the “yes” worth more.
+
+Which popular idea would you like to see properly tested in 2027?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2027-01-01.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #OpenScience
