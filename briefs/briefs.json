@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "display_date": "2 January 2027",
+    "file": "2027-01-02.html",
+    "title": "One key, many locks",
+    "summary": "Six developments from 30 December 2026 to 1 January 2027: a gene edit that could fit many heart patients, bone proteins that name a species, missed mutations found in old cancer data, the genes that shape soybean roots, an AI helper that has to show its sources, and what happens when exam answers leak into an AI’s training.",
+    "items": 6
+  },
+  {
     "date": "2027-01-01",
     "display_date": "1 January 2027",
     "file": "2027-01-01.html",

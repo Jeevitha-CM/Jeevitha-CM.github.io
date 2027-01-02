@@ -1,0 +1,21 @@
+Six things from AI × biology today. The thread: a good tool is one you can use again.
+
+1. A gene edit aimed at common “labels” beside a fault, not at the fault itself, could in principle cover more than 63% of people with one inherited heart disease. So far it has been shown in lab-grown cells (bioRxiv preprint).
+
+2. Software can work out an animal’s bone-protein “barcode” from its genome. It produced 621 reference barcodes, which were then used to identify 42 real samples (bioRxiv preprint).
+
+3. Re-reading the DNA of more than 100 cancers against the complete human genome map commonly turned up about 2 to 10% more small mutations in protein-coding regions, with no new sequencing (bioRxiv preprint).
+
+4. 3D images of roots from 371 types of soybean pointed to two genes that help shape them, a possible lead for drought-tolerant crops (Science Advances, peer-reviewed).
+
+5. An AI helper that must look things up, and has every citation checked, linked 99.9% of them correctly in its makers’ test. The same AI model without the database matched none (bioRxiv preprint).
+
+6. When test answers leak into training, an AI model can score up to 0.75 on shuffled data with nothing real to learn. The honest method scored about 0.49, close to a coin toss (bioRxiv preprint).
+
+The best results here did not need more data. They needed a better label, a better map or a stricter check.
+
+Which old dataset do you think deserves a second look?
+
+Full brief with sources: https://jeevitha-cm.github.io/briefs/2027-01-02.html
+
+#AIinBiology #Genomics #Bioinformatics #MachineLearning #Genetics #OpenScience

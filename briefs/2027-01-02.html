@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One key, many locks | January 2027</title>
+<meta name="claude:search" content="A public brief on AI in biology, genetics and bioinformatics. Six developments from 30 December 2026 to 1 January 2027: a gene edit that could fit many heart patients, bone protein barcodes, missed mutations in old cancer data, soybean roots in 3D, an AI helper that shows its sources, and data leakage. Laid out like a printed journal feature with a dark cover band, numbered departments and a sources table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Same house style as the magazine: white paper, near-black ink, magenta accent,
+   Newsreader display + Inter text, dark cover band, numbered departments. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a9a7a2);--rule:light-dark(#dcdad6,#2f3034);--panel:light-dark(#f4f3f1,#1a1b1e);--mag:light-dark(#c3134f,#ff5a8c);--cob:light-dark(#1e44c8,#8fa8ff);--cover:light-dark(#141414,#0a0a0b);--onc:#f3f1ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob);text-underline-offset:2px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:0 0 14px}
+section.band p,.lead p,.why,.post p,.post li{text-align:justify;text-justify:inter-word;hyphens:auto}
+.meta,.kicker,.cap,figcaption{text-align:left;hyphens:manual}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.cover .wrap{max-width:1180px}
+nav.toc .scroll{max-width:1180px;margin:0 auto}
+.cover{background:var(--cover);color:var(--onc)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #4a4a4a;padding-bottom:12px}
+.mast .kick{font-family:Inter,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfccc5}
+.mast .ed{font-size:15px;color:#cfccc5}
+.coverbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.lead h1{font-size:clamp(32px,4.4vw,56px);color:#fff;margin-bottom:14px}
+.lead p{color:#dedbd4}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.cover .cap{color:#a9a69f}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.toc a{flex:none;font-size:14px;padding:10px;text-decoration:none;color:var(--ink);border-radius:6px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--panel);outline:2px solid var(--cob);outline-offset:-2px}
+section.band{border-bottom:1px solid var(--rule)}
+.dept{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.dept b{font-family:Newsreader,Georgia,serif;font-size:40px;color:var(--mag);line-height:1}
+.kicker{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:80ch}
+.meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta a{color:var(--mute);text-decoration:underline}
+.meta a:hover{color:var(--cob)}
+.lab{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px;white-space:nowrap;border:1px solid currentColor}
+.pr{color:light-dark(#0f6b3a,#6fd39b)}.pp{color:var(--mag)}.nw{color:var(--mute)}
+.why{background:var(--panel);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 0}
+.why b{color:var(--mag)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink);white-space:nowrap}
+.final{background:var(--cover);color:var(--onc)}
+.final h2,.final h3{color:#fff}
+.final a{color:#a9bcff}
+.final p,.final li{color:#dedbd4}
+.post{border:1px solid var(--rule);border-radius:8px;padding:18px 20px;background:var(--panel)}
+.post ol{padding-left:22px}
+footer{padding:24px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.coverbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.dept b{font-size:32px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}}
+.dept b{flex:none}
+section.band .meta,section.band .kicker{text-align:left;hyphens:manual}
+</style>
+
+</head>
+
+<body>
+
+<header class="band cover" id="front">
+<div class="wrap">
+ <div class="mast">
+  <span class="kick">AI &times; Biology &times; Genetics &nbsp;&middot;&nbsp; By Jeevitha C M</span>
+  <div class="ed">2 January 2027 &middot; Six developments &middot; 7 min read &nbsp;&middot;&nbsp; <a href="index.html" style="color:#cfccc5;font-size:14px;text-decoration:none">&larr; All briefs</a></div>
+ </div>
+ <div class="coverbody">
+  <div class="lead">
+   <h1>One key, many locks</h1>
+   <p>Biology is full of special cases: one patient, one species, one mutation. Today’s stories look for what they share. One gene edit might serve many families with a heart disease. One bone protein can name many animals. One better map can improve years of old cancer data. The last two stories are about trust: an AI that must show its sources, and a warning about tests that are too easy to pass.</p>
+   <p>One item is peer-reviewed. Five are preprints, which other scientists have not yet formally reviewed.</p>
+  </div>
+  <figure class="fig" style="margin:0">
+   <svg viewBox="0 0 560 360" role="img" aria-labelledby="ct">
+    <title id="ct">Conceptual drawing: one key on the left, with lines leading to four locks on the right; three open and one stays closed</title>
+    <circle cx="82" cy="174" r="34" fill="none" stroke="#f3f1ec" stroke-width="14"/><path d="M122 174H222M186 174v24M208 174v18" fill="none" stroke="#f3f1ec" stroke-width="13" stroke-linecap="round"/>
+    <path d="M236 174C310 174 320 66 408 66" fill="none" stroke="#ff5a8c" stroke-width="3" stroke-linecap="round" class="pulse"/><path d="M442 60v-10a14 14 0 0 1 28 0v4" fill="none" stroke="#ff5a8c" stroke-width="5" stroke-linecap="round"/><rect x="430" y="58" width="52" height="38" rx="6" fill="#ff5a8c"/><circle cx="456" cy="74" r="5" fill="#141414"/><path d="M456 76v9" stroke="#141414" stroke-width="4" stroke-linecap="round"/><path d="M236 174C310 174 320 138 408 138" fill="none" stroke="#ff5a8c" stroke-width="3" stroke-linecap="round" class="pulse"/><path d="M442 132v-10a14 14 0 0 1 28 0v4" fill="none" stroke="#ff5a8c" stroke-width="5" stroke-linecap="round"/><rect x="430" y="130" width="52" height="38" rx="6" fill="#ff5a8c"/><circle cx="456" cy="146" r="5" fill="#141414"/><path d="M456 148v9" stroke="#141414" stroke-width="4" stroke-linecap="round"/><path d="M236 174C310 174 320 210 408 210" fill="none" stroke="#ff5a8c" stroke-width="3" stroke-linecap="round" class="pulse"/><path d="M442 204v-10a14 14 0 0 1 28 0v4" fill="none" stroke="#ff5a8c" stroke-width="5" stroke-linecap="round"/><rect x="430" y="202" width="52" height="38" rx="6" fill="#ff5a8c"/><circle cx="456" cy="218" r="5" fill="#141414"/><path d="M456 220v9" stroke="#141414" stroke-width="4" stroke-linecap="round"/><path d="M236 174C310 174 320 282 408 282" fill="none" stroke="#e8e6e1" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/><path d="M442 276v-10a14 14 0 0 1 28 0v10" fill="none" stroke="#e8e6e1" stroke-width="5" stroke-linecap="round"/><rect x="430" y="274" width="52" height="38" rx="6" fill="#e8e6e1"/><circle cx="456" cy="290" r="5" fill="#141414"/><path d="M456 292v9" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="Newsreader,Georgia,serif" font-size="19" text-anchor="middle"><text x="140" y="112" fill="#f3f1ec">one good tool</text><text x="456" y="26" fill="#ff5a8c">many uses</text><text x="456" y="342" fill="#e8e6e1">but not every one</text></g>
+   </svg>
+   <figcaption class="cap">Conceptual illustration, not data. A tool that fits many cases is worth more than one made for a single case, but it still has to be tested on each.</figcaption>
+  </figure>
+ </div>
+</div>
+</header>
+
+<nav class="toc"><div class="scroll">
+ <a href="#s1">01 One edit, many patients</a>
+ <a href="#s2">02 Bones with barcodes</a>
+ <a href="#s3">03 Old cancer data, new map</a>
+ <a href="#s4">04 Soybean roots in 3D</a>
+ <a href="#s5">05 An AI that shows its sources</a>
+ <a href="#s6">06 When the answers leak</a>
+ <a href="#takeaways">What it adds up to</a>
+ <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="s1">
+<div class="wrap">
+ <div class="dept"><b>01</b><h2>One gene edit that could fit many heart patients</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.28.776898v1">bioRxiv, 1 January 2027 &middot; doi:10.64898/2026.12.28.776898</a></p>
+ <p>Hypertrophic cardiomyopathy is an inherited disease that thickens the heart muscle. Faults in a gene called <em>MYH7</em> are a common cause, but families carry many different faults. Designing a separate gene-editing treatment for each one is not practical.</p>
+ <p>A team at the Gladstone Institutes and UCSF <a href="https://www.biorxiv.org/content/10.64898/2026.12.28.776898v1">tried a shortcut called MATCH</a>. We each have two copies of this gene, and for <em>MYH7</em> one healthy copy seems to be enough. So the team did not aim at the fault itself. They aimed at common, harmless spelling differences that sit on the same copy as the fault, and used them as an address label to switch that copy off. Three such labels could together cover more than 63% of people worldwide with <em>MYH7</em> heart disease. In heart muscle cells grown in the lab, the edit brought the cells’ tension and movement back to normal.</p>
+ <p class="why"><b>Why it matters.</b> Treatments built for one rare mutation help very few people. A treatment built around a common label could help many. This is still lab work in cells, not a therapy, and the label only helps when it sits on the faulty copy and not on the healthy one.</p>
+</div>
+</section>
+
+<section class="band" id="s2">
+<div class="wrap">
+ <div class="dept"><b>02</b><h2>Reading a species from a piece of bone</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1">bioRxiv, 1 January 2027 &middot; doi:10.64898/2026.12.22.775676</a></p>
+ <p>DNA in old or damaged bone often breaks down. Collagen, the main protein in bone, lasts much longer, and its exact make-up differs between species. That makes it a kind of barcode. The problem is that the reference library is small: for most animals, nobody has recorded the collagen sequence.</p>
+ <p>Researchers at Japan’s National Research Institute of Police Science <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1">wrote software that works the barcode out from an animal’s genome</a>. It uses collagen’s strict repeating pattern to spot and fix errors. They rebuilt 621 reference barcodes, from mammals to sharks and their relatives, and then used the new barcodes to identify the species of 42 real samples.</p>
+ <p class="why"><b>Why it matters.</b> Identifying a bone matters in crime investigation, archaeology and the fight against illegal wildlife trade. Thousands of animal genomes are already public, so the library could grow without collecting a single new bone.</p>
+</div>
+</section>
+
+<section class="band" id="s3">
+<div class="wrap">
+ <div class="dept"><b>03</b><h2>A better map finds missed mutations in old cancer data</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1">bioRxiv, 30 December 2026 &middot; doi:10.64898/2026.12.19.774085</a></p>
+ <p>To find the mutations in a tumour, scientists compare its DNA with a reference human genome, a shared map. For years that map had gaps. A complete version now exists, but the usual cancer software was not built for it.</p>
+ <p>A team led from the University of Copenhagen <a href="https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1">adapted the standard tools to the complete map</a> and trained a machine learning filter to separate real mutations from false alarms. They then went back to DNA data from more than 100 lung, ovarian and womb cancers. The new map commonly added about 2 to 10% more small mutations in the protein-coding parts of genes. Some of the newly visible changes affected genes known to drive cancer.</p>
+ <p class="why"><b>Why it matters.</b> Hospitals and research centres already hold large stores of cancer DNA data. This suggests they can learn more from them without sequencing anything again. Whether the extra mutations would change anyone’s treatment is a separate question.</p>
+</div>
+</section>
+
+<section class="band" id="s4">
+<div class="wrap">
+ <div class="dept"><b>04</b><h2>Soybean roots in 3D, and the genes that shape them</h2></div>
+ <p class="meta"><span class="lab pr">Peer-reviewed</span> <a href="https://doi.org/10.1126/sciadv.aeg6802">Science Advances, 1 January 2027 &middot; doi:10.1126/sciadv.aeg6802</a></p>
+ <p>The shape of a plant’s roots affects how well it finds water and food. Breeders rarely select for it, for a simple reason: roots are hidden underground and hard to measure.</p>
+ <p>A team led from the Salk Institute <a href="https://doi.org/10.1126/sciadv.aeg6802">grew soybeans in cylinders of clear gel and imaged the whole root system in 3D</a>, without digging anything up. They measured 15 features in 371 types of soybean and searched the plants’ DNA for differences that went along with root shape. Two genes stood out, <em>RCE1</em> and <em>NPR3</em>. Tests in a small laboratory plant, <em>Arabidopsis</em>, supported the idea that they help control how wide roots spread and how side roots form.</p>
+ <p class="why"><b>Why it matters.</b> If breeders know which genes shape roots, they can look for them with a DNA test on a seedling. That could help produce crops that cope better with drought. Roots in gel are not roots in a field, so field trials are the next test.</p>
+</div>
+</section>
+
+<section class="band" id="s5">
+<div class="wrap">
+ <div class="dept"><b>05</b><h2>An AI helper that has to show its sources</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775789v1">bioRxiv, 1 January 2027 &middot; doi:10.64898/2026.12.21.775789</a></p>
+ <p>MicroRNAs are tiny molecules that turn genes down. Thousands of these links have been tested in the lab, but the evidence is scattered across many papers. A chatbot can summarise it, yet chatbots also invent references.</p>
+ <p>A new free website called <a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775789v1">miREvidence</a> takes a stricter route. It first looks up the answer in a database linked to 12,177 publications. Only then does an AI model write a short summary, using nothing but what was found. Software checks every citation, gene name and number, and shows the reader any problem. In the team’s own test of 60 questions, 99.9% of citations were linked to the right interaction. The same AI model working without the database did not cite a single paper that matched the link it was describing.</p>
+ <p class="why"><b>Why it matters.</b> The AI model was the same in both cases. What changed was that it had to look things up and was checked afterwards. That is a useful habit for any AI tool used in science or medicine. The test was run by the people who built the site, so an outside check would help.</p>
+</div>
+</section>
+
+<section class="band" id="s6">
+<div class="wrap">
+ <div class="dept"><b>06</b><h2>When the exam answers leak into the lesson</h2></div>
+ <p class="meta"><span class="lab pp">Preprint, not peer reviewed</span> <a href="https://www.biorxiv.org/content/10.64898/2026.12.30.777591v1">bioRxiv, 31 December 2026 &middot; doi:10.64898/2026.12.30.777591</a></p>
+ <p>Many studies train AI to read a patient’s disease from the proteins in a tissue sample. The model should be tested on patients it has never seen. Sometimes information about those patients slips into the training by accident. This is called data leakage, and it makes a model look better than it is.</p>
+ <p>Two researchers, led from the Federal University of Piauí in Brazil, <a href="https://www.biorxiv.org/content/10.64898/2026.12.30.777591v1">switched on five kinds of leak, one at a time</a>, using 213 lung samples from 111 patients. Two did most of the damage: choosing which proteins to study using everyone’s results, and adding artificial samples before setting the test group aside. Then they shuffled the labels so that there was nothing real to learn. The honest method scored about 0.49, where 0.5 is a coin toss. The leaky versions still scored between 0.55 and 0.75.</p>
+ <p class="why"><b>Why it matters.</b> A score of 0.75 can look like a discovery. Here it came from nothing at all. On the easy task, telling tumour from healthy tissue, the leaks made no difference, so the danger is greatest where the real signal is weak. The authors have shared their code and a checklist.</p>
+</div>
+</section>
+
+<section class="band final" id="takeaways">
+<div class="wrap">
+ <h2>What this adds up to</h2>
+ <h3>Use what we already have</h3>
+ <p>The bone barcodes come from genomes that were already public. The extra cancer mutations were sitting in stored data. The heart edit relies on spelling differences that many people share. In each case the gain came from a better way of looking.</p>
+ <h3>Make the tool prove itself</h3>
+ <p>The microRNA helper is checked line by line. The leakage study shows what can happen when nobody checks. A tool that will be reused many times will also repeat its mistakes many times.</p>
+ <p>The caveats: items 01, 02, 03, 05 and 06 are preprints, so their claims may change after review.</p>
+ <p><strong>Which old dataset do you think deserves a second look?</strong></p>
+</div>
+</section>
+
+<section class="band" id="sources">
+<div class="wrap">
+ <div class="dept"><b>07</b><h2>Sources</h2></div>
+ <p class="kicker">Dates show when each paper or preprint appeared online. Records located via PubMed and bioRxiv. All items are based on their published abstracts.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>#</th><th>Item</th><th>Source</th><th>Date</th><th>Status</th></tr></thead>
+  <tbody>
+   <tr><td>01</td><td>Mutation-Agnostic Targeting of Common Haplotypes (MATCH) using SpCas9 and ABE8e in MYH7 Cardiomyopathy</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.28.776898v1">bioRxiv, 10.64898/2026.12.28.776898</a></td><td>1 Jan 2027</td><td>Preprint</td></tr>
+   <tr><td>02</td><td>Generating COL1A2 Protein Barcodes from Vertebrate Genome Data</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1">bioRxiv, 10.64898/2026.12.22.775676</a></td><td>1 Jan 2027</td><td>Preprint</td></tr>
+   <tr><td>03</td><td>Revisiting cancer genomes with T2T-aware somatic variant calling</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1">bioRxiv, 10.64898/2026.12.19.774085</a></td><td>30 Dec 2026</td><td>Preprint</td></tr>
+   <tr><td>04</td><td>Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture</td><td><a href="https://doi.org/10.1126/sciadv.aeg6802">Science Advances, 10.1126/sciadv.aeg6802</a></td><td>1 Jan 2027</td><td>Peer-reviewed</td></tr>
+   <tr><td>05</td><td>miREvidence: grounded and verifiable evidence reports for experimentally supported miRNA-target interactions</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775789v1">bioRxiv, 10.64898/2026.12.21.775789</a></td><td>1 Jan 2027</td><td>Preprint</td></tr>
+   <tr><td>06</td><td>How much is your proteomic classifier worth? A controlled audit of data leakage in machine learning on clinical proteogenomics</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.30.777591v1">bioRxiv, 10.64898/2026.12.30.777591</a></td><td>31 Dec 2026</td><td>Preprint</td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="dept"><b>08</b><h2>Short version for a feed post</h2></div>
+ <div class="post">
+  <p>Six things from AI × biology today. The thread: a good tool is one you can use again.</p>
+  <ol>
+   <li>A gene edit aimed at common “labels” beside a fault, not at the fault itself, could in principle cover more than 63% of people with one inherited heart disease. So far it has been shown in lab-grown cells (<em>bioRxiv preprint</em>).</li>
+   <li>Software can work out an animal’s bone-protein “barcode” from its genome. It produced 621 reference barcodes, which were then used to identify 42 real samples (<em>bioRxiv preprint</em>).</li>
+   <li>Re-reading the DNA of more than 100 cancers against the complete human genome map commonly turned up about 2 to 10% more small mutations in protein-coding regions, with no new sequencing (<em>bioRxiv preprint</em>).</li>
+   <li>3D images of roots from 371 types of soybean pointed to two genes that help shape them, a possible lead for drought-tolerant crops (<em>Science Advances, peer-reviewed</em>).</li>
+   <li>An AI helper that must look things up, and has every citation checked, linked 99.9% of them correctly in its makers’ test. The same AI model without the database matched none (<em>bioRxiv preprint</em>).</li>
+   <li>When test answers leak into training, an AI model can score up to 0.75 on shuffled data with nothing real to learn. The honest method scored about 0.49, close to a coin toss (<em>bioRxiv preprint</em>).</li>
+  </ol>
+  <p>The best results here did not need more data. They needed a better label, a better map or a stricter check.</p>
+  <p>Which old dataset do you think deserves a second look?</p>
+ </div>
+</div>
+</section>
+
+<footer>Written 2 January 2027. Every figure here comes from the source linked beside it. Illustrations are conceptual, not data.</footer>
+<script src="subscribe.js" defer></script>
+</body>
+</html>
